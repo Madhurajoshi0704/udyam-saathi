@@ -1,0 +1,94 @@
+{
+ "doc_id": "fssai-advertising-claims",
+ "title": "FSS (Advertising and Claims) Regulations, 2018: compendium",
+ "issuer": "Food Safety and Standards Authority of India",
+ "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf",
+ "published_on": "2022-12-14",
+ "read_on": "2026-12-23",
+ "topics": [
+  "food_safety",
+  "fssai"
+ ],
+ "sectors": [
+  "home_food"
+ ],
+ "passages": [
+  {
+   "id": "claim",
+   "page": 1,
+   "heading": "Meaning of a claim",
+   "lang": "en",
+   "text": "(d) “claim” means any representation which is printed, oral, audio or visual and states, suggests, or implies that a food has particular qualities relating to its origin, nutritional properties, nature, processing, composition or otherwise;"
+  },
+  {
+   "id": "principles",
+   "page": 3,
+   "heading": "Regulation 4, claims must be true",
+   "lang": "en",
+   "text": "(1) Claims must be truthful, unambiguous, meaningful, not misleading and help consumers to comprehend the information provided. (2) Claims shall not encourage or condone excess consumption of a particular food. (3) Claims shall not state, suggest or imply that a balanced and varied diet cannot provide appropriate quantities of nutrients as required by the body."
+  },
+  {
+   "id": "no-sugar",
+   "page": 4,
+   "heading": "Regulation 6, no added sugar",
+   "lang": "en",
+   "text": "(1) Non-addition of sugars.- (a) Claims regarding the non-addition of sugars to a food may be made if the following conditions are met, namely:- (i) no sugars of any type have been added to the food (Examples: sucrose, glucose, honey, molasses, corn syrup, etc.); (ii) the food contains no ingredients that contain sugars as an ingredient (Examples: jams, jellies, sweetened chocolate, sweetened fruit pieces, etc.); (iii) the food contains no ingredients containing sugars that substitute for added sugars (Examples: non-reconstituted concentrated fruit juice, dried fruit paste, etc.); and (iv) the sugars content of the food itself has not been increased above the amount contributed by the ingredients by some other means (Example: the use of enzymes to hydrolyse starches to release sugars)."
+  },
+  {
+   "id": "healthy",
+   "page": 6,
+   "heading": "Regulation 8, the word healthy",
+   "lang": "en",
+   "text": "(3) Foods shall not be described as “healthy” or be represented in a manner that implies that a food in and of itself will impart health."
+  },
+  {
+   "id": "home-made",
+   "page": 6,
+   "heading": "Regulation 9, natural, fresh, pure and home-made",
+   "lang": "en",
+   "text": "(2) claims containing adjectives such as “natural”, “fresh”, “pure”, “original”, “traditional”, “Authentic”, “Genuine”, “Real”, etc. , when used, shall be in accordance with conditions laid down in Schedule V and the claims containing words or phrases like “home-made”, “home cooked”, etc., which may give an erroneous impression to the consumer shall not be used."
+  },
+  {
+   "id": "disease",
+   "page": 6,
+   "heading": "Regulation 10, disease claims",
+   "lang": "en",
+   "text": "10. Prohibited claims.- (1) no claims shall be made which refer to the suitability of the food for use in the prevention, alleviation, treatment or cure of a disease, disorder or particular physiological condition unless specifically permitted under any other regulations made under Food Safety and Standards Act, 2006 (34 of 2006). (2) There shall not appear in the label of any package, containing food for sale the words “recommended by the medical or nutrition or health professionals” or any words which imply or suggest that the food is recommended, prescribed, or approved by medical practitioners or approved for medical purpose."
+  },
+  {
+   "id": "rivals",
+   "page": 6,
+   "heading": "Regulation 10, running down other sellers",
+   "lang": "en",
+   "text": "(7) No advertisements or claims for articles of foods shall be made by any food business operator that undermines the products of any other manufacturer for the purpose of promoting their products or influencing consumer behavior."
+  },
+  {
+   "id": "penalty",
+   "page": 7,
+   "heading": "Regulation 13, penalty for wrong claims",
+   "lang": "en",
+   "text": "13. Redressal of non-compliance.- (1) Any person who advertises or is a party to the publication of any advertisement or claims not complying with this regulation shall be penalised as per section 53 of Food Safety and Standards Act, 2006 (34 of 2006)."
+  },
+  {
+   "id": "w-natural",
+   "page": 14,
+   "heading": "Schedule V, the word natural",
+   "lang": "en",
+   "text": "1. Natural The word may be used to describe: (a) A single food, derived from a recognised source viz., plant, animal, microorganism or mineral and to which nothing has been added and which have been subjected only to such processing which would only render it suitable for human consumption like: (i)smoking without chemicals, cooking processes such as roasting, blanching and dehydration and physical refining; (ii)freezing, concentration, pasteurization, sterilisation and fermentation; and (iii)packaging done without chemicals and preservatives. (b) Permitted food additives that are obtained from natural sources by appropriate physical processing. (c) Composite foods shall not themselves be described directly or by implication as “natural” but such foods may be described as “made from natural ingredients” if all the ingredients or food additives meet the criteria in (a) and (b) above:"
+  },
+  {
+   "id": "w-fresh",
+   "page": 14,
+   "heading": "Schedule V, the word fresh",
+   "lang": "en",
+   "text": "2. Fresh (a) The term “fresh” shall only be used on products which have not been processed in any manner except, washed, peeled, chilled, trimmed or cut, irradiated by ionizing radiation not exceeding 1kGy or other processing necessary for making the product safe for consumption without altering its basic characteristics in any manner. ****. (b) The term “fresh” or “freshly” shall have no other connotation than the immediacy of the action being described. A food containing additives or subjected to packaging, storing or any other supply chain processes that control freshness shall not be termed as “freshly stored”, “freshly packed”, etc.:"
+  },
+  {
+   "id": "w-traditional",
+   "page": 14,
+   "heading": "Schedule V, the word traditional",
+   "lang": "en",
+   "text": "5. Traditional The term “traditional” shall demonstrably be used to describe a recipe, fundamental formulation or processing method for a product that has existed for a generation (thirty years), should have been available substantially unchanged, for that same period."
+  }
+ ]
+}

@@ -1,0 +1,2124 @@
+[
+ {
+  "record_key": "cmegp.conditions",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "cmegp",
+  "jurisdiction": "IN-MH",
+  "status": "approved",
+  "title_en": "CMEGP: conditions, training, and whether it is open",
+  "title_mr": "CMEGP: अटी, प्रशिक्षण, आणि योजना सुरू आहे का",
+  "title_hi": "CMEGP: शर्तें, ट्रेनिंग, और योजना खुली है या नहीं",
+  "summary_en": "CMEGP is for new units in Maharashtra only; existing units cannot apply. One person per family (you and your spouse) is eligible. Entrepreneurship training is compulsory before the loan is released. You apply online at maha-cmegp.gov.in. The state page lists the scheme period only up to 31 March 2024, and we found no official page that says new applications are open, so ask DIC first.",
+  "summary_mr": "CMEGP फक्त महाराष्ट्रातील नवीन उद्योगांसाठी आहे; सुरू असलेले उद्योग अर्ज करू शकत नाहीत. कुटुंबातील (तुम्ही आणि जोडीदार) एकच व्यक्ती पात्र आहे. कर्ज मिळण्यापूर्वी उद्योजकता प्रशिक्षण सक्तीचे आहे. अर्ज maha-cmegp.gov.in वर ऑनलाइन करायचा असतो. राज्याच्या पानावर योजनेचा कालावधी फक्त 31 मार्च 2024 पर्यंत दिला आहे आणि नवीन अर्ज सुरू आहेत असे सांगणारे अधिकृत पान आम्हाला मिळाले नाही, म्हणून आधी DIC ला विचारा.",
+  "summary_hi": "CMEGP सिर्फ़ महाराष्ट्र की नई इकाइयों के लिए है; चालू इकाइयाँ आवेदन नहीं कर सकतीं. परिवार (आप और जीवनसाथी) से एक ही व्यक्ति पात्र है. लोन मिलने से पहले उद्यमिता ट्रेनिंग ज़रूरी है. आवेदन maha-cmegp.gov.in पर ऑनलाइन होता है. राज्य के पेज पर योजना की अवधि सिर्फ़ 31 मार्च 2024 तक दी है और नए आवेदन खुले हैं ऐसा बताने वाला आधिकारिक पेज हमें नहीं मिला, इसलिए पहले DIC से पूछें.",
+  "facts": {
+   "listed_period_end_day": 31,
+   "listed_period_end_month": 3,
+   "listed_period_end_year": 2024
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://msme.maharashtra.gov.in/scheme/chief-minister-employment-generation-programme-cmegp/",
+  "source_title": "Chief Minister Employment Generation Programme (CMEGP)",
+  "source_issuer": "Government of Maharashtra, MSME portal",
+  "source_doc_ref": "Page last updated 30.09.2026",
+  "source_published_on": null,
+  "source_excerpt": "The project must be a new manufacturing or service unit located in Maharashtra. ... Existing units are not eligible for assistance under CMEGP. ... Only one person from a family is eligible; family means the applicant and spouse. ... Entrepreneurship Development Programme training is compulsory before release of the loan amount.",
+  "source_sha256": null,
+  "effective_from": "2019-08-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "page reader: state MSME portal; portal address also in the DIC Kolhapur manual",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-24",
+   "notes": "Not confirmed: open or not. The page was updated on 30.09.2026 but still lists 01/08/2019 to 31/03/2024. The DIC Kolhapur manual of November 2026 says to apply online but gives no dates. A Pudhari report of 21 December 2026 quotes DIC Jalna on a 2026-27 target; that is press, not an official page. maha-cmegp.gov.in could not be opened."
+  }
+ },
+ {
+  "record_key": "contact.dic.maharashtra",
+  "version": 1,
+  "kind": "contact",
+  "topic": "general",
+  "jurisdiction": "IN-MH",
+  "status": "approved",
+  "title_en": "District Industries Centre (DIC), Maharashtra",
+  "title_mr": "जिल्हा उद्योग केंद्र (DIC), महाराष्ट्र",
+  "title_hi": "ज़िला उद्योग केंद्र (DIC), महाराष्ट्र",
+  "summary_en": "The District Industries Centre (DIC) is the district office for industry. Ask there about registration, schemes like CMEGP and PMEGP, and bank applications. In Kolhapur it is at Udyog Bhavan, Assembly Road: phone 0231-2655438, email didic.kolhapur@maharashtra.gov.in.",
+  "summary_mr": "जिल्हा उद्योग केंद्र (DIC) हे जिल्ह्यातील उद्योग विभागाचे कार्यालय आहे. नोंदणी, CMEGP व PMEGP सारख्या योजना आणि बँक अर्जांबद्दल तिथे विचारा. कोल्हापुरात ते असेंब्ली रोडवरील उद्योग भवनात आहे: फोन 0231-2655438, ईमेल didic.kolhapur@maharashtra.gov.in.",
+  "summary_hi": "ज़िला उद्योग केंद्र (DIC) ज़िले में उद्योग विभाग का दफ़्तर है. रजिस्ट्रेशन, CMEGP और PMEGP जैसी योजनाओं और बैंक आवेदनों के बारे में वहाँ पूछें. कोल्हापुर में यह असेंबली रोड के उद्योग भवन में है: फ़ोन 0231-2655438, ईमेल didic.kolhapur@maharashtra.gov.in.",
+  "facts": {
+   "phone_kolhapur": "02312655438"
+  },
+  "applicability": {
+   "checklist": false,
+   "handoff_topics": [
+    "general",
+    "gst",
+    "udyam",
+    "pmegp",
+    "cmegp",
+    "mudra",
+    "pmfme",
+    "standup"
+   ]
+  },
+  "source_url": "https://cdn.s3waas.gov.in/s33d2d8ccb37df977cb6d9da15b76c3f3a/uploads/2026/11/17935975559003.pdf",
+  "source_title": "DIC Kolhapur: Right to Information manual",
+  "source_issuer": "District Industries Centre, Kolhapur",
+  "source_doc_ref": "Cover page; linked from the Kolhapur district website, Other Government Offices",
+  "source_published_on": "2026-11-02",
+  "source_excerpt": "जिल्हा उद्योग केंद्र, कोल्हापूर, असेंब्ली रोड, उद्योग भवन, कोल्हापूर, दूरध्वनी क्र. 0231-2655438, Mail: didic.kolhapur@maharashtra.gov.in",
+  "source_sha256": null,
+  "effective_from": "2026-11-02",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "direct file read: cover page",
+   "translation_status": "needs_native_review",
+   "source_read": "PDF downloaded and read as an image, 2026-12-24",
+   "effective_date_basis": "publication",
+   "notes": "Nobody has called the number. The publication date is the file date. The state-wide MAITRI list of DICs could not be opened, so only Kolhapur has a phone number."
+  }
+ },
+ {
+  "record_key": "contact.fssai.foscos",
+  "version": 1,
+  "kind": "contact",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "FoSCoS: FSSAI's official online portal",
+  "title_mr": "FoSCoS: FSSAI चे अधिकृत ऑनलाइन पोर्टल",
+  "title_hi": "FoSCoS: FSSAI का आधिकारिक ऑनलाइन पोर्टल",
+  "summary_en": "Apply for FSSAI registration or a licence only on the official FoSCoS portal.",
+  "summary_mr": "FSSAI नोंदणी किंवा परवान्यासाठी फक्त अधिकृत FoSCoS पोर्टलवर अर्ज करा.",
+  "summary_hi": "FSSAI रजिस्ट्रेशन या लाइसेंस के लिए सिर्फ़ आधिकारिक FoSCoS पोर्टल पर आवेदन करें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false,
+   "handoff_topics": [
+    "fssai"
+   ]
+  },
+  "source_url": "https://foscos.fssai.gov.in/",
+  "source_title": "Food Safety Compliance System (FoSCoS)",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": null,
+  "source_published_on": null,
+  "source_excerpt": "Food Safety Compliance System (FoSCoS)",
+  "source_sha256": null,
+  "effective_from": "2020-06-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "manual_pending",
+   "translation_status": "needs_native_review",
+   "notes": "Reviewer: add the FSSAI helpline number from the portal."
+  }
+ },
+ {
+  "record_key": "contact.fssai.helpline",
+  "version": 1,
+  "kind": "contact",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "FSSAI helpline: 1800-112-100",
+  "title_mr": "FSSAI हेल्पलाइन: 1800-112-100",
+  "title_hi": "FSSAI हेल्पलाइन: 1800-112-100",
+  "summary_en": "Call FSSAI's toll-free helpline 1800-112-100 with questions about registration, labels or food safety. It is open all day, every day.",
+  "summary_mr": "नोंदणी, लेबल किंवा अन्न सुरक्षेबद्दल प्रश्न असल्यास FSSAI च्या मोफत हेल्पलाइन 1800-112-100 वर फोन करा. ती दररोज, दिवसभर सुरू असते.",
+  "summary_hi": "रजिस्ट्रेशन, लेबल या खाद्य सुरक्षा से जुड़े सवाल के लिए FSSAI की मुफ़्त हेल्पलाइन 1800-112-100 पर फ़ोन करें. यह हर दिन, पूरे दिन चालू है.",
+  "facts": {
+   "phone": "1800112100"
+  },
+  "applicability": {
+   "checklist": false,
+   "handoff_topics": [
+    "fssai",
+    "food_safety"
+   ]
+  },
+  "source_url": "https://foodregulatory.fssai.gov.in/helpdesk",
+  "source_title": "Food Regulatory Portal: helpdesk",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": null,
+  "source_published_on": null,
+  "source_excerpt": "Toll Free No. 1800112100 ... working on 24x7 basis",
+  "source_sha256": null,
+  "effective_from": "2026-12-21",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "date_read",
+   "notes": "Call the number once to confirm that it works and answers in Marathi or Hindi. The date shown is the day we read the page."
+  }
+ },
+ {
+  "record_key": "contact.msrlm.umed",
+  "version": 1,
+  "kind": "contact",
+  "topic": "pmfme",
+  "jurisdiction": "IN-MH",
+  "status": "approved",
+  "title_en": "UMED (MSRLM): support for rural women's self-help groups",
+  "title_mr": "उमेद (MSRLM): ग्रामीण महिला बचत गटांसाठी मदत",
+  "title_hi": "उमेद (MSRLM): ग्रामीण महिला स्वयं सहायता समूहों के लिए मदद",
+  "summary_en": "UMED supports rural women's self-help groups in Maharashtra, including selling through UMED Mart. Start with your block or district mission office. Head office: 022-27562552, CIDCO Bhavan, CBD Belapur, Navi Mumbai.",
+  "summary_mr": "उमेद महाराष्ट्रातील ग्रामीण महिला बचत गटांना मदत करते, उमेद मार्टवर विक्रीसाठीही. आधी तालुका किंवा जिल्हा अभियान कार्यालयाशी संपर्क करा. मुख्य कार्यालय: 022-27562552, सिडको भवन, सीबीडी बेलापूर, नवी मुंबई.",
+  "summary_hi": "उमेद महाराष्ट्र के ग्रामीण महिला स्वयं सहायता समूहों की मदद करता है, उमेद मार्ट पर बिक्री में भी. पहले अपने तालुका या ज़िला मिशन दफ़्तर से संपर्क करें. मुख्य दफ़्तर: 022-27562552, सिडको भवन, सीबीडी बेलापुर, नवी मुंबई.",
+  "facts": {
+   "phone": "022-27562552"
+  },
+  "applicability": {
+   "checklist": false,
+   "handoff_topics": [
+    "pmfme"
+   ]
+  },
+  "source_url": "https://msme.maharashtra.gov.in/scheme/umed-mart-maharashtra/",
+  "source_title": "UMED Mart, Maharashtra",
+  "source_issuer": "Government of Maharashtra, MSME portal",
+  "source_doc_ref": null,
+  "source_published_on": null,
+  "source_excerpt": "an e-commerce and market-linkage platform for products made by rural women's Self-Help Groups",
+  "source_sha256": null,
+  "effective_from": "2026-12-21",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "date_read",
+   "notes": "Call the number to confirm. Add the UMED Kolhapur district office phone if you can find it on an official page. The date shown is the day we read the page."
+  }
+ },
+ {
+  "record_key": "cosmetics.manufacturing_licence",
+  "version": 1,
+  "kind": "rule",
+  "topic": "cosmetics",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Making creams, soaps or other cosmetics to sell needs a licence",
+  "title_mr": "विक्रीसाठी क्रीम, साबण किंवा इतर सौंदर्यप्रसाधने बनवायला परवाना लागतो",
+  "title_hi": "बेचने के लिए क्रीम, साबुन या दूसरे कॉस्मेटिक बनाने पर लाइसेंस चाहिए",
+  "summary_en": "If you make cosmetics to sell, such as creams, soaps or face packs, you need a manufacturing licence from the state licensing authority first. We found no exemption for home makers. The work must be supervised by qualified technical staff. Ask the state Food and Drug Administration (FDA) before you start.",
+  "summary_mr": "तुम्ही विक्रीसाठी क्रीम, साबण किंवा फेस पॅक यांसारखी सौंदर्यप्रसाधने बनवत असाल, तर आधी राज्याच्या परवाना अधिकाऱ्यांकडून उत्पादन परवाना घ्यावा लागतो. घरून बनवणाऱ्यांसाठी सूट आम्हाला आढळली नाही. काम पात्र तांत्रिक व्यक्तीच्या देखरेखीखाली व्हावे लागते. सुरू करण्याआधी राज्याच्या अन्न व औषध प्रशासनाला (FDA) विचारा.",
+  "summary_hi": "अगर आप बेचने के लिए क्रीम, साबुन या फेस पैक जैसे कॉस्मेटिक बनाती हैं, तो पहले राज्य के लाइसेंस अधिकारी से मैन्युफैक्चरिंग लाइसेंस लेना होगा. घर से बनाने वालों के लिए छूट हमें नहीं मिली. काम योग्य तकनीकी व्यक्ति की देखरेख में होना चाहिए. शुरू करने से पहले राज्य के खाद्य एवं औषधि प्रशासन (FDA) से पूछें.",
+  "facts": {},
+  "applicability": {
+   "checklist": true,
+   "when": {
+    "field": "sector",
+    "op": "eq",
+    "value": "beauty"
+   },
+   "outcomes": [
+    {
+     "when": {
+      "field": "sector",
+      "op": "eq",
+      "value": "beauty"
+     },
+     "status": "unknown",
+     "reason_en": "If you make creams, soaps or other cosmetics to sell, you need a state manufacturing licence first. This rule is about making products, not parlour work. Ask the state FDA before you start.",
+     "reason_mr": "तुम्ही विक्रीसाठी क्रीम, साबण किंवा इतर सौंदर्यप्रसाधने बनवत असाल, तर आधी राज्याचा उत्पादन परवाना लागतो. हा नियम वस्तू बनवण्यासाठी आहे, पार्लरच्या कामासाठी नाही. सुरू करण्याआधी राज्याच्या FDA ला विचारा.",
+     "reason_hi": "अगर आप बेचने के लिए क्रीम, साबुन या दूसरे कॉस्मेटिक बनाती हैं, तो पहले राज्य का मैन्युफैक्चरिंग लाइसेंस चाहिए. यह नियम चीज़ें बनाने के लिए है, पार्लर के काम के लिए नहीं. शुरू करने से पहले राज्य के FDA से पूछें."
+    }
+   ]
+  },
+  "source_url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf",
+  "source_title": "Cosmetics Rules, 2020",
+  "source_issuer": "Central Drugs Standard Control Organization, Ministry of Health and Family Welfare",
+  "source_doc_ref": "G.S.R. 763(E), 15 December 2020: rules 23(1), 25 and 26(a)",
+  "source_published_on": "2020-12-15",
+  "source_excerpt": "Any person who intends to manufacture cosmetics shall make an application for grant of a licence or loan licence",
+  "source_sha256": null,
+  "effective_from": "2020-12-15",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "Read the Twelfth Schedule (exemptions): our reader could not open that part of the PDF, and only a private site's summary was read. Fee left out: the Third Schedule shows Rs. 10000 for up to ten items a category. Confirm that Maharashtra FDA is the licensing authority."
+  }
+ },
+ {
+  "record_key": "crafts.toys.bis_mark",
+  "version": 1,
+  "kind": "rule",
+  "topic": "crafts",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Selling toys: BIS mark, and the exemption for artisans",
+  "title_mr": "खेळणी विकणे: BIS चिन्ह आणि कारागिरांसाठी सूट",
+  "title_hi": "खिलौने बेचना: BIS निशान और कारीगरों के लिए छूट",
+  "summary_en": "Toys sold in India must carry the BIS standard mark under a BIS licence. Toys made and sold by artisans registered with the Development Commissioner (Handicrafts) are exempt. If you make toys or dolls by hand, get that artisan registration before you sell.",
+  "summary_mr": "भारतात विकल्या जाणाऱ्या खेळण्यांवर BIS परवान्याखालील BIS मानक चिन्ह असावे लागते. विकास आयुक्त (हस्तकला) यांच्याकडे नोंदणी असलेल्या कारागिरांनी स्वतः बनवून विकलेल्या खेळण्यांना सूट आहे. तुम्ही हाताने खेळणी किंवा बाहुल्या बनवत असाल, तर विक्रीआधी ही कारागीर नोंदणी करा.",
+  "summary_hi": "भारत में बिकने वाले खिलौनों पर BIS लाइसेंस के तहत BIS मानक निशान होना चाहिए. विकास आयुक्त (हस्तशिल्प) के पास रजिस्टर्ड कारीगरों के ख़ुद बनाए और बेचे खिलौनों को छूट है. अगर आप हाथ से खिलौने या गुड़िया बनाती हैं, तो बेचने से पहले यह कारीगर रजिस्ट्रेशन करा लें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202677914901.pdf",
+  "source_title": "Strengthening India's Toy Ecosystem",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "Toys (Quality Control) Order, 2020 and its Second Amendment Order",
+  "source_published_on": "2026-07-07",
+  "source_excerpt": "It exempts products manufactured and sold by artisans registered with the Development Commissioner (Handicrafts), Ministry of Textiles.",
+  "source_sha256": null,
+  "effective_from": "2021-01-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: PIB note of 7 July 2026, page text: BIS certification compulsory; exempts products made and sold by registered artisans",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "The start date, 1 January 2021, is from the ministry release of 15 March 2023 (PIB 1907200). The order itself was not read. Registering first is our advice."
+  }
+ },
+ {
+  "record_key": "fssai.bills.registration_number",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "retired",
+  "title_en": "Write your FSSAI number on bills",
+  "title_mr": "बिलावर FSSAI क्रमांक लिहा",
+  "title_hi": "बिल पर FSSAI नंबर लिखें",
+  "summary_en": "Food businesses must print or write their 14-digit FSSAI registration or licence number on cash receipts, bills, cash memos and invoices.",
+  "summary_mr": "अन्न व्यवसायांनी पावती, बिल, कॅश मेमो आणि इनव्हॉइसवर 14 अंकी FSSAI नोंदणी किंवा परवाना क्रमांक लिहिणे आवश्यक आहे.",
+  "summary_hi": "खाद्य व्यवसायों को रसीद, बिल, कैश मेमो और इनवॉइस पर अपना 14 अंकों का FSSAI रजिस्ट्रेशन या लाइसेंस नंबर लिखना ज़रूरी है.",
+  "facts": {
+   "fssai_number_digits": 14
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://fssai.gov.in/upload/advisories/2021/10/6156936ac80bbOrder_License_Number_Print_01_10_2021.pdf",
+  "source_title": "Order on printing the FSSAI number on receipts and invoices",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "File No. 15(31)2020/FoSCoS/RCD/FSSAI, 30 September 2021",
+  "source_published_on": "2021-09-30",
+  "source_excerpt": "will come into effect from 1st January, 2022",
+  "source_sha256": null,
+  "effective_from": "2022-01-01",
+  "effective_to": null,
+  "last_verified_on": null,
+  "reviewer_name": null,
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Taken out of the app on 23 Dec 2026: the team could not open the order in two tries. Bring it back when someone has read it. Confirm the order is still in force. Copy the main sentence of the 8 June 2021 order, which sets the duty."
+  }
+ },
+ {
+  "record_key": "fssai.category.caterer",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Caterers need a State Licence; home tiffin makers can register",
+  "title_mr": "केटररला राज्य परवाना लागतो; घरगुती डबेवाल्यांना नोंदणी चालते",
+  "title_hi": "कैटरर को राज्य लाइसेंस चाहिए; घर से टिफ़िन देने वाले रजिस्ट्रेशन करा सकते हैं",
+  "summary_en": "If you work as a caterer, FSSAI asks for a State Licence at ₹5,000, even when your sales are small (up to ₹50 crore). Home-based canteens and dabba suppliers with yearly turnover up to ₹1.5 crore need only Registration, at ₹100.",
+  "summary_mr": "तुम्ही केटरर म्हणून काम करत असाल, तर विक्री कमी असली तरी (₹50 कोटीपर्यंत) FSSAI चा राज्य परवाना लागतो, शुल्क ₹5,000. वर्षाला ₹1.5 कोटीपर्यंत उलाढाल असलेल्या घरगुती खानावळी आणि डबेवाल्यांना फक्त नोंदणी लागते, शुल्क ₹100.",
+  "summary_hi": "अगर आप कैटरर का काम करती हैं, तो बिक्री कम हो तब भी (₹50 करोड़ तक) FSSAI का राज्य लाइसेंस चाहिए, फीस ₹5,000. सालाना ₹1.5 करोड़ तक टर्नओवर वाली घरेलू कैंटीन और डब्बा देने वालों को सिर्फ़ रजिस्ट्रेशन चाहिए, फीस ₹100.",
+  "facts": {
+   "caterer_state_licence_max_turnover_inr": 500000000,
+   "state_licence_fee_inr_per_year": 5000,
+   "home_canteen_registration_max_turnover_inr": 15000000,
+   "registration_fee_inr_per_year": 100
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+  "source_title": "Kind of Business Eligibility (revised)",
+  "source_issuer": "Food Safety and Standards Authority of India (FoSCoS)",
+  "source_doc_ref": "Rows 'Caterer' and 'Home Based Canteens/Dabba Wallas'",
+  "source_published_on": null,
+  "source_excerpt": "Caterer: Annual Turnover up to 50 Cr, State License, Rs. 5000 ... Home Based Canteens/Dabba Wallas: Annual Turnover up to Rs. 1.5Cr, Registration Rs. 100",
+  "source_sha256": null,
+  "effective_from": "2026-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Important if she cooks for weddings or events. Confirm that the Caterer row has no Registration option."
+  }
+ },
+ {
+  "record_key": "fssai.claims.disease",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Do not claim that your food treats or prevents a disease",
+  "title_mr": "पदार्थाने आजार बरा होतो किंवा टळतो असा दावा करू नका",
+  "title_hi": "खाने से बीमारी ठीक होने या रुकने का दावा न करें",
+  "summary_en": "You may not say that your food prevents, relieves, treats or cures a disease, unless a food regulation specifically allows that claim. All claims must be truthful and not misleading. This applies to labels and advertisements.",
+  "summary_mr": "अन्न नियमांत खास परवानगी नसेल, तर तुमचा पदार्थ आजार टाळतो, कमी करतो किंवा बरा करतो असे म्हणता येत नाही. सर्व दावे खरे असावेत आणि दिशाभूल करणारे नसावेत. हे लेबल आणि जाहिरात दोन्हींना लागू आहे.",
+  "summary_hi": "खाद्य नियमों में ख़ास इजाज़त न हो, तो आप यह नहीं कह सकतीं कि आपका खाना बीमारी रोकता, कम करता या ठीक करता है. सभी दावे सच्चे हों और गुमराह करने वाले न हों. यह लेबल और विज्ञापन दोनों पर लागू है.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf",
+  "source_title": "FSS (Advertising and Claims) Regulations, 2018: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulations 4(1) and 10(1)",
+  "source_published_on": null,
+  "source_excerpt": "Claims must be truthful, unambiguous, meaningful, not misleading and help consumers to comprehend the information provided.",
+  "source_sha256": null,
+  "effective_from": "2019-07-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "The compendium read is dated 14 Dec 2022. Check whether FSSAI has published a newer version. Copy regulation 10(1) as well."
+  }
+ },
+ {
+  "record_key": "fssai.claims.home_made",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Take care with the words home-made, natural and traditional",
+  "title_mr": "होममेड, नॅचरल, पारंपरिक हे शब्द जपून वापरा",
+  "title_hi": "होममेड, नैचुरल, पारंपरिक शब्द सँभलकर इस्तेमाल करें",
+  "summary_en": "Do not use words such as home-made or home-cooked if they could give buyers a wrong impression. A food made from several ingredients may not be called natural. Traditional is allowed only if the recipe or process has existed largely unchanged for at least 30 years.",
+  "summary_mr": "होममेड किंवा घरगुती असे शब्द ग्राहकांचा गैरसमज करू शकत असतील तर वापरू नका. अनेक घटकांपासून बनवलेल्या पदार्थाला नॅचरल म्हणता येत नाही. पाककृती किंवा पद्धत किमान 30 वर्षे फारशी न बदलता चालत आली असेल तरच पारंपरिक म्हणता येते.",
+  "summary_hi": "होममेड या घर का बना जैसे शब्द ग्राहकों को ग़लत धारणा दे सकते हों तो इस्तेमाल न करें. कई चीज़ों से बने खाने को नैचुरल नहीं कहा जा सकता. रेसिपी या तरीक़ा कम से कम 30 साल से लगभग बिना बदले चला आ रहा हो तभी पारंपरिक कहा जा सकता है.",
+  "facts": {
+   "traditional_min_years": 30
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf",
+  "source_title": "FSS (Advertising and Claims) Regulations, 2018: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulation 9(2) and Schedule V, items 1 and 5",
+  "source_published_on": null,
+  "source_excerpt": "Composite foods shall not themselves be described directly or by implication as \"natural\"",
+  "source_sha256": null,
+  "effective_from": "2019-07-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Matters for our own catalogue text: the app should not add these words by itself. The compendium read is dated 14 Dec 2022; check for a newer version. Copy regulation 9(2) as well."
+  }
+ },
+ {
+  "record_key": "fssai.hygiene.home_kitchen",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Basic hygiene rules for a small food maker's kitchen",
+  "title_mr": "छोट्या अन्न उत्पादकाच्या स्वयंपाकघरासाठी मूलभूत स्वच्छता नियम",
+  "title_hi": "छोटे खाद्य उत्पादक की रसोई के लिए बुनियादी सफ़ाई नियम",
+  "summary_en": "Keep the kitchen clean and free of insects, with nets on windows and doors. Use drinking-quality water and keep stored food covered. Wear a clean apron, gloves and head cover, and wash your hands. Anyone with an infection must not handle food.",
+  "summary_mr": "स्वयंपाकघर स्वच्छ आणि कीटकमुक्त ठेवा, खिडक्या व दारांना जाळी लावा. पिण्यायोग्य पाणी वापरा आणि साठवलेले अन्न झाकून ठेवा. स्वच्छ एप्रन, हातमोजे आणि डोके झाकणारी टोपी वापरा, हात धुवा. संसर्ग असलेल्या व्यक्तीने अन्न हाताळू नये.",
+  "summary_hi": "रसोई साफ़ और कीड़ों से मुक्त रखें, खिड़की और दरवाज़ों पर जाली लगाएँ. पीने लायक़ पानी इस्तेमाल करें और रखा हुआ खाना ढककर रखें. साफ़ एप्रन, दस्ताने और सिर ढकने की टोपी पहनें, हाथ धोएँ. संक्रमण वाला व्यक्ति खाना न छुए.",
+  "facts": {},
+  "applicability": {
+   "checklist": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "sector",
+      "op": "eq",
+      "value": "home_food"
+     },
+     "status": "required",
+     "reason_en": "Small food makers must follow basic hygiene rules: clean kitchen, safe water, covered food, clean hands.",
+     "reason_mr": "छोट्या अन्न उत्पादकांनी मूलभूत स्वच्छता नियम पाळावेत: स्वच्छ स्वयंपाकघर, सुरक्षित पाणी, झाकलेले अन्न, स्वच्छ हात.",
+     "reason_hi": "छोटे खाद्य उत्पादकों को बुनियादी सफ़ाई नियम मानने होते हैं: साफ़ रसोई, सुरक्षित पानी, ढका खाना, साफ़ हाथ."
+    }
+   ]
+  },
+  "source_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf",
+  "source_title": "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Schedule 4, Part I",
+  "source_published_on": null,
+  "source_excerpt": "Equipment and machinery when employed shall be of such design which will permit easy cleaning.",
+  "source_sha256": null,
+  "effective_from": "2011-08-05",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "regulation_commencement_to_confirm",
+   "notes": "Read Schedule 4 Part I in full. The summary covers only the points that fit a home kitchen. The excerpt is one line of it; add the lines on water, pests and personal hygiene."
+  }
+ },
+ {
+  "record_key": "fssai.labelling.prepacked",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "What the label on packed food must show",
+  "title_mr": "पॅक केलेल्या पदार्थाच्या लेबलवर काय असावे",
+  "title_hi": "पैक किए खाने के लेबल पर क्या होना चाहिए",
+  "summary_en": "Food you pack before sale needs a label with: name of the food, ingredients, nutrition information, veg or non-veg mark, additives, your name and address, FSSAI logo and number, net quantity, retail price, customer care contact, batch number, packing date and use-by date. Name allergens such as milk, nuts, soy or wheat after the word Contains. Very small packs have some exemptions.",
+  "summary_mr": "विक्रीपूर्वी पॅक केलेल्या पदार्थाच्या लेबलवर हे असावे: पदार्थाचे नाव, घटक, पोषण माहिती, शाकाहारी किंवा मांसाहारी चिन्ह, ॲडिटिव्ह, तुमचे नाव व पत्ता, FSSAI लोगो व क्रमांक, निव्वळ वजन, विक्री किंमत, ग्राहक संपर्क, बॅच क्रमांक, पॅकिंगची तारीख आणि वापरण्याची अंतिम तारीख. दूध, सुकामेवा, सोया किंवा गहू यांसारखे ॲलर्जी घटक Contains या शब्दानंतर लिहा. अगदी लहान पॅकना काही सूट आहे.",
+  "summary_hi": "बेचने से पहले पैक किए खाने के लेबल पर यह हो: खाने का नाम, सामग्री, पोषण जानकारी, शाकाहारी या मांसाहारी निशान, एडिटिव, आपका नाम और पता, FSSAI लोगो और नंबर, शुद्ध मात्रा, बिक्री मूल्य, ग्राहक सेवा संपर्क, बैच नंबर, पैकिंग की तारीख और इस्तेमाल की आख़िरी तारीख. दूध, मेवे, सोया या गेहूँ जैसे एलर्जी वाले घटक Contains शब्द के बाद लिखें. बहुत छोटे पैक को कुछ छूट है.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf",
+  "source_title": "FSS (Labelling and Display) Regulations, 2020: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulations 4(1), 5(1) to 5(10), 5(14) and 8",
+  "source_published_on": null,
+  "source_excerpt": "Every pre-packaged food shall be labeled with information as required under these regulations unless otherwise provided",
+  "source_sha256": null,
+  "effective_from": "2021-11-17",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "gazette_plus_one_year_to_confirm",
+   "notes": "Check three things. (1) The compendium says some changes start on 1 July 2027 or 1 July 2028: make sure this list is what applies today. (2) effective_from assumes one year after the 17 Nov 2020 gazette. (3) Whether freshly made food handed over the same day counts as pre-packaged is not covered here; the app should not answer that."
+  }
+ },
+ {
+  "record_key": "fssai.packaging.newspaper",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Do not wrap food in newspaper",
+  "title_mr": "पदार्थ वर्तमानपत्रात गुंडाळू नका",
+  "title_hi": "खाना अख़बार में न लपेटें",
+  "summary_en": "Do not use newspaper to wrap, cover or store food, or to soak up oil. Use food-grade packaging.",
+  "summary_mr": "पदार्थ गुंडाळण्यासाठी, झाकण्यासाठी, साठवण्यासाठी किंवा तेल टिपण्यासाठी वर्तमानपत्र वापरू नका. फूड-ग्रेड पॅकिंग वापरा.",
+  "summary_hi": "खाना लपेटने, ढकने, रखने या तेल सोखने के लिए अख़बार का इस्तेमाल न करें. फ़ूड-ग्रेड पैकिंग इस्तेमाल करें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269364&reg=48&lang=2",
+  "source_title": "FSSAI directs stakeholders to discontinue the use of newspaper for packaging or serving food products",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "PIB release 2269364, on the FSS (Packaging) Regulations, 2018",
+  "source_published_on": "2026-06-05",
+  "source_excerpt": "strictly prohibits the use of newspaper or any such material for food storing and wrapping of food",
+  "source_sha256": null,
+  "effective_from": "2026-06-05",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "publication",
+   "notes": "The ban itself comes from the 2018 regulations; the date shown is the press release. Replace it with the date from the regulations if you find it."
+  }
+ },
+ {
+  "record_key": "fssai.penalty.no_registration",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Fine for selling food without FSSAI registration",
+  "title_mr": "FSSAI नोंदणीशिवाय खाद्यपदार्थ विकल्यास दंड",
+  "title_hi": "FSSAI रजिस्ट्रेशन के बिना खाना बेचने पर जुर्माना",
+  "summary_en": "Selling food without FSSAI registration can bring a penalty of up to ₹2 lakh. This is the maximum; the officer decides the amount. If your business needs a licence and you sell without one, the penalty can go up to ₹10 lakh. Registration costs ₹100 a year, so register before you sell.",
+  "summary_mr": "FSSAI नोंदणीशिवाय खाद्यपदार्थ विकल्यास ₹2 लाखांपर्यंत दंड होऊ शकतो. ही कमाल मर्यादा आहे; रक्कम अधिकारी ठरवतात. तुमच्या व्यवसायाला परवाना लागत असेल आणि तो न घेता विक्री केली, तर दंड ₹10 लाखांपर्यंत जाऊ शकतो. नोंदणीचे शुल्क वर्षाला ₹100 आहे, म्हणून विक्रीआधी नोंदणी करा.",
+  "summary_hi": "FSSAI रजिस्ट्रेशन के बिना खाना बेचने पर ₹2 लाख तक का जुर्माना हो सकता है. यह अधिकतम सीमा है; रक़म अधिकारी तय करते हैं. अगर आपके काम के लिए लाइसेंस ज़रूरी है और आप बिना लाइसेंस बेचती हैं, तो जुर्माना ₹10 लाख तक हो सकता है. रजिस्ट्रेशन की फ़ीस साल के ₹100 है, इसलिए बेचने से पहले रजिस्ट्रेशन करें.",
+  "facts": {
+   "no_registration_max_penalty_inr": 200000,
+   "no_licence_max_penalty_inr": 1000000,
+   "registration_fee_inr_per_year": 100
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.mohfw-dohfw.gov.in/static/uploads/2026/10/909196b66389b2a2fdcdbde474952184.pdf",
+  "source_title": "The Food Safety and Standards Act, 2006 (amended text)",
+  "source_issuer": "Ministry of Health and Family Welfare",
+  "source_doc_ref": "Sections 31(2), 58 and 63; section 63 as amended by Act 18 of 2023",
+  "source_published_on": null,
+  "source_excerpt": "for the contravention of which no penalty has been separately provided in this Chapter, shall be liable to a penalty which may extend to two lakh rupees.",
+  "source_sha256": null,
+  "effective_from": "2023-11-07",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Sections 31(2), 49, 58 and 63 of the Act; fee in Schedule 3 of the licensing regulations",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "Section 63 (up to ten lakh, no jail since 7 Nov 2023) leaves out small makers who only need registration under section 31(2). The Act names no separate fine for them, so section 58, the general penalty, applies: this step is our reading. Regulation 2.1.2(1) cites section 55, which has the same two lakh limit. The Jan Vishwas Act 2026 is reported to change sections 39, 60 and 62 only."
+  }
+ },
+ {
+  "record_key": "fssai.registration.display_certificate",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Display your FSSAI registration certificate",
+  "title_mr": "FSSAI नोंदणी प्रमाणपत्र दिसेल असे लावा",
+  "title_hi": "FSSAI रजिस्ट्रेशन प्रमाणपत्र सामने लगाएँ",
+  "summary_en": "Once you are registered, display the FSSAI registration certificate and photo ID card where you make or sell the food.",
+  "summary_mr": "नोंदणी झाल्यावर FSSAI नोंदणी प्रमाणपत्र आणि फोटो ओळखपत्र तुम्ही पदार्थ बनवता किंवा विकता त्या जागी दिसेल असे लावा.",
+  "summary_hi": "रजिस्ट्रेशन होने पर FSSAI रजिस्ट्रेशन प्रमाणपत्र और फोटो पहचान पत्र उस जगह लगाएँ जहाँ आप खाना बनाती या बेचती हैं.",
+  "facts": {},
+  "applicability": {
+   "checklist": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "sector",
+      "op": "eq",
+      "value": "home_food"
+     },
+     "status": "required",
+     "reason_en": "After you register, display the certificate and photo ID card where you make or sell the food.",
+     "reason_mr": "नोंदणी झाल्यावर प्रमाणपत्र आणि फोटो ओळखपत्र पदार्थ बनवता किंवा विकता त्या जागी लावा.",
+     "reason_hi": "रजिस्ट्रेशन के बाद प्रमाणपत्र और फोटो पहचान पत्र वहाँ लगाएँ जहाँ आप खाना बनाती या बेचती हैं."
+    }
+   ]
+  },
+  "source_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf",
+  "source_title": "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulation 2.1.1(5)",
+  "source_published_on": null,
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.1(5) (display of certificate and photo ID card).",
+  "source_sha256": null,
+  "effective_from": "2011-08-05",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "regulation_commencement_to_confirm",
+   "notes": "Confirm the wording of regulation 2.1.1(5)."
+  }
+ },
+ {
+  "record_key": "fssai.registration.how_to_apply",
+  "version": 1,
+  "kind": "procedure",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "FSSAI registration: what you need and how long it takes",
+  "title_mr": "FSSAI नोंदणी: काय लागते आणि किती वेळ लागतो",
+  "title_hi": "FSSAI रजिस्ट्रेशन: क्या चाहिए और कितना समय लगता है",
+  "summary_en": "Apply in Form A with your photo, a copy of a photo ID, your address, the food items you make and a signed hygiene declaration. The authority should grant, refuse or order an inspection within 7 days. If it orders an inspection, it should decide within 30 days.",
+  "summary_mr": "Form A मध्ये अर्ज करा. सोबत तुमचा फोटो, फोटो ओळखपत्राची प्रत, पत्ता, तुम्ही बनवता ते पदार्थ आणि स्वच्छतेचे सही केलेले घोषणापत्र द्या. 7 दिवसांत अधिकारी नोंदणी देतात, नाकारतात किंवा तपासणी सांगतात. तपासणी सांगितल्यास 30 दिवसांत निर्णय व्हायला हवा.",
+  "summary_hi": "Form A में आवेदन करें. साथ में अपनी फोटो, फोटो पहचान पत्र की कॉपी, पता, आप जो चीज़ें बनाती हैं उनकी सूची और सफ़ाई का हस्ताक्षर किया हुआ घोषणापत्र दें. 7 दिनों में अधिकारी रजिस्ट्रेशन देते हैं, मना करते हैं या जाँच का आदेश देते हैं. जाँच हो तो 30 दिनों में फ़ैसला होना चाहिए.",
+  "facts": {
+   "first_response_days": 7,
+   "decision_after_inspection_days": 30
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf",
+  "source_title": "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulation 2.1.1 and Form A",
+  "source_published_on": null,
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.1(1) to 2.1.1(4) and Form A.",
+  "source_sha256": null,
+  "effective_from": "2011-08-05",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "regulation_commencement_to_confirm",
+   "notes": "Compare the document list with what the FoSCoS website asks for today for home food makers. Confirm the 7 and 30 day limits. effective_from is the start of the 2011 regulations; the 2026 amendment may have changed this clause."
+  }
+ },
+ {
+  "record_key": "fssai.registration.turnover_threshold",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "retired",
+  "title_en": "FSSAI registration limit (old, up to 31 Mar 2026)",
+  "title_mr": "FSSAI नोंदणी मर्यादा (जुनी, 31 मार्च 2026 पर्यंत)",
+  "title_hi": "FSSAI रजिस्ट्रेशन सीमा (पुरानी, 31 मार्च 2026 तक)",
+  "summary_en": "Until 31 March 2026, FSSAI Registration applied up to ₹12 lakh yearly turnover.",
+  "summary_mr": "31 मार्च 2026 पर्यंत FSSAI नोंदणी ₹12 लाख वार्षिक उलाढालीपर्यंत लागू होती.",
+  "summary_hi": "31 मार्च 2026 तक FSSAI रजिस्ट्रेशन ₹12 लाख सालाना टर्नओवर तक लागू था.",
+  "facts": {
+   "registration_max_turnover_inr": 1200000
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://mail.fssai.gov.in/upload/uploadfiles/files/Eligibility_Kind_Business_04_05_2020.pdf",
+  "source_title": "Eligibility: Kind of Business (2020)",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Eligibility_Kind_Business_04_05_2020.pdf",
+  "source_published_on": "2020-05-04",
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER from the 2020 eligibility document (Registration: turnover up to Rs. 12 lakh).",
+  "source_sha256": null,
+  "effective_from": "2011-08-05",
+  "effective_to": "2026-03-31",
+  "last_verified_on": null,
+  "reviewer_name": null,
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "notes": "effective_from is the FSS (Licensing & Registration) Regulations 2011 commencement; reviewer must confirm."
+  }
+ },
+ {
+  "record_key": "fssai.registration.turnover_threshold",
+  "version": 2,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "FSSAI: registration or licence by yearly turnover, and the yearly fee",
+  "title_mr": "FSSAI: वार्षिक उलाढालीनुसार नोंदणी की परवाना, आणि वार्षिक शुल्क",
+  "title_hi": "FSSAI: सालाना टर्नओवर के हिसाब से रजिस्ट्रेशन या लाइसेंस, और सालाना फीस",
+  "summary_en": "Food businesses with yearly turnover up to ₹1.5 crore need FSSAI Registration, not a licence. The fee is ₹100 per year. Above ₹1.5 crore up to ₹50 crore needs a State Licence. The old ₹12 lakh limit no longer applies.",
+  "summary_mr": "वर्षाला ₹1.5 कोटीपर्यंत उलाढाल असलेल्या अन्न व्यवसायाला FSSAI नोंदणी लागते, परवाना नाही. शुल्क वर्षाला ₹100 आहे. ₹1.5 कोटीहून जास्त ते ₹50 कोटीपर्यंत राज्य परवाना लागतो. जुनी ₹12 लाखांची मर्यादा आता लागू नाही.",
+  "summary_hi": "सालाना ₹1.5 करोड़ तक टर्नओवर वाले खाद्य व्यवसाय को FSSAI रजिस्ट्रेशन चाहिए, लाइसेंस नहीं. फीस ₹100 प्रति वर्ष है. ₹1.5 करोड़ से ज़्यादा और ₹50 करोड़ तक राज्य लाइसेंस चाहिए. पुरानी ₹12 लाख की सीमा अब लागू नहीं है.",
+  "facts": {
+   "registration_max_turnover_inr": 15000000,
+   "state_licence_max_turnover_inr": 500000000,
+   "registration_fee_inr_per_year": 100,
+   "state_licence_fee_inr_per_year": 5000,
+   "previous_registration_max_turnover_inr": 1200000
+  },
+  "applicability": {
+   "checklist": true,
+   "when": {
+    "field": "sector",
+    "op": "eq",
+    "value": "home_food"
+   },
+   "outcomes": [
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "missing"
+     },
+     "status": "required",
+     "reason_en": "Every food business needs FSSAI before selling. If your yearly sales stay within {{fact:registration_max_turnover_inr}}, it is Registration (not a licence), fee {{fact:registration_fee_inr_per_year}} per year. Tell us your expected yearly sales to confirm. Apply on FoSCoS.",
+     "reason_mr": "प्रत्येक खाद्य व्यवसायाला विक्रीपूर्वी FSSAI लागते. वार्षिक विक्री {{fact:registration_max_turnover_inr}} च्या आत राहिल्यास नोंदणी लागते (परवाना नाही), शुल्क वर्षाला {{fact:registration_fee_inr_per_year}}. खात्री करण्यासाठी तुमची अपेक्षित वार्षिक विक्री सांगा. FoSCoS वर अर्ज करा.",
+     "reason_hi": "हर खाने के व्यवसाय को बेचने से पहले FSSAI चाहिए. सालाना बिक्री {{fact:registration_max_turnover_inr}} के अंदर रहे तो रजिस्ट्रेशन चाहिए (लाइसेंस नहीं), फ़ीस साल की {{fact:registration_fee_inr_per_year}}. पक्का करने के लिए अपनी अनुमानित सालाना बिक्री बताएँ. FoSCoS पर आवेदन करें."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "lte",
+      "fact": "registration_max_turnover_inr"
+     },
+     "status": "required",
+     "reason_en": "Your expected yearly sales are within {{fact:registration_max_turnover_inr}}, so you need FSSAI Registration (not a licence). Fee: {{fact:registration_fee_inr_per_year}} per year. Apply on FoSCoS.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:registration_max_turnover_inr}} च्या आत आहे, म्हणून FSSAI नोंदणी लागेल (परवाना नाही). शुल्क: वर्षाला {{fact:registration_fee_inr_per_year}}. FoSCoS वर अर्ज करा.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:registration_max_turnover_inr}} के अंदर है, इसलिए FSSAI रजिस्ट्रेशन चाहिए (लाइसेंस नहीं). फीस: {{fact:registration_fee_inr_per_year}} प्रति वर्ष. FoSCoS पर आवेदन करें."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "lte",
+      "fact": "state_licence_max_turnover_inr"
+     },
+     "status": "required",
+     "reason_en": "Your expected yearly sales are above {{fact:registration_max_turnover_inr}}, so you need an FSSAI State Licence.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:registration_max_turnover_inr}} पेक्षा जास्त आहे, म्हणून FSSAI राज्य परवाना लागेल.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:registration_max_turnover_inr}} से ज़्यादा है, इसलिए FSSAI राज्य लाइसेंस चाहिए."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "gt",
+      "fact": "state_licence_max_turnover_inr"
+     },
+     "status": "required",
+     "reason_en": "Above {{fact:state_licence_max_turnover_inr}} a Central Licence applies. Please consult a CA.",
+     "reason_mr": "{{fact:state_licence_max_turnover_inr}} पेक्षा जास्त उलाढालीसाठी केंद्रीय परवाना लागतो. कृपया CA चा सल्ला घ्या.",
+     "reason_hi": "{{fact:state_licence_max_turnover_inr}} से ज़्यादा पर केंद्रीय लाइसेंस लागू होता है. कृपया CA से सलाह लें."
+    }
+   ]
+  },
+  "source_url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+  "source_title": "Kind of Business Eligibility (revised)",
+  "source_issuer": "Food Safety and Standards Authority of India (FoSCoS)",
+  "source_doc_ref": "Revised_2ndApril2026KindofBusinessEligibility.pdf (pages marked 'Updated on 01.04.2026')",
+  "source_published_on": null,
+  "source_excerpt": "Annual Turnover up to Rs. 1.5Cr ... Registration Rs. 100 ... Annual Turnover more than 1.5 Cr to 50 Cr ... State License Rs. 5000",
+  "source_sha256": null,
+  "effective_from": "2026-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "notes": "Reviewer: open the PDF, re-copy the excerpt verbatim, record the SHA-256, and confirm the 13 Mar 2026 FSSAI order as the effective-date source."
+  }
+ },
+ {
+  "record_key": "fssai.registration.validity",
+  "version": 1,
+  "kind": "rule",
+  "topic": "fssai",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "FSSAI registration: how long it stays valid",
+  "title_mr": "FSSAI नोंदणी किती काळ वैध राहते",
+  "title_hi": "FSSAI रजिस्ट्रेशन कितने समय तक मान्य है",
+  "summary_en": "An FSSAI registration does not expire and needs no renewal. It stays valid unless it is suspended, cancelled or surrendered. You must still pay the yearly fee of ₹100 on time, or the registration is suspended.",
+  "summary_mr": "FSSAI नोंदणीची मुदत संपत नाही आणि नूतनीकरण लागत नाही. ती निलंबित, रद्द किंवा परत केली नाही तर वैध राहते. मात्र वर्षाचे ₹100 शुल्क वेळेवर भरावे लागते, नाहीतर नोंदणी निलंबित होते.",
+  "summary_hi": "FSSAI रजिस्ट्रेशन की मियाद ख़त्म नहीं होती और रिन्यूअल नहीं कराना पड़ता. निलंबित, रद्द या वापस न किया जाए तो यह मान्य रहता है. लेकिन ₹100 की सालाना फीस समय पर भरनी होगी, नहीं तो रजिस्ट्रेशन निलंबित हो जाता है.",
+  "facts": {
+   "registration_fee_inr_per_year": 100
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf",
+  "source_title": "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium",
+  "source_issuer": "Food Safety and Standards Authority of India",
+  "source_doc_ref": "Regulation 2.1.7 and Schedule 3; FSSAI FAQ order of 27 March 2026",
+  "source_published_on": null,
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.7 (validity, annual fee, suspension) and Schedule 3 (registration fee).",
+  "source_sha256": null,
+  "effective_from": "2026-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Confirm both halves: no renewal, but suspension if the yearly fee is not paid. Regulation 2.1.7 also mentions an annual return; check whether that applies to registered (not licensed) businesses. Second source: fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+  }
+ },
+ {
+  "record_key": "gst.composition.scheme",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "GST composition scheme: simpler tax for small registered sellers",
+  "title_mr": "GST कंपोझिशन योजना: लहान नोंदणीकृत विक्रेत्यांसाठी सोपा कर",
+  "title_hi": "GST कंपोज़िशन योजना: छोटे रजिस्टर्ड विक्रेताओं के लिए आसान टैक्स",
+  "summary_en": "A GST-registered business in Maharashtra with turnover up to ₹1.5 crore in the previous financial year can choose the composition scheme. Makers of ice cream, pan masala and tobacco goods cannot. You need this only if you have to register for GST at all.",
+  "summary_mr": "मागील आर्थिक वर्षात ₹1.5 कोटीपर्यंत उलाढाल असलेला महाराष्ट्रातील GST नोंदणीकृत व्यवसाय कंपोझिशन योजना निवडू शकतो. आइस्क्रीम, पान मसाला आणि तंबाखू उत्पादने बनवणाऱ्यांना ती मिळत नाही. GST नोंदणी लागत असेल तरच याची गरज आहे.",
+  "summary_hi": "पिछले वित्त वर्ष में ₹1.5 करोड़ तक टर्नओवर वाला महाराष्ट्र का GST रजिस्टर्ड व्यवसाय कंपोज़िशन योजना चुन सकता है. आइसक्रीम, पान मसाला और तंबाकू उत्पाद बनाने वाले इसे नहीं ले सकते. इसकी ज़रूरत तभी है जब आपको GST रजिस्ट्रेशन कराना पड़े.",
+  "facts": {
+   "composition_max_turnover_inr": 15000000
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf",
+  "source_title": "Notification No. 14/2019-Central Tax",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "14/2019-Central Tax, 7 March 2019",
+  "source_published_on": "2019-03-07",
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER: the one crore and fifty lakh rupees limit and the table of excluded goods.",
+  "source_sha256": null,
+  "effective_from": "2019-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Tax rates are left out on purpose: the official FAQ we found with rates is from 2017 and out of date. Check whether later notifications added more excluded goods."
+  }
+ },
+ {
+  "record_key": "gst.ecommerce.small_sellers",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Selling goods on online marketplaces without GST registration",
+  "title_mr": "GST नोंदणीशिवाय ऑनलाइन मार्केटप्लेसवर वस्तू विकणे",
+  "title_hi": "बिना GST रजिस्ट्रेशन ऑनलाइन मार्केटप्लेस पर सामान बेचना",
+  "summary_en": "If your turnover is under the GST limit, you can sell goods through an online marketplace without GST registration, on conditions. You need a PAN, you must first get an enrolment number on the GST portal, and you may sell only within one State. Food-delivery apps may be treated differently, so ask a CA about those.",
+  "summary_mr": "तुमची उलाढाल GST मर्यादेच्या आत असेल, तर काही अटींवर GST नोंदणीशिवाय ऑनलाइन मार्केटप्लेसवर वस्तू विकता येतात. PAN लागतो, आधी GST पोर्टलवर एनरोलमेंट क्रमांक घ्यावा लागतो, आणि फक्त एकाच राज्यात विक्री करता येते. फूड-डिलिव्हरी ॲपसाठी नियम वेगळे असू शकतात, त्याबद्दल CA ला विचारा.",
+  "summary_hi": "अगर आपका टर्नओवर GST सीमा के अंदर है, तो कुछ शर्तों पर बिना GST रजिस्ट्रेशन ऑनलाइन मार्केटप्लेस पर सामान बेच सकती हैं. PAN चाहिए, पहले GST पोर्टल से एनरोलमेंट नंबर लेना होगा, और सिर्फ़ एक ही राज्य में बिक्री कर सकती हैं. फ़ूड-डिलीवरी ऐप के लिए नियम अलग हो सकते हैं, इसके बारे में CA से पूछें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf",
+  "source_title": "Notification No. 34/2023-Central Tax",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "34/2023-Central Tax, 31 July 2023",
+  "source_published_on": "2023-07-31",
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER: the exemption and conditions (i) to (vii).",
+  "source_sha256": null,
+  "effective_from": "2023-10-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Best checked by a CA. The notification covers goods sold through operators that collect tax under section 52. Cooked food through delivery apps may fall under section 9(5) instead; we have not confirmed that, so the record sends her to a CA."
+  }
+ },
+ {
+  "record_key": "gst.handicraft.interstate",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Handmade goods: selling to another state without GST registration",
+  "title_mr": "हस्तकला वस्तू: GST नोंदणीशिवाय दुसऱ्या राज्यात विक्री",
+  "title_hi": "हाथ से बनी चीज़ें: बिना GST रजिस्ट्रेशन दूसरे राज्य में बिक्री",
+  "summary_en": "Some handmade goods, such as hand embroidery, hand-printed cloth, pottery and handmade toys, can be sold to other states without GST registration while your total turnover stays within the GST limit. You need a PAN and must make an e-way bill. Ask a CA whether your product is on the official list.",
+  "summary_mr": "हाताने केलेली भरतकामाची वस्त्रे, हाताने छापलेले कापड, मातीची भांडी आणि हाताने बनवलेली खेळणी अशा काही हस्तकला वस्तू एकूण उलाढाल GST मर्यादेच्या आत असेपर्यंत GST नोंदणीशिवाय दुसऱ्या राज्यात विकता येतात. PAN लागतो आणि ई-वे बिल बनवावे लागते. तुमची वस्तू अधिकृत यादीत आहे का ते CA ला विचारा.",
+  "summary_hi": "हाथ की कढ़ाई, हाथ से छपा कपड़ा, मिट्टी के बर्तन और हाथ से बने खिलौने जैसी कुछ चीज़ें कुल टर्नओवर GST सीमा के अंदर रहने तक बिना GST रजिस्ट्रेशन दूसरे राज्य में बेची जा सकती हैं. PAN चाहिए और ई-वे बिल बनाना होता है. आपकी चीज़ आधिकारिक सूची में है या नहीं, CA से पूछें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2018.pdf",
+  "source_title": "Notification No. 56/2018-Central Tax",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "56/2018-Central Tax, 23 October 2018, paras 1 and 2 and the table",
+  "source_published_on": "2018-10-23",
+  "source_excerpt": "such persons making inter-State taxable supplies of handicraft goods ... shall obtain a Permanent Account Number and generate an e-way bill",
+  "source_sha256": null,
+  "effective_from": "2018-10-23",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "Best checked by a CA: whether later notifications changed the list, and which turnover limit applies (the text points to section 22(1)). effective_from is the notification date."
+  }
+ },
+ {
+  "record_key": "gst.rates.beauty_services",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "GST rate on salon and beauty services",
+  "title_mr": "सलून आणि ब्युटी सेवांवरील GST दर",
+  "title_hi": "सैलून और ब्यूटी सेवाओं पर GST दर",
+  "summary_en": "The GST rate on salon and beauty services is 5%. At this rate you cannot claim back the GST you paid on your purchases. You charge GST only if you are registered for it.",
+  "summary_mr": "सलून आणि ब्युटी सेवांवर GST दर 5% आहे. या दरात तुम्ही खरेदीवर भरलेला GST परत मिळवू शकत नाही. तुमची GST नोंदणी असेल तरच तुम्ही GST आकारता.",
+  "summary_hi": "सैलून और ब्यूटी सेवाओं पर GST दर 5% है. इस दर में आप अपनी ख़रीद पर दिया GST वापस नहीं ले सकतीं. GST आप तभी लेती हैं जब आपका GST रजिस्ट्रेशन हो.",
+  "facts": {
+   "gst_rate_percent": 5
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf",
+  "source_title": "FAQs on the GST rate changes",
+  "source_issuer": "GST Council",
+  "source_doc_ref": "Question 72",
+  "source_published_on": null,
+  "source_excerpt": "Beauty and physical well-being services including services of health clubs, salons, barbers, fitness centers, yoga, etc.",
+  "source_sha256": null,
+  "effective_from": "2025-09-22",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Question 72: 5% without input tax credit",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "The answer names salons and barbers and ends with etc.; it does not say beauty parlour. It was 18% before 22 September 2025."
+  }
+ },
+ {
+  "record_key": "gst.rates.common_goods",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "GST rate on sweets, snacks, cakes and clothes",
+  "title_mr": "मिठाई, फरसाण, केक आणि कपड्यांवरील GST दर",
+  "title_hi": "मिठाई, नमकीन, केक और कपड़ों पर GST दर",
+  "summary_en": "The GST rate is 5% on sweets (mithai such as ladoo, pedha and barfi), namkeen, cakes and biscuits, and on clothes priced up to ₹2,500 a piece. You charge GST only if you are registered for it. Below the registration limit, you do not add GST to your price.",
+  "summary_mr": "मिठाई (लाडू, पेढे, बर्फी अशी), फरसाण, केक आणि बिस्किटांवर, तसेच प्रति नग ₹2,500 पर्यंत किंमतीच्या कपड्यांवर GST दर 5% आहे. तुमची GST नोंदणी असेल तरच तुम्ही GST आकारता. नोंदणीच्या मर्यादेखाली असाल तर किंमतीत GST जोडायचा नाही.",
+  "summary_hi": "मिठाई (लड्डू, पेड़ा, बर्फ़ी जैसी), नमकीन, केक और बिस्कुट पर, और ₹2,500 प्रति पीस तक के कपड़ों पर GST दर 5% है. GST आप तभी लेती हैं जब आपका GST रजिस्ट्रेशन हो. रजिस्ट्रेशन की सीमा से नीचे हैं तो दाम में GST न जोड़ें.",
+  "facts": {
+   "gst_rate_percent": 5,
+   "clothes_max_price_inr": 2500
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20(RATE)%20-1759486719.pdf",
+  "source_title": "Notification No. 9/2025-Integrated Tax (Rate)",
+  "source_issuer": "Central Board of Indirect Taxes and Customs",
+  "source_doc_ref": "Schedule I (5%), entries 123, 142, 143, 388 and 389",
+  "source_published_on": "2025-09-17",
+  "source_excerpt": "Articles of apparel and clothing accessories, not knitted or crocheted, of sale value not exceeding Rs. 2500 per piece",
+  "source_sha256": null,
+  "effective_from": "2025-09-22",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Schedule I, entries 123, 142, 143, 388 and 389",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "The notification says sweetmeats; it does not name modak. Counting modak as a sweet is our reading, and so are the examples ladoo, pedha and barfi. Food served by a restaurant or caterer is a service with its own rate and is not covered here. A private list of the 1 Nov 2026 changes shows none for these goods; confirm on an official page. The composition scheme works differently."
+  }
+ },
+ {
+  "record_key": "gst.registration.goods_threshold",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "GST registration limit for sellers of goods",
+  "title_mr": "वस्तू विकणाऱ्यांसाठी GST नोंदणी मर्यादा",
+  "title_hi": "सामान बेचने वालों के लिए GST रजिस्ट्रेशन सीमा",
+  "summary_en": "If you only sell goods, GST registration is not required until your yearly turnover crosses ₹40 lakh, in states like Maharashtra. Some cases need registration anyway, for example certain e-commerce sales.",
+  "summary_mr": "तुम्ही फक्त वस्तू विकत असाल, तर महाराष्ट्रासारख्या राज्यांत वार्षिक उलाढाल ₹40 लाख ओलांडेपर्यंत GST नोंदणी आवश्यक नाही. काही प्रकरणांत, उदा. काही ई-कॉमर्स विक्रीत, नोंदणी तरीही लागते.",
+  "summary_hi": "अगर आप सिर्फ़ सामान बेचती हैं, तो महाराष्ट्र जैसे राज्यों में सालाना टर्नओवर ₹40 लाख पार होने तक GST रजिस्ट्रेशन ज़रूरी नहीं. कुछ मामलों में, जैसे कुछ ई-कॉमर्स बिक्री, रजिस्ट्रेशन फिर भी चाहिए.",
+  "facts": {
+   "goods_only_threshold_inr": 4000000
+  },
+  "applicability": {
+   "checklist": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "sector",
+      "op": "in",
+      "value": [
+       "beauty",
+       "other"
+      ]
+     },
+     "status": "unknown",
+     "reason_en": "If you sell only goods, the GST limit is {{fact:goods_only_threshold_inr}} a year. If you sell any service, for example beauty work or stitching for customers, the lower limit for services applies.",
+     "reason_mr": "तुम्ही फक्त वस्तू विकत असाल, तर GST ची मर्यादा वर्षाला {{fact:goods_only_threshold_inr}} आहे. तुम्ही कोणतीही सेवा देत असाल, उदा. ब्युटी पार्लरचे काम किंवा ग्राहकांचे कपडे शिवणे, तर सेवांसाठीची कमी मर्यादा लागू होते.",
+     "reason_hi": "अगर आप सिर्फ़ सामान बेचती हैं, तो GST की सीमा साल में {{fact:goods_only_threshold_inr}} है. अगर आप कोई भी सेवा देती हैं, जैसे ब्यूटी पार्लर का काम या ग्राहकों के कपड़े सिलना, तो सेवाओं वाली कम सीमा लागू होती है."
+    },
+    {
+     "when": {
+      "field": "channels",
+      "op": "contains",
+      "value": "ecommerce"
+     },
+     "status": "unknown",
+     "reason_en": "Selling through e-commerce platforms can make GST registration compulsory even below {{fact:goods_only_threshold_inr}}. Please check with a CA.",
+     "reason_mr": "ई-कॉमर्स प्लॅटफॉर्मवरून विक्री केल्यास {{fact:goods_only_threshold_inr}} पेक्षा कमी उलाढालीतही GST नोंदणी सक्तीची होऊ शकते. कृपया CA ला विचारा.",
+     "reason_hi": "ई-कॉमर्स प्लेटफ़ॉर्म से बेचने पर {{fact:goods_only_threshold_inr}} से कम पर भी GST रजिस्ट्रेशन ज़रूरी हो सकता है. कृपया CA से पूछें."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "lte",
+      "fact": "goods_only_threshold_inr"
+     },
+     "status": "not_needed",
+     "reason_en": "Your expected yearly sales are below {{fact:goods_only_threshold_inr}}, so GST registration is not needed yet for selling goods.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:goods_only_threshold_inr}} पेक्षा कमी आहे, म्हणून वस्तू विक्रीसाठी अजून GST नोंदणी लागत नाही.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:goods_only_threshold_inr}} से कम है, इसलिए सामान बेचने के लिए अभी GST रजिस्ट्रेशन ज़रूरी नहीं."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "gt",
+      "fact": "goods_only_threshold_inr"
+     },
+     "status": "required",
+     "reason_en": "Your expected yearly sales are above {{fact:goods_only_threshold_inr}}, so you need GST registration. A CA can help you file.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:goods_only_threshold_inr}} पेक्षा जास्त आहे, म्हणून GST नोंदणी लागेल. CA मदत करू शकतात.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:goods_only_threshold_inr}} से ज़्यादा है, इसलिए GST रजिस्ट्रेशन चाहिए. CA मदद कर सकते हैं."
+    }
+   ]
+  },
+  "source_url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf",
+  "source_title": "Notification No. 10/2019-Central Tax",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "10/2019-Central Tax, 7 March 2019",
+  "source_published_on": "2019-03-07",
+  "source_excerpt": "Any person, who is engaged in exclusive supply of goods and whose aggregate turnover in the financial year does not exceed forty lakh rupees, except, ...",
+  "source_sha256": null,
+  "effective_from": "2019-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "notes": "Exceptions: section 24 compulsory registration; ice cream, pan masala, tobacco; listed special-category states (Maharashtra is not listed). Also confirm the matching Maharashtra State Tax notification 10/2019 (mahagst.gov.in)."
+  }
+ },
+ {
+  "record_key": "gst.registration.interstate",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Selling to another state and GST registration",
+  "title_mr": "दुसऱ्या राज्यात विक्री आणि GST नोंदणी",
+  "title_hi": "दूसरे राज्य में बिक्री और GST रजिस्ट्रेशन",
+  "summary_en": "If you sell taxable goods to a buyer in another state, GST registration is compulsory whatever your turnover. The ₹40 lakh limit for goods does not protect you in that case. Some handmade goods are an exception.",
+  "summary_mr": "दुसऱ्या राज्यातील ग्राहकाला करपात्र वस्तू विकल्यास, उलाढाल कितीही असली तरी GST नोंदणी सक्तीची आहे. अशा वेळी वस्तूंसाठीची ₹40 लाखांची मर्यादा लागू होत नाही. काही हस्तकला वस्तूंना सूट आहे.",
+  "summary_hi": "अगर आप दूसरे राज्य के ग्राहक को कर योग्य सामान बेचती हैं, तो टर्नओवर कितना भी हो, GST रजिस्ट्रेशन ज़रूरी है. ऐसे में सामान के लिए ₹40 लाख की सीमा लागू नहीं होती. हाथ से बनी कुछ चीज़ों को छूट है.",
+  "facts": {
+   "goods_only_threshold_inr": 4000000
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html",
+  "source_title": "CGST Act, 2017: section 24, compulsory registration",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "CGST Act 2017, section 24(i); exception (a) in Notification 10/2019-Central Tax",
+  "source_published_on": null,
+  "source_excerpt": "persons making any inter-State taxable supply;",
+  "source_sha256": null,
+  "effective_from": "2017-06-22",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "Best checked by a CA: there are exceptions, for some handicraft goods (see gst.handicraft.interstate) and for services within the limit; none that we found for food."
+  }
+ },
+ {
+  "record_key": "gst.registration.services_threshold",
+  "version": 1,
+  "kind": "rule",
+  "topic": "gst",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "GST registration limit if you sell services",
+  "title_mr": "सेवा देणाऱ्यांसाठी GST नोंदणी मर्यादा",
+  "title_hi": "सेवा देने वालों के लिए GST रजिस्ट्रेशन सीमा",
+  "summary_en": "If you sell services, such as beauty work or stitching for customers, or services along with goods, GST registration is needed once your total yearly turnover crosses ₹20 lakh in Maharashtra. The higher limit is only for people who sell goods alone. Some cases need registration earlier.",
+  "summary_mr": "तुम्ही सेवा देत असाल, उदा. ब्युटी पार्लरचे काम किंवा ग्राहकांचे कपडे शिवणे, किंवा सेवा आणि वस्तू दोन्ही विकत असाल, तर महाराष्ट्रात एकूण वार्षिक उलाढाल ₹20 लाख ओलांडल्यावर GST नोंदणी लागते. जास्तीची मर्यादा फक्त वस्तू विकणाऱ्यांसाठी आहे. काही प्रकरणांत नोंदणी त्याआधीही लागते.",
+  "summary_hi": "अगर आप सेवा देती हैं, जैसे ब्यूटी पार्लर का काम या ग्राहकों के कपड़े सिलना, या सेवा और सामान दोनों बेचती हैं, तो महाराष्ट्र में कुल सालाना टर्नओवर ₹20 लाख पार होने पर GST रजिस्ट्रेशन चाहिए. ज़्यादा वाली सीमा सिर्फ़ सामान बेचने वालों के लिए है. कुछ मामलों में रजिस्ट्रेशन पहले भी चाहिए.",
+  "facts": {
+   "services_threshold_inr": 2000000
+  },
+  "applicability": {
+   "checklist": true,
+   "when": {
+    "field": "sector",
+    "op": "in",
+    "value": [
+     "clothing",
+     "beauty",
+     "other"
+    ]
+   },
+   "outcomes": [
+    {
+     "when": {
+      "field": "channels",
+      "op": "contains",
+      "value": "ecommerce"
+     },
+     "status": "unknown",
+     "reason_en": "If you sell services, the GST limit is {{fact:services_threshold_inr}} a year. Selling through online platforms can change this. Please check with a CA.",
+     "reason_mr": "तुम्ही सेवा देत असाल, तर GST ची मर्यादा वर्षाला {{fact:services_threshold_inr}} आहे. ऑनलाइन प्लॅटफॉर्मवरून विक्री केल्यास यात बदल होऊ शकतो. कृपया CA ला विचारा.",
+     "reason_hi": "अगर आप सेवा देती हैं, तो GST की सीमा साल में {{fact:services_threshold_inr}} है. ऑनलाइन प्लेटफ़ॉर्म से बेचने पर यह बदल सकता है. कृपया CA से पूछें."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "lte",
+      "fact": "services_threshold_inr"
+     },
+     "status": "not_needed",
+     "reason_en": "Your expected yearly sales are within {{fact:services_threshold_inr}}, so GST registration is not needed yet, even if you sell services.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:services_threshold_inr}} च्या आत आहे, म्हणून सेवा देत असाल तरी अजून GST नोंदणी लागत नाही.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:services_threshold_inr}} के अंदर है, इसलिए सेवा देती हों तब भी अभी GST रजिस्ट्रेशन ज़रूरी नहीं."
+    },
+    {
+     "when": {
+      "field": "expected_annual_turnover_inr",
+      "op": "gt",
+      "fact": "services_threshold_inr"
+     },
+     "status": "required",
+     "reason_en": "Your expected yearly sales are above {{fact:services_threshold_inr}}. If you sell any services, you need GST registration. A CA can help you file.",
+     "reason_mr": "तुमची अपेक्षित वार्षिक विक्री {{fact:services_threshold_inr}} पेक्षा जास्त आहे. तुम्ही कोणतीही सेवा देत असाल, तर GST नोंदणी लागेल. CA मदत करू शकतात.",
+     "reason_hi": "आपकी अनुमानित सालाना बिक्री {{fact:services_threshold_inr}} से ज़्यादा है. अगर आप कोई भी सेवा देती हैं, तो GST रजिस्ट्रेशन चाहिए. CA मदद कर सकते हैं."
+    }
+   ]
+  },
+  "source_url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html",
+  "source_title": "CGST Act, 2017: section 22, persons liable for registration",
+  "source_issuer": "Central Board of Indirect Taxes and Customs, Ministry of Finance",
+  "source_doc_ref": "CGST Act 2017, section 22(1) and its third proviso",
+  "source_published_on": null,
+  "source_excerpt": "exceeds twenty lakh rupees",
+  "source_sha256": null,
+  "effective_from": "2017-06-22",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "Open section 22(1) and copy the full sentence. Compulsory registration under section 24 still applies; services sold to another state are exempt up to the same limit (Notification 10/2017-Integrated Tax)."
+  }
+ },
+ {
+  "record_key": "msme.micro.definition",
+  "version": 1,
+  "kind": "rule",
+  "topic": "udyam",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "What counts as a micro enterprise",
+  "title_mr": "सूक्ष्म उद्योग म्हणजे काय",
+  "title_hi": "सूक्ष्म उद्यम किसे कहते हैं",
+  "summary_en": "From 1 April 2025, a micro enterprise has investment up to ₹2.5 crore and turnover up to ₹10 crore.",
+  "summary_mr": "1 एप्रिल 2025 पासून, ₹2.5 कोटीपर्यंत गुंतवणूक आणि ₹10 कोटीपर्यंत उलाढाल असलेला उद्योग सूक्ष्म उद्योग मानला जातो.",
+  "summary_hi": "1 अप्रैल 2025 से, ₹2.5 करोड़ तक निवेश और ₹10 करोड़ तक टर्नओवर वाला उद्यम सूक्ष्म उद्यम है.",
+  "facts": {
+   "micro_max_investment_inr": 25000000,
+   "micro_max_turnover_inr": 100000000
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.dcmsme.gov.in/Notification-S.O-no-1364-E-dated-21.03.2025-Revised-Definition.pdf",
+  "source_title": "Notification S.O. 1364(E): revised MSME definition",
+  "source_issuer": "Ministry of Micro, Small and Medium Enterprises",
+  "source_doc_ref": "S.O. 1364(E), 21 March 2025, amending S.O. 2119(E)",
+  "source_published_on": "2025-03-21",
+  "source_excerpt": "This notification shall come into force with effect from the 1st day of April, 2025.",
+  "source_sha256": null,
+  "effective_from": "2025-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "notes": "Source changed from the portal to the gazette notification. It replaces one crore with two crore and fifty lakh, and five crore with ten crore: copy those lines into the excerpt."
+  }
+ },
+ {
+  "record_key": "msme.payment_deadline",
+  "version": 1,
+  "kind": "rule",
+  "topic": "udyam",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "How soon a buyer must pay a small business",
+  "title_mr": "ग्राहक-व्यवसायाने छोट्या उद्योगाला किती दिवसांत पैसे द्यायचे",
+  "title_hi": "ख़रीदार को छोटे उद्यम को कितने दिन में पैसे देने हैं",
+  "summary_en": "If you make goods or give a service, and have Udyam registration as a micro or small enterprise, a buyer must pay you by the date agreed in writing, and never later than 45 days after accepting your goods or service. With no written date, the buyer must pay within 15 days. A late buyer owes you interest. Keep the bill and proof of delivery.",
+  "summary_mr": "तुम्ही माल बनवत असाल किंवा सेवा देत असाल आणि तुमची सूक्ष्म किंवा लघु उद्योग म्हणून उद्यम नोंदणी असेल, तर ग्राहकाने लेखी ठरलेल्या तारखेपर्यंत पैसे द्यायचे असतात, आणि माल किंवा सेवा स्वीकारल्यापासून 45 दिवसांपेक्षा उशीर चालत नाही. लेखी तारीख ठरलेली नसेल तर 15 दिवसांत पैसे द्यावे लागतात. उशीर झाल्यास व्याज द्यावे लागते. बिल आणि माल पोहोचवल्याचा पुरावा जपून ठेवा.",
+  "summary_hi": "अगर आप सामान बनाती हैं या सेवा देती हैं, और सूक्ष्म या लघु उद्यम के रूप में आपका उद्यम रजिस्ट्रेशन है, तो ख़रीदार को लिखित में तय तारीख़ तक पैसे देने होते हैं, और माल या सेवा स्वीकार करने के 45 दिन से ज़्यादा देर नहीं हो सकती. लिखित तारीख़ न हो तो 15 दिन के भीतर पैसे देने होते हैं. देर होने पर ब्याज देना पड़ता है. बिल और डिलीवरी का सबूत संभालकर रखें.",
+  "facts": {
+   "max_agreed_days": 45,
+   "default_days": 15
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://dcmsme.gov.in/old/MSMED2006.pdf",
+  "source_title": "Micro, Small and Medium Enterprises Development Act, 2006",
+  "source_issuer": "Ministry of Micro, Small and Medium Enterprises",
+  "source_doc_ref": "Sections 2(b), 2(n), 15 and 16",
+  "source_published_on": null,
+  "source_excerpt": "in no case the period agreed upon between the supplier and the buyer in writing shall exceed forty-five days",
+  "source_sha256": null,
+  "effective_from": "2006-10-02",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "automated page reader: Sections 2(b), 2(n), 15 and 16; the file could not be downloaded, so only the page reader saw it",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "Applies to a supplier who filed a memorandum, now Udyam registration. The 2026 amendment is reported to add section 15A and leave section 15 as it is; the gazette copy was not read. Whether a trader who only resells goods is covered is not confirmed, so the summary speaks only of makers and service providers. Keeping the bill is our advice."
+  }
+ },
+ {
+  "record_key": "mudra.how_to_apply",
+  "version": 1,
+  "kind": "procedure",
+  "topic": "mudra",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Mudra loan: where to apply and which papers",
+  "title_mr": "मुद्रा कर्ज: कुठे अर्ज करावा आणि कोणती कागदपत्रे",
+  "title_hi": "मुद्रा लोन: कहाँ आवेदन करें और कौन से काग़ज़",
+  "summary_en": "Apply at a bank, a microfinance institution or an NBFC. Papers usually asked for are the application form, identity proof, address proof and a bank statement; the lender may ask for more. For the smallest loans (Shishu) there is a one-page form.",
+  "summary_mr": "बँक, मायक्रोफायनान्स संस्था किंवा NBFC मध्ये अर्ज करा. साधारणपणे अर्ज, ओळखपत्र, पत्त्याचा पुरावा आणि बँक स्टेटमेंट मागतात; बँक आणखी कागदपत्रे मागू शकते. सर्वात लहान कर्जासाठी (शिशु) एक पानी अर्ज आहे.",
+  "summary_hi": "बैंक, माइक्रोफ़ाइनेंस संस्था या NBFC में आवेदन करें. आम तौर पर आवेदन फ़ॉर्म, पहचान पत्र, पते का सबूत और बैंक स्टेटमेंट माँगते हैं; बैंक और काग़ज़ भी माँग सकता है. सबसे छोटे लोन (शिशु) के लिए एक पन्ने का फ़ॉर्म है.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf",
+  "source_title": "Frequently Asked Questions: Pradhan Mantri Mudra Yojana",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "RU-14-03-0011-291221",
+  "source_published_on": null,
+  "source_excerpt": "a one-page application format has been designed",
+  "source_sha256": null,
+  "effective_from": "2021-12-29",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "publication",
+   "notes": "This FAQ is from December 2021. Compare with the current FAQ on mudra.org.in, which our tools could not open."
+  }
+ },
+ {
+  "record_key": "mudra.interest_rate",
+  "version": 1,
+  "kind": "rule",
+  "topic": "mudra",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Interest rate on a Mudra loan",
+  "title_mr": "मुद्रा कर्जावरील व्याजदर",
+  "title_hi": "मुद्रा लोन पर ब्याज दर",
+  "summary_en": "There is no single government interest rate for Mudra loans. Each bank sets its own reasonable rate within Reserve Bank of India (RBI) guidelines. Ask two or three banks for their rate in writing and compare before you sign.",
+  "summary_mr": "मुद्रा कर्जासाठी सरकारने ठरवलेला एकच व्याजदर नाही. प्रत्येक बँक रिझर्व्ह बँकेच्या (RBI) मार्गदर्शक सूचनांनुसार आपला वाजवी दर ठरवते. सही करण्याआधी दोन-तीन बँकांकडून दर लेखी घ्या आणि तुलना करा.",
+  "summary_hi": "मुद्रा लोन के लिए सरकार की तय की हुई कोई एक ब्याज दर नहीं है. हर बैंक रिज़र्व बैंक (RBI) के दिशानिर्देशों के भीतर अपनी उचित दर तय करता है. साइन करने से पहले दो-तीन बैंकों से दर लिखित में लें और तुलना करें.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf",
+  "source_title": "Pradhan Mantri MUDRA Yojana: questions and answers",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "Question 5",
+  "source_published_on": null,
+  "source_excerpt": "The interest rates are deregulated and the banks have been advised to charge reasonable interest rates",
+  "source_sha256": null,
+  "effective_from": "2021-12-29",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Question 5",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "effective_date_basis": "publication",
+   "notes": "The advice to compare banks is ours. The date is taken from the file name."
+  }
+ },
+ {
+  "record_key": "packaging.single_use_plastic",
+  "version": 1,
+  "kind": "rule",
+  "topic": "food_safety",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Plastic items you may not use for packing or serving",
+  "title_mr": "पॅकिंग किंवा वाढण्यासाठी बंदी असलेल्या प्लास्टिक वस्तू",
+  "title_hi": "पैकिंग या परोसने में प्रतिबंधित प्लास्टिक चीज़ें",
+  "summary_en": "Do not use plastic plates, cups, glasses, forks, spoons, knives, straws or trays, or plastic film wrapped around sweet boxes. These single-use items are banned across India. Plastic carry bags thinner than 120 microns are banned too.",
+  "summary_mr": "प्लास्टिकच्या प्लेट, कप, ग्लास, काटे, चमचे, सुऱ्या, स्ट्रॉ, ट्रे किंवा मिठाईच्या बॉक्सभोवती प्लास्टिक फिल्म वापरू नका. या एकदाच वापरायच्या वस्तूंवर देशभर बंदी आहे. 120 मायक्रॉनपेक्षा पातळ प्लास्टिक पिशव्यांवरही बंदी आहे.",
+  "summary_hi": "प्लास्टिक की प्लेट, कप, गिलास, काँटे, चम्मच, चाकू, स्ट्रॉ, ट्रे या मिठाई के डिब्बे पर प्लास्टिक फ़िल्म इस्तेमाल न करें. एक बार इस्तेमाल होने वाली इन चीज़ों पर देश भर में रोक है. 120 माइक्रॉन से पतले प्लास्टिक कैरी बैग पर भी रोक है.",
+  "facts": {
+   "carry_bag_min_microns": 120
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837518&reg=48&lang=2",
+  "source_title": "Ban on identified Single Use Plastic Items from 1st July 2022",
+  "source_issuer": "Ministry of Environment, Forest and Climate Change (via Press Information Bureau)",
+  "source_doc_ref": "PIB release 1837518",
+  "source_published_on": null,
+  "source_excerpt": "TO BE COPIED VERBATIM BY REVIEWER: the list of banned items, including packing films around sweet boxes.",
+  "source_sha256": null,
+  "effective_from": "2022-07-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "The carry bag limit started later, on 31 December 2022. Maharashtra has its own plastic rules, which we have not checked and do not mention."
+  }
+ },
+ {
+  "record_key": "pmegp.eligibility",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "pmegp",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "PMEGP: who can apply, training, and whether it is open",
+  "title_mr": "PMEGP: कोण अर्ज करू शकते, प्रशिक्षण, आणि योजना सुरू आहे का",
+  "title_hi": "PMEGP: कौन आवेदन कर सकता है, ट्रेनिंग, और योजना खुली है या नहीं",
+  "summary_en": "PMEGP is only for new units, and only one person per family can get it. Projects above ₹10 lakh in manufacturing or ₹5 lakh in service need at least a Class 8 pass. Training is compulsory, except for projects up to ₹2 lakh. The scheme period we could confirm ended on 31 March 2026. We found no official page that says new applications are open, so check the PMEGP portal or ask DIC first.",
+  "summary_mr": "PMEGP फक्त नवीन उद्योगांसाठी आहे आणि एका कुटुंबातील एकाच व्यक्तीला मिळते. उत्पादनात ₹10 लाखांपेक्षा किंवा सेवेत ₹5 लाखांपेक्षा मोठ्या प्रकल्पासाठी किमान इयत्ता 8 वी उत्तीर्ण असावे. ₹2 लाखांपर्यंतचे प्रकल्प सोडून प्रशिक्षण सक्तीचे आहे. आम्हाला खात्री झालेला योजनेचा कालावधी 31 मार्च 2026 रोजी संपला. नवीन अर्ज सुरू आहेत असे सांगणारे अधिकृत पान आम्हाला मिळाले नाही, म्हणून आधी PMEGP पोर्टल पाहा किंवा DIC ला विचारा.",
+  "summary_hi": "PMEGP सिर्फ़ नई इकाइयों के लिए है और एक परिवार से एक ही व्यक्ति को मिलता है. मैन्युफैक्चरिंग में ₹10 लाख या सेवा में ₹5 लाख से बड़ी परियोजना के लिए कम से कम कक्षा 8 पास होना चाहिए. ₹2 लाख तक की परियोजना छोड़कर ट्रेनिंग ज़रूरी है. योजना की जिस अवधि की हम पुष्टि कर सके वह 31 मार्च 2026 को ख़त्म हुई. नए आवेदन खुले हैं ऐसा बताने वाला आधिकारिक पेज हमें नहीं मिला, इसलिए पहले PMEGP पोर्टल देखें या DIC से पूछें.",
+  "facts": {
+   "education_required_above_manufacturing_inr": 1000000,
+   "education_required_above_service_inr": 500000,
+   "min_education_class": 8,
+   "training_exempt_up_to_inr": 200000,
+   "confirmed_period_end_day": 31,
+   "confirmed_period_end_month": 3,
+   "confirmed_period_end_year": 2026
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://pmegp.msme.gov.in/Documents/UserManual/Revisedguidelines07.12.2023.pdf",
+  "source_title": "Revised PMEGP guidelines",
+  "source_issuer": "Ministry of Micro, Small and Medium Enterprises",
+  "source_doc_ref": "Sections 1, 4.1 and 13; dated 7 December 2023",
+  "source_published_on": "2023-12-07",
+  "source_excerpt": "Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP. ... Only one person from one family is eligible for obtaining financial assistance for setting up of projects under PMEGP.",
+  "source_sha256": null,
+  "effective_from": "2023-12-07",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "page reader: guidelines sections 1, 4.1 and 13 on the KVIC copy; PIB 24 Dec 2026 (PRID 2354429)",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-24",
+   "effective_date_basis": "publication",
+   "notes": "Not confirmed: open or not. PIB of 2 Oct 2026 (PRID 2318369) tells people to apply on the PMEGP portal and PIB of 28 Oct 2026 shows subsidy paid in 2026-27, but no approval after 31 March 2026 was found. A private site says the portal showed fresh applications as unavailable on 5 December 2026. The portal itself could not be opened."
+  }
+ },
+ {
+  "record_key": "pmfme.individual_units",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "pmfme",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "PMFME: subsidy for small food processing units",
+  "title_mr": "PMFME: लहान अन्न प्रक्रिया उद्योगांसाठी अनुदान",
+  "title_hi": "PMFME: छोटी खाद्य प्रसंस्करण इकाइयों के लिए सब्सिडी",
+  "summary_en": "PMFME gives small food units a subsidy of 35% of the project cost, up to ₹10 lakh, linked to a bank loan. You pay at least 10% yourself. You must be over 18 and at least Class 8 pass, with one person per family. The guidelines support new units only for the district's chosen product. The last extension we could confirm ran to September 2026, so ask DIC about both before you plan on it.",
+  "summary_mr": "PMFME लहान अन्न उद्योगांना बँक कर्जासोबत प्रकल्प खर्चाच्या 35% अनुदान देते, कमाल ₹10 लाख. किमान 10% रक्कम स्वतः भरावी लागते. वय 18 पेक्षा जास्त, किमान इयत्ता 8 वी उत्तीर्ण आणि एका कुटुंबातील एकच व्यक्ती. मार्गदर्शक सूचनांनुसार नवीन उद्योगाला फक्त जिल्ह्यासाठी निवडलेल्या उत्पादनासाठीच मदत मिळते. आम्हाला खात्री झालेली शेवटची मुदतवाढ सप्टेंबर 2026 पर्यंत होती, म्हणून यावर अवलंबून राहण्यापूर्वी या दोन्ही गोष्टी DIC ला विचारा.",
+  "summary_hi": "PMFME छोटी खाद्य इकाइयों को बैंक लोन के साथ परियोजना लागत की 35% सब्सिडी देता है, ज़्यादा से ज़्यादा ₹10 लाख. कम से कम 10% रक़म ख़ुद लगानी होती है. उम्र 18 से ज़्यादा, कम से कम कक्षा 8 पास और एक परिवार से एक ही व्यक्ति. दिशानिर्देशों के अनुसार नई इकाई को सिर्फ़ ज़िले के चुने हुए उत्पाद के लिए मदद मिलती है. जिस आख़िरी विस्तार की हम पुष्टि कर सके वह सितंबर 2026 तक था, इसलिए इस पर भरोसा करने से पहले ये दोनों बातें DIC से पूछें.",
+  "facts": {
+   "subsidy_pct": 35,
+   "max_subsidy_inr": 1000000,
+   "own_contribution_min_pct": 10,
+   "min_age_years": 18,
+   "min_education_class": 8,
+   "confirmed_period_end_month": 9,
+   "confirmed_period_end_year": 2026
+  },
+  "applicability": {
+   "checklist": false,
+   "scheme": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "age_years",
+      "op": "lte",
+      "fact": "min_age_years"
+     },
+     "status": "not_suitable",
+     "reason_en": "PMFME is for applicants above {{fact:min_age_years}} years.",
+     "reason_mr": "PMFME {{fact:min_age_years}} वर्षांवरील अर्जदारांसाठी आहे.",
+     "reason_hi": "PMFME {{fact:min_age_years}} वर्ष से ऊपर के आवेदकों के लिए है."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_needed_yet",
+     "reason_en": "You can start with your own money, so you do not need a PMFME loan and subsidy yet.",
+     "reason_mr": "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता PMFME कर्ज व अनुदानाची गरज नाही.",
+     "reason_hi": "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी PMFME लोन और सब्सिडी की ज़रूरत नहीं."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "gt",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_yet",
+     "reason_en": "It can cover {{fact:subsidy_pct}}% of a food unit's cost, up to {{fact:max_subsidy_inr}}. We could not confirm that it is open now, so ask DIC before you plan on it.",
+     "reason_mr": "अन्न उद्योगाच्या खर्चाच्या {{fact:subsidy_pct}}% पर्यंत, कमाल {{fact:max_subsidy_inr}} मिळू शकतात. योजना आत्ता सुरू आहे याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा.",
+     "reason_hi": "खाद्य इकाई की लागत का {{fact:subsidy_pct}}%, ज़्यादा से ज़्यादा {{fact:max_subsidy_inr}} मिल सकता है. योजना अभी खुली है इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+    }
+   ]
+  },
+  "source_url": "https://pmfme.mofpi.gov.in/pmfme/newsletters/docs/SchemeGuidelines.pdf",
+  "source_title": "PMFME scheme guidelines",
+  "source_issuer": "Ministry of Food Processing Industries",
+  "source_doc_ref": "Paras 2.5, 4.1 and 4.2",
+  "source_published_on": null,
+  "source_excerpt": "credit-linked capital subsidy @35% of the eligible project cost with a maximum ceiling of Rs.10.0 lakh per unit. ... The applicant should be above 18 years of age and should possess at least VIII standard pass educational qualification;",
+  "source_sha256": null,
+  "effective_from": "2020-06-29",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "direct file read: the paragraphs named in source_doc_ref",
+   "translation_status": "needs_native_review",
+   "source_read": "PDF downloaded, 2026-12-24",
+   "notes": "Not confirmed: open or not. PIB of 22 May 2026 (PRID 2264199) says extended till September 2026. No later official notice was found by 24 December 2026; the ministry site shows none we could read. Para 2.5 supports new units only for the district product (ODOP); Kolhapur product not checked."
+  }
+ },
+ {
+  "record_key": "pmfme.shg_seed_capital",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "pmfme",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "PMFME: seed capital for self-help group members",
+  "title_mr": "PMFME: बचत गटातील सदस्यांसाठी बीज भांडवल",
+  "title_hi": "PMFME: स्वयं सहायता समूह की सदस्यों के लिए शुरुआती पूँजी",
+  "summary_en": "Self-help group members who already do food processing can get seed capital of ₹40,000 each through their group, for working capital and small tools. It reaches you as a loan, which you repay to the group. The last extension we could confirm ran to September 2026, so ask your group or the UMED office whether it is open.",
+  "summary_mr": "आधीपासून अन्न प्रक्रिया करणाऱ्या बचत गटातील सदस्यांना गटामार्फत प्रत्येकी ₹40,000 बीज भांडवल मिळू शकते, खेळते भांडवल आणि लहान साधनांसाठी. ही रक्कम कर्ज म्हणून मिळते आणि ती गटाला परत करावी लागते. आम्हाला खात्री झालेली शेवटची मुदतवाढ सप्टेंबर 2026 पर्यंत होती, म्हणून योजना सुरू आहे का ते गटाला किंवा उमेद कार्यालयाला विचारा.",
+  "summary_hi": "पहले से खाद्य प्रसंस्करण कर रही स्वयं सहायता समूह की सदस्यों को समूह के ज़रिए ₹40,000 प्रति सदस्य शुरुआती पूँजी मिल सकती है, कामकाजी पूँजी और छोटे औज़ारों के लिए. यह रक़म लोन के रूप में मिलती है और समूह को लौटानी होती है. जिस आख़िरी विस्तार की हम पुष्टि कर सके वह सितंबर 2026 तक था, इसलिए अपने समूह या उमेद दफ़्तर से पूछें कि यह खुली है या नहीं.",
+  "facts": {
+   "seed_capital_per_member_inr": 40000,
+   "confirmed_period_end_month": 9,
+   "confirmed_period_end_year": 2026
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://pmfme.mofpi.gov.in/pmfme/newsletters/docs/SchemeGuidelines.pdf",
+  "source_title": "PMFME scheme guidelines",
+  "source_issuer": "Ministry of Food Processing Industries",
+  "source_doc_ref": "Paras 5.3.2 and 5.3.6",
+  "source_published_on": null,
+  "source_excerpt": "Seed capital @ Rs40,000/- per member of SHG for working capital and purchase of small tools ... provide this amount as a loan to the members of SHGs to be repaid to the SHG ... Only SHG members that are presently engaged in food processing would be eligible;",
+  "source_sha256": null,
+  "effective_from": "2020-06-29",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "direct file read: the paragraphs named in source_doc_ref",
+   "translation_status": "needs_native_review",
+   "source_read": "PDF downloaded, 2026-12-24",
+   "notes": "Not confirmed: open or not. PIB of 22 May 2026 (PRID 2264199) says extended till September 2026. No later official notice was found by 24 December 2026; the ministry site shows none we could read. Para 5.3.2 gives the money to the SHG federation as a grant and to members as a loan repaid to the SHG."
+  }
+ },
+ {
+  "record_key": "scheme.cmegp",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "cmegp",
+  "jurisdiction": "IN-MH",
+  "status": "approved",
+  "title_en": "CMEGP (Maharashtra): Chief Minister Employment Generation Programme",
+  "title_mr": "CMEGP (महाराष्ट्र): मुख्यमंत्री रोजगार निर्मिती कार्यक्रम",
+  "title_hi": "CMEGP (महाराष्ट्र): मुख्यमंत्री रोज़गार सृजन कार्यक्रम",
+  "summary_en": "Maharashtra's CMEGP supports new units with project cost up to ₹1 crore for manufacturing and ₹50 lakh for service. The subsidy is worked out on at most ₹50 lakh (manufacturing) or ₹20 lakh (service). Women can get 25% in urban and 35% in rural areas. Applicants pay 5% to 10% themselves. The minimum age is 18, and no upper age limit is given. Ask DIC whether new applications are open.",
+  "summary_mr": "महाराष्ट्राची CMEGP योजना उत्पादनासाठी ₹1 कोटी आणि सेवेसाठी ₹50 लाखांपर्यंतच्या नवीन उद्योगांना मदत करते. अनुदान जास्तीत जास्त ₹50 लाख (उत्पादन) किंवा ₹20 लाख (सेवा) प्रकल्प खर्चावर मोजले जाते. महिलांना शहरी भागात 25% आणि ग्रामीण भागात 35% अनुदान मिळू शकते. अर्जदाराला स्वतः 5% ते 10% भरावे लागतात. किमान वय 18 आहे, कमाल वयाची मर्यादा दिलेली नाही. नवीन अर्ज सुरू आहेत का ते DIC ला विचारा.",
+  "summary_hi": "महाराष्ट्र की CMEGP योजना मैन्युफैक्चरिंग के लिए ₹1 करोड़ और सेवा के लिए ₹50 लाख तक की नई इकाइयों की मदद करती है. सब्सिडी ज़्यादा से ज़्यादा ₹50 लाख (मैन्युफैक्चरिंग) या ₹20 लाख (सेवा) की परियोजना लागत पर गिनी जाती है. महिलाओं को शहरी में 25% और ग्रामीण में 35% सब्सिडी मिल सकती है. आवेदक ख़ुद 5% से 10% देते हैं. न्यूनतम उम्र 18 है, अधिकतम उम्र की सीमा नहीं दी गई है. नए आवेदन खुले हैं या नहीं, DIC से पूछें.",
+  "facts": {
+   "max_project_cost_manufacturing_inr": 10000000,
+   "max_project_cost_service_inr": 5000000,
+   "subsidy_base_manufacturing_inr": 5000000,
+   "subsidy_base_service_inr": 2000000,
+   "own_contribution_min_pct": 5,
+   "own_contribution_max_pct": 10,
+   "subsidy_special_category_urban_pct": 25,
+   "subsidy_special_category_rural_pct": 35,
+   "min_age_years": 18
+  },
+  "applicability": {
+   "checklist": false,
+   "scheme": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "age_years",
+      "op": "lt",
+      "fact": "min_age_years"
+     },
+     "status": "not_suitable",
+     "reason_en": "CMEGP is for applicants aged {{fact:min_age_years}} or more.",
+     "reason_mr": "CMEGP {{fact:min_age_years}} किंवा अधिक वयाच्या अर्जदारांसाठी आहे.",
+     "reason_hi": "CMEGP {{fact:min_age_years}} या अधिक उम्र के आवेदकों के लिए है."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_needed_yet",
+     "reason_en": "You can start with your own money, so you do not need CMEGP yet. Keep it in mind if you grow into a bigger unit.",
+     "reason_mr": "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता CMEGP ची गरज नाही. मोठा उद्योग उभारताना लक्षात ठेवा.",
+     "reason_hi": "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी CMEGP की ज़रूरत नहीं. बड़ी इकाई लगाते समय ध्यान रखें."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "fact": "max_project_cost_manufacturing_inr"
+     },
+     "status": "not_yet",
+     "reason_en": "Possible later: you would pay {{fact:own_contribution_min_pct}}% to {{fact:own_contribution_max_pct}}% and could get {{fact:subsidy_special_category_urban_pct}}% (urban) or {{fact:subsidy_special_category_rural_pct}}% (rural) subsidy. We could not confirm that new applications are open, so ask DIC first.",
+     "reason_mr": "पुढे शक्य: तुम्हाला {{fact:own_contribution_min_pct}}% ते {{fact:own_contribution_max_pct}}% भरावे लागतील आणि {{fact:subsidy_special_category_urban_pct}}% (शहरी) किंवा {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) अनुदान मिळू शकते. नवीन अर्ज सुरू आहेत याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा.",
+     "reason_hi": "बाद में संभव: आप {{fact:own_contribution_min_pct}}% से {{fact:own_contribution_max_pct}}% देंगी और {{fact:subsidy_special_category_urban_pct}}% (शहरी) या {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) सब्सिडी पा सकती हैं. नए आवेदन खुले हैं इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+    }
+   ]
+  },
+  "source_url": "https://cdn.s3waas.gov.in/s33d2d8ccb37df977cb6d9da15b76c3f3a/uploads/2026/11/17935975559003.pdf",
+  "source_title": "DIC Kolhapur: Right to Information manual",
+  "source_issuer": "District Industries Centre, Kolhapur",
+  "source_doc_ref": "Annexure 3, item 2; subsidy rates for women from the state MSME portal",
+  "source_published_on": "2026-11-02",
+  "source_excerpt": "वयोमर्यादा किमान १८ वर्ष ... सेवा उद्योग रु. ५०.०० लाखापर्यंत ... उद्योग क्षेत्राकरीता रु. १००.०० लाखापर्यंत ... १५ ते ३५ टक्के पर्यंत अनुदान (सेवा उद्योगासाठी प्रकल्प किंमत 20.00 लक्ष व उत्पादन उद्योगासाठी 50.00 लक्ष प्रकल्प किंमत मर्यादा) ... किमान ५ टक्के ते १० टक्के स्वतःची गुंतवणूक",
+  "source_sha256": null,
+  "effective_from": "2026-11-02",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "direct file read: Annexure 3 item 2; rates for women on the state MSME portal",
+   "translation_status": "needs_native_review",
+   "source_read": "PDF downloaded and read as an image, 2026-12-24",
+   "effective_date_basis": "publication",
+   "notes": "Replaces the myScheme listing (Rs 50 and 20 lakh, age 45 plus 5). The state MSME portal, updated 30.09.2026, still shows Rs 50 and 20 lakh and gives no age limit. Press reports of 30 June 2025 describe the same increase and no upper age. The GR itself was not found, so effective_from is the file date, not the day the change began. Whether the scheme is open: see cmegp.conditions."
+  }
+ },
+ {
+  "record_key": "scheme.pmegp",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "pmegp",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "PMEGP: subsidy for setting up a new unit",
+  "title_mr": "PMEGP: नवीन उद्योग सुरू करण्यासाठी अनुदान",
+  "title_hi": "PMEGP: नई इकाई शुरू करने के लिए सब्सिडी",
+  "summary_en": "PMEGP gives a subsidy on a bank loan for new units. Project cost can be up to ₹50 lakh for manufacturing and ₹20 lakh for service. Women get 25% subsidy in urban areas and 35% in rural areas. Women pay 5% themselves. Applicants must be above 18. Ask DIC whether new applications are open.",
+  "summary_mr": "PMEGP नवीन उद्योगांच्या बँक कर्जावर अनुदान देते. उत्पादनासाठी प्रकल्प खर्च ₹50 लाखांपर्यंत आणि सेवेसाठी ₹20 लाखांपर्यंत असू शकतो. महिलांना शहरी भागात 25% आणि ग्रामीण भागात 35% अनुदान मिळते. महिलांना स्वतः 5% भरावे लागतात. अर्जदार 18 वर्षांवरील असावा. नवीन अर्ज सुरू आहेत का ते DIC ला विचारा.",
+  "summary_hi": "PMEGP नई इकाइयों के बैंक लोन पर सब्सिडी देता है. मैन्युफैक्चरिंग के लिए परियोजना लागत ₹50 लाख तक और सेवा के लिए ₹20 लाख तक हो सकती है. महिलाओं को शहरी क्षेत्र में 25% और ग्रामीण में 35% सब्सिडी मिलती है. महिलाएँ ख़ुद 5% लगाती हैं. आवेदक 18 वर्ष से ऊपर हो. नए आवेदन खुले हैं या नहीं, DIC से पूछें.",
+  "facts": {
+   "max_project_cost_manufacturing_inr": 5000000,
+   "max_project_cost_service_inr": 2000000,
+   "subsidy_special_category_urban_pct": 25,
+   "subsidy_special_category_rural_pct": 35,
+   "min_age_years": 18,
+   "own_contribution_special_category_pct": 5
+  },
+  "applicability": {
+   "checklist": false,
+   "scheme": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "age_years",
+      "op": "lt",
+      "fact": "min_age_years"
+     },
+     "status": "not_suitable",
+     "reason_en": "PMEGP is for applicants above {{fact:min_age_years}} years.",
+     "reason_mr": "PMEGP {{fact:min_age_years}} वर्षांवरील अर्जदारांसाठी आहे.",
+     "reason_hi": "PMEGP {{fact:min_age_years}} वर्ष से ऊपर के आवेदकों के लिए है."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_needed_yet",
+     "reason_en": "You can start with your own money, so you do not need a PMEGP loan yet. It may help later if you set up a bigger unit.",
+     "reason_mr": "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता PMEGP कर्जाची गरज नाही. पुढे मोठा उद्योग उभारताना उपयोगी पडू शकते.",
+     "reason_hi": "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी PMEGP लोन की ज़रूरत नहीं. बाद में बड़ी इकाई लगाते समय काम आ सकता है."
+    },
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "fact": "max_project_cost_manufacturing_inr"
+     },
+     "status": "not_yet",
+     "reason_en": "Possible later for a new food-making unit (project up to {{fact:max_project_cost_manufacturing_inr}}). As a woman you could get {{fact:subsidy_special_category_urban_pct}}% (urban) or {{fact:subsidy_special_category_rural_pct}}% (rural) subsidy. We could not confirm that new applications are open, so ask DIC first.",
+     "reason_mr": "नवीन अन्न-उत्पादन उद्योगासाठी पुढे शक्य ({{fact:max_project_cost_manufacturing_inr}} पर्यंत प्रकल्प). महिला म्हणून {{fact:subsidy_special_category_urban_pct}}% (शहरी) किंवा {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) अनुदान मिळू शकते. नवीन अर्ज सुरू आहेत याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा.",
+     "reason_hi": "नई खाद्य-उत्पादन इकाई के लिए बाद में संभव ({{fact:max_project_cost_manufacturing_inr}} तक परियोजना). महिला के रूप में {{fact:subsidy_special_category_urban_pct}}% (शहरी) या {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) सब्सिडी मिल सकती है. नए आवेदन खुले हैं इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+    }
+   ]
+  },
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354429",
+  "source_title": "Schemes for entrepreneurship and financial assistance (written reply in the Lok Sabha)",
+  "source_issuer": "Ministry of Micro, Small and Medium Enterprises (PIB)",
+  "source_doc_ref": null,
+  "source_published_on": "2026-12-24",
+  "source_excerpt": "Only one person from one family is eligible",
+  "source_sha256": null,
+  "effective_from": "2022-04-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-24",
+   "ai_check": "page reader: PIB release PRID 2354429; same figures in the ministry booklet",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-24",
+   "notes": "The release repeats the age, project cost, subsidy and own-contribution figures. The excerpt is the part the reader returned word for word. Confirm effective_from. Whether the scheme is open: see pmegp.eligibility."
+  }
+ },
+ {
+  "record_key": "scheme.pmmy",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "mudra",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Pradhan Mantri MUDRA Yojana (Mudra loan)",
+  "title_mr": "प्रधानमंत्री मुद्रा योजना (मुद्रा कर्ज)",
+  "title_hi": "प्रधानमंत्री मुद्रा योजना (मुद्रा लोन)",
+  "summary_en": "Mudra loans for non-farm small businesses come in four sizes: Shishu up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh, and Tarun Plus up to ₹20 lakh for those who repaid a Tarun loan. No collateral is required.",
+  "summary_mr": "बिगर-शेती लघु व्यवसायांसाठी मुद्रा कर्जाचे चार प्रकार आहेत: शिशु ₹50,000 पर्यंत, किशोर ₹5 लाखांपर्यंत, तरुण ₹10 लाखांपर्यंत, आणि तरुण कर्ज फेडलेल्यांसाठी तरुण प्लस ₹20 लाखांपर्यंत. तारण लागत नाही.",
+  "summary_hi": "गैर-कृषि छोटे व्यवसायों के लिए मुद्रा लोन के चार प्रकार हैं: शिशु ₹50,000 तक, किशोर ₹5 लाख तक, तरुण ₹10 लाख तक, और तरुण लोन चुकाने वालों के लिए तरुण प्लस ₹20 लाख तक. कोई गिरवी नहीं चाहिए.",
+  "facts": {
+   "shishu_max_inr": 50000,
+   "kishore_max_inr": 500000,
+   "tarun_max_inr": 1000000,
+   "tarun_plus_max_inr": 2000000
+  },
+  "applicability": {
+   "checklist": false,
+   "scheme": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_needed_yet",
+     "reason_en": "Your start-up cash need is within what you said you can put in yourself. You do not need a loan yet. Start with pre-orders first.",
+     "reason_mr": "सुरुवातीची रोख गरज तुम्ही स्वतः घालू शकता त्या रकमेत बसते. आत्ता कर्जाची गरज नाही. आधी आगाऊ ऑर्डरने सुरुवात करा.",
+     "reason_hi": "शुरुआती नकद ज़रूरत उतनी ही है जितना आप ख़ुद लगा सकती हैं. अभी लोन की ज़रूरत नहीं. पहले प्री-ऑर्डर से शुरू करें."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "lte",
+      "fact": "shishu_max_inr"
+     },
+     "status": "possible",
+     "reason_en": "The gap you would borrow fits the Shishu category (up to {{fact:shishu_max_inr}}). The bank decides; no collateral is required.",
+     "reason_mr": "उधार घ्यायची रक्कम शिशु प्रकारात बसते ({{fact:shishu_max_inr}} पर्यंत). निर्णय बँक घेते; तारण लागत नाही.",
+     "reason_hi": "उधार की रक़म शिशु श्रेणी में आती है ({{fact:shishu_max_inr}} तक). फ़ैसला बैंक करता है; गिरवी नहीं चाहिए."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "lte",
+      "fact": "kishore_max_inr"
+     },
+     "status": "possible",
+     "reason_en": "The gap you would borrow fits the Kishore category (up to {{fact:kishore_max_inr}}). The bank decides.",
+     "reason_mr": "उधार घ्यायची रक्कम किशोर प्रकारात बसते ({{fact:kishore_max_inr}} पर्यंत). निर्णय बँक घेते.",
+     "reason_hi": "उधार की रक़म किशोर श्रेणी में आती है ({{fact:kishore_max_inr}} तक). फ़ैसला बैंक करता है."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "lte",
+      "fact": "tarun_max_inr"
+     },
+     "status": "possible",
+     "reason_en": "The gap you would borrow fits the Tarun category (up to {{fact:tarun_max_inr}}). The bank decides.",
+     "reason_mr": "उधार घ्यायची रक्कम तरुण प्रकारात बसते ({{fact:tarun_max_inr}} पर्यंत). निर्णय बँक घेते.",
+     "reason_hi": "उधार की रक़म तरुण श्रेणी में आती है ({{fact:tarun_max_inr}} तक). फ़ैसला बैंक करता है."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "gt",
+      "fact": "tarun_max_inr"
+     },
+     "status": "not_suitable",
+     "reason_en": "The amount is above {{fact:tarun_max_inr}}. Tarun Plus is only for people who already repaid a Tarun loan.",
+     "reason_mr": "रक्कम {{fact:tarun_max_inr}} पेक्षा जास्त आहे. तरुण प्लस फक्त तरुण कर्ज फेडलेल्यांसाठी आहे.",
+     "reason_hi": "रक़म {{fact:tarun_max_inr}} से ज़्यादा है. तरुण प्लस सिर्फ़ तरुण लोन चुका चुके लोगों के लिए है."
+    }
+   ]
+  },
+  "source_url": "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy",
+  "source_title": "Pradhan Mantri MUDRA Yojana (PMMY)",
+  "source_issuer": "Department of Financial Services, Ministry of Finance",
+  "source_doc_ref": null,
+  "source_published_on": null,
+  "source_excerpt": "Shishu: up to Rs.50,000; Kishore: above Rs.50,000 and up to Rs.5 lakh; Tarun: above Rs.5 lakh and up to Rs.10 lakh; Tarun Plus: above Rs.10 lakh and up to Rs.20 lakh (for entrepreneurs who have availed and successfully repaid previous Tarun loans, effective 24.10.2024). Collateral not required.",
+  "source_sha256": null,
+  "effective_from": "2024-10-24",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review"
+  }
+ },
+ {
+  "record_key": "shops.small_establishment.intimation",
+  "version": 1,
+  "kind": "rule",
+  "topic": "shops",
+  "jurisdiction": "IN-MH",
+  "status": "approved",
+  "title_en": "Shop Act: small businesses send an online notice, not a registration",
+  "title_mr": "दुकान कायदा: छोट्या व्यवसायाला नोंदणी नाही, ऑनलाइन सूचना द्यावी लागते",
+  "title_hi": "दुकान क़ानून: छोटे काम के लिए रजिस्ट्रेशन नहीं, ऑनलाइन सूचना",
+  "summary_en": "In Maharashtra, a shop, parlour or other business with fewer than 10 workers does not need Shop Act registration. It must send an online notice (intimation) to the labour department within 60 days of starting. We found no exemption in the Act for a business run from home.",
+  "summary_mr": "महाराष्ट्रात 10 पेक्षा कमी कामगार असलेल्या दुकान, पार्लर किंवा इतर व्यवसायाला दुकान कायद्याची नोंदणी लागत नाही. मात्र सुरू केल्यापासून 60 दिवसांत कामगार विभागाला ऑनलाइन सूचना (इंटिमेशन) द्यावी लागते. घरून चालणाऱ्या व्यवसायासाठी कायद्यात सूट आम्हाला आढळली नाही.",
+  "summary_hi": "महाराष्ट्र में 10 से कम कामगार वाली दुकान, पार्लर या दूसरे काम को दुकान क़ानून का रजिस्ट्रेशन नहीं चाहिए. लेकिन शुरू करने के 60 दिन के भीतर श्रम विभाग को ऑनलाइन सूचना (इंटिमेशन) देनी होती है. घर से चलने वाले काम के लिए क़ानून में छूट हमें नहीं मिली.",
+  "facts": {
+   "registration_from_workers": 10,
+   "notice_days": 60
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2026/02/20260227837526443.pdf",
+  "source_title": "Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017",
+  "source_issuer": "Government of Maharashtra",
+  "source_doc_ref": "Sections 1(3), 2(4), 6 and 7; text as on 31 December 2025",
+  "source_published_on": null,
+  "source_excerpt": "shall give an intimation of having commenced the business to the Facilitator",
+  "source_sha256": null,
+  "effective_from": "2025-12-31",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Sections 1(3), 2(4), 6 and 7",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "effective_date_basis": "text_as_on",
+   "notes": "A 2025 ordinance and bill raise the limit from ten to twenty workers. We could not confirm the final Act, so the lower figure is used: it is right for a home business either way. Ask the labour office whether a woman working alone, with no workers, must also send the notice."
+  }
+ },
+ {
+  "record_key": "standup_india.overview",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "standup",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Stand-Up India: larger loans for women's new enterprises",
+  "title_mr": "स्टँड-अप इंडिया: महिलांच्या नवीन उद्योगांसाठी मोठे कर्ज",
+  "title_hi": "स्टैंड-अप इंडिया: महिलाओं के नए उद्यमों के लिए बड़ा लोन",
+  "summary_en": "Stand-Up India gives bank loans above ₹10 lakh and up to ₹1 crore to women starting a new enterprise, covering up to 85% of the project cost. It runs until 31 March 2031. It is too large for a small home start; look at Mudra first.",
+  "summary_mr": "स्टँड-अप इंडिया नवीन उद्योग सुरू करणाऱ्या महिलांना ₹10 लाखांपेक्षा जास्त ते ₹1 कोटीपर्यंत बँक कर्ज देते, प्रकल्प खर्चाच्या 85% पर्यंत. योजना 31 मार्च 2031 पर्यंत आहे. लहान घरगुती सुरुवातीसाठी ही खूप मोठी आहे; आधी मुद्रा पाहा.",
+  "summary_hi": "स्टैंड-अप इंडिया नया उद्यम शुरू करने वाली महिलाओं को ₹10 लाख से ज़्यादा और ₹1 करोड़ तक का बैंक लोन देता है, परियोजना लागत के 85% तक. योजना 31 मार्च 2031 तक है. घर से छोटी शुरुआत के लिए यह बहुत बड़ा है; पहले मुद्रा देखें.",
+  "facts": {
+   "min_loan_inr": 1000000,
+   "max_loan_inr": 10000000,
+   "max_share_of_project_pct": 85,
+   "scheme_end_day": 31,
+   "scheme_end_month": 3,
+   "scheme_end_year": 2031
+  },
+  "applicability": {
+   "checklist": false,
+   "scheme": true,
+   "outcomes": [
+    {
+     "when": {
+      "field": "cash_needed_inr",
+      "op": "lte",
+      "ctx": "self_fund_inr"
+     },
+     "status": "not_needed_yet",
+     "reason_en": "You can start with your own money, so you do not need this loan.",
+     "reason_mr": "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून या कर्जाची गरज नाही.",
+     "reason_hi": "आप अपने पैसे से शुरू कर सकती हैं, इसलिए इस लोन की ज़रूरत नहीं."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "lte",
+      "fact": "min_loan_inr"
+     },
+     "status": "not_suitable",
+     "reason_en": "These loans start above {{fact:min_loan_inr}}, more than you need. Look at Mudra first.",
+     "reason_mr": "ही कर्जे {{fact:min_loan_inr}} च्या वर सुरू होतात, तुमच्या गरजेपेक्षा जास्त. आधी मुद्रा पाहा.",
+     "reason_hi": "ये लोन {{fact:min_loan_inr}} से ऊपर शुरू होते हैं, आपकी ज़रूरत से ज़्यादा. पहले मुद्रा देखें."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "lte",
+      "fact": "max_loan_inr"
+     },
+     "status": "possible",
+     "reason_en": "Your loan need falls between {{fact:min_loan_inr}} and {{fact:max_loan_inr}}. It is for new enterprises only, and the bank decides.",
+     "reason_mr": "तुमची कर्जाची गरज {{fact:min_loan_inr}} ते {{fact:max_loan_inr}} मध्ये बसते. ही योजना फक्त नवीन उद्योगांसाठी आहे आणि निर्णय बँक घेते.",
+     "reason_hi": "आपकी लोन की ज़रूरत {{fact:min_loan_inr}} से {{fact:max_loan_inr}} के बीच है. यह सिर्फ़ नए उद्यमों के लिए है और फ़ैसला बैंक करता है."
+    },
+    {
+     "when": {
+      "field": "loan_gap_inr",
+      "op": "gt",
+      "fact": "max_loan_inr"
+     },
+     "status": "not_suitable",
+     "reason_en": "The amount is above the {{fact:max_loan_inr}} limit of this scheme.",
+     "reason_mr": "रक्कम या योजनेच्या {{fact:max_loan_inr}} मर्यादेपेक्षा जास्त आहे.",
+     "reason_hi": "रक़म इस योजना की {{fact:max_loan_inr}} सीमा से ज़्यादा है."
+    }
+   ]
+  },
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&reg=48&lang=2",
+  "source_title": "Cabinet approves Continuation of Stand-Up India Scheme",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "PIB release 2334978, 11 November 2026",
+  "source_published_on": "2026-11-11",
+  "source_excerpt": "for amounts above Rs.10.00 lakh and upto Rs.1.00 crore (upto 85% of the project cost) ... Eligible borrowers: Women, SC and ST entrepreneurs for setting up new/green field enterprises ... for a period of 5 years upto 31.03.2031",
+  "source_sha256": null,
+  "effective_from": "2026-11-11",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "effective_date_basis": "publication",
+   "notes": "Confirm the figures in the release. The date shown is the announcement date."
+  }
+ },
+ {
+  "record_key": "udyam.assist_platform",
+  "version": 1,
+  "kind": "procedure",
+  "topic": "udyam",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Udyam Assist Platform: if you have no GSTIN or PAN",
+  "title_mr": "उद्यम असिस्ट प्लॅटफॉर्म: GSTIN किंवा PAN नसेल तर",
+  "title_hi": "उद्यम असिस्ट प्लेटफ़ॉर्म: अगर GSTIN या PAN नहीं है",
+  "summary_en": "If you cannot register on the Udyam portal because you lack a PAN or GSTIN, the Udyam Assist Platform is the route for very small informal businesses. A bank, NBFC or microfinance institution registers you. For priority sector loans, its certificate counts the same as a Udyam certificate.",
+  "summary_mr": "PAN किंवा GSTIN नसल्यामुळे उद्यम पोर्टलवर नोंदणी होत नसेल, तर अतिशय लहान अनौपचारिक व्यवसायांसाठी उद्यम असिस्ट प्लॅटफॉर्म हा मार्ग आहे. बँक, NBFC किंवा मायक्रोफायनान्स संस्था तुमची नोंदणी करते. प्राधान्य क्षेत्र कर्जासाठी हे प्रमाणपत्र उद्यम प्रमाणपत्राइतकेच मानले जाते.",
+  "summary_hi": "अगर PAN या GSTIN न होने से उद्यम पोर्टल पर रजिस्ट्रेशन नहीं हो पा रहा, तो बहुत छोटे अनौपचारिक व्यवसायों के लिए उद्यम असिस्ट प्लेटफ़ॉर्म रास्ता है. बैंक, NBFC या माइक्रोफ़ाइनेंस संस्था आपका रजिस्ट्रेशन करती है. प्राथमिकता क्षेत्र के लोन के लिए यह प्रमाणपत्र उद्यम प्रमाणपत्र के बराबर माना जाता है.",
+  "facts": {},
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=966",
+  "source_title": "FAQs on lending to the MSME sector",
+  "source_issuer": "Reserve Bank of India",
+  "source_doc_ref": "Question 2",
+  "source_published_on": null,
+  "source_excerpt": "IMEs with an Udyam Assist Certificate are treated as micro enterprises for the purpose of PSL classification.",
+  "source_sha256": null,
+  "effective_from": "2023-01-11",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_human_checked_pending",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-21",
+   "notes": "effective_from is the platform's launch date. Who registers her (banks, NBFCs, MFIs) comes from SIDBI's page: sidbi.in/en/udyam-assist-platform"
+  }
+ },
+ {
+  "record_key": "udyam.registration.procedure",
+  "version": 1,
+  "kind": "procedure",
+  "topic": "udyam",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "Udyam (MSME) registration: free and online",
+  "title_mr": "उद्यम (MSME) नोंदणी: मोफत आणि ऑनलाइन",
+  "title_hi": "उद्यम (MSME) रजिस्ट्रेशन: मुफ़्त और ऑनलाइन",
+  "summary_en": "Udyam registration is completely free and no documents need to be uploaded. You register online with your Aadhaar number on the official Udyam portal. The portal also asks for PAN and GSTIN; if you have no GSTIN, ask its helpline before you start. Never pay an agent for it.",
+  "summary_mr": "उद्यम नोंदणी पूर्णपणे मोफत आहे आणि कागदपत्रे अपलोड करावी लागत नाहीत. अधिकृत उद्यम पोर्टलवर आधार क्रमांकाने ऑनलाइन नोंदणी करा. पोर्टल PAN आणि GSTIN देखील मागते; GSTIN नसेल तर आधी त्यांच्या हेल्पलाइनला विचारा. यासाठी कोणत्याही एजंटला पैसे देऊ नका.",
+  "summary_hi": "उद्यम रजिस्ट्रेशन पूरी तरह मुफ़्त है और दस्तावेज़ अपलोड नहीं करने होते. आधिकारिक उद्यम पोर्टल पर आधार नंबर से ऑनलाइन रजिस्टर करें. पोर्टल PAN और GSTIN भी माँगता है; GSTIN न हो तो पहले उनकी हेल्पलाइन से पूछें. इसके लिए किसी एजेंट को पैसे न दें.",
+  "facts": {
+   "registration_fee_inr": 0
+  },
+  "applicability": {
+   "checklist": true,
+   "outcomes": [
+    {
+     "when": {},
+     "status": "optional",
+     "reason_en": "Free and optional. It gives your business an official MSME identity. Keep your Aadhaar and PAN ready; no documents to upload.",
+     "reason_mr": "मोफत आणि ऐच्छिक. तुमच्या व्यवसायाला अधिकृत MSME ओळख मिळते. आधार आणि PAN तयार ठेवा; कागदपत्रे अपलोड करावी लागत नाहीत.",
+     "reason_hi": "मुफ़्त और वैकल्पिक. आपके व्यवसाय को आधिकारिक MSME पहचान मिलती है. आधार और PAN तैयार रखें; दस्तावेज़ अपलोड नहीं करने होते."
+    }
+   ]
+  },
+  "source_url": "https://www.udyamregistration.gov.in/",
+  "source_title": "Udyam Registration portal (home page)",
+  "source_issuer": "Ministry of Micro, Small and Medium Enterprises",
+  "source_doc_ref": null,
+  "source_published_on": null,
+  "source_excerpt": "Registration Process is totally free. No Costs or Fees are to be paid to anyone. ... No documents or proof are required to be uploaded for registering an MSME. ... Only Adhaar Number will be enough for registration.",
+  "source_sha256": null,
+  "effective_from": "2020-07-01",
+  "effective_to": null,
+  "last_verified_on": "2026-12-23",
+  "reviewer_name": "Madhura",
+  "meta": {
+   "extraction_method": "llm_draft_main_point_matched",
+   "translation_status": "needs_native_review",
+   "notes": "The portal says both that Aadhaar is enough and that PAN and GSTIN are required from 01.04.2021. Ask the Udyam helpline (+91 8308809334) what a home food maker without GST should enter, then settle the wording."
+  }
+ },
+ {
+  "record_key": "vishwakarma.overview",
+  "version": 1,
+  "kind": "scheme",
+  "topic": "vishwakarma",
+  "jurisdiction": "IN",
+  "status": "approved",
+  "title_en": "PM Vishwakarma: help for tailors and traditional crafts",
+  "title_mr": "पीएम विश्वकर्मा: शिंपी आणि पारंपरिक कारागिरांसाठी मदत",
+  "title_hi": "पीएम विश्वकर्मा: दर्ज़ी और पारंपरिक कारीगरों के लिए मदद",
+  "summary_en": "PM Vishwakarma is for 18 traditional trades, including tailors, potters, garland makers, basket makers and doll and toy makers. It offers training, up to ₹15,000 for tools, and loans up to ₹3 lakh at 5% interest. Only one person per family can join. In September 2026 the government said its target of 30 lakh registrations was already met, so first ask a Common Service Centre (CSC) whether new names are being taken.",
+  "summary_mr": "पीएम विश्वकर्मा योजना 18 पारंपरिक व्यवसायांसाठी आहे. त्यात शिंपी, कुंभार, हार बनवणारे, टोपल्या विणणारे आणि बाहुल्या व खेळणी बनवणारे येतात. यात प्रशिक्षण, अवजारांसाठी ₹15,000 पर्यंत मदत आणि 5% व्याजाने ₹3 लाखांपर्यंत कर्ज मिळते. एका कुटुंबातून एकाच व्यक्तीला लाभ मिळतो. सप्टेंबर 2026 मध्ये सरकारने सांगितले की 30 लाख नोंदणीचे लक्ष्य पूर्ण झाले आहे, म्हणून नवीन नावे घेतात का हे आधी कॉमन सर्व्हिस सेंटरमध्ये (CSC) विचारा.",
+  "summary_hi": "पीएम विश्वकर्मा योजना 18 पारंपरिक कामों के लिए है. इनमें दर्ज़ी, कुम्हार, माला बनाने वाले, टोकरी बनाने वाले और गुड़िया व खिलौने बनाने वाले शामिल हैं. इसमें ट्रेनिंग, औज़ारों के लिए ₹15,000 तक की मदद और 5% ब्याज पर ₹3 लाख तक का लोन मिलता है. एक परिवार से एक ही व्यक्ति जुड़ सकता है. सितंबर 2026 में सरकार ने बताया कि 30 लाख रजिस्ट्रेशन का लक्ष्य पूरा हो चुका है, इसलिए पहले कॉमन सर्विस सेंटर (CSC) में पूछें कि नए नाम लिए जा रहे हैं या नहीं.",
+  "facts": {
+   "trades": 18,
+   "toolkit_max_inr": 15000,
+   "loan_max_inr": 300000,
+   "interest_percent": 5,
+   "registration_target": 3000000
+  },
+  "applicability": {
+   "checklist": false
+  },
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9881_20260916_11135601.pdf",
+  "source_title": "PM Vishwakarma: Strengthening Traditional Artisans and Craftspeople",
+  "source_issuer": "Press Information Bureau, Government of India",
+  "source_doc_ref": "Released 16 September 2026",
+  "source_published_on": "2026-09-16",
+  "source_excerpt": "its registration target of 30 lakh beneficiaries has already been achieved",
+  "source_sha256": null,
+  "effective_from": "2023-09-17",
+  "effective_to": null,
+  "last_verified_on": "2026-12-28",
+  "reviewer_name": "Team",
+  "meta": {
+   "extraction_method": "llm_draft_ai_checked",
+   "ai_checked_on": "2026-12-23",
+   "ai_check": "direct file read: Trades, toolkit, loan, one member per family, target met",
+   "translation_status": "needs_native_review",
+   "source_read": "automated page reader, 2026-12-22",
+   "notes": "The release does not say whether new registrations are still accepted. Do not present the scheme as open."
+  }
+ }
+]
