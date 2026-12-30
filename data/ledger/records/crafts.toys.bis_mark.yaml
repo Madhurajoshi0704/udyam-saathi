@@ -1,0 +1,31 @@
+record_key: crafts.toys.bis_mark
+version: 1
+kind: rule
+topic: crafts
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Selling toys: BIS mark, and the exemption for artisans"
+title_mr: "खेळणी विकणे: BIS चिन्ह आणि कारागिरांसाठी सूट"
+title_hi: "खिलौने बेचना: BIS निशान और कारीगरों के लिए छूट"
+summary_en: "Toys sold in India must carry the BIS standard mark under a BIS licence. Toys made and sold by artisans registered with the Development Commissioner (Handicrafts) are exempt. If you make toys or dolls by hand, get that artisan registration before you sell."
+summary_mr: "भारतात विकल्या जाणाऱ्या खेळण्यांवर BIS परवान्याखालील BIS मानक चिन्ह असावे लागते. विकास आयुक्त (हस्तकला) यांच्याकडे नोंदणी असलेल्या कारागिरांनी स्वतः बनवून विकलेल्या खेळण्यांना सूट आहे. तुम्ही हाताने खेळणी किंवा बाहुल्या बनवत असाल, तर विक्रीआधी ही कारागीर नोंदणी करा."
+summary_hi: "भारत में बिकने वाले खिलौनों पर BIS लाइसेंस के तहत BIS मानक निशान होना चाहिए. विकास आयुक्त (हस्तशिल्प) के पास रजिस्टर्ड कारीगरों के ख़ुद बनाए और बेचे खिलौनों को छूट है. अगर आप हाथ से खिलौने या गुड़िया बनाती हैं, तो बेचने से पहले यह कारीगर रजिस्ट्रेशन करा लें."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202677914901.pdf"
+source_title: "Strengthening India's Toy Ecosystem"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "Toys (Quality Control) Order, 2020 and its Second Amendment Order"
+source_published_on: 2026-07-07
+source_excerpt: "It exempts products manufactured and sold by artisans registered with the Development Commissioner (Handicrafts), Ministry of Textiles."
+effective_from: 2021-01-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: PIB note of 7 July 2026, page text: BIS certification compulsory; exempts products made and sold by registered artisans"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "The start date, 1 January 2021, is from the ministry release of 15 March 2023 (PIB 1907200). The order itself was not read. Registering first is our advice."

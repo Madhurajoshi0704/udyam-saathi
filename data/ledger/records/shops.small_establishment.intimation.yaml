@@ -1,0 +1,34 @@
+record_key: shops.small_establishment.intimation
+version: 1
+kind: rule
+topic: shops
+jurisdiction: IN-MH
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Shop Act: small businesses send an online notice, not a registration"
+title_mr: "दुकान कायदा: छोट्या व्यवसायाला नोंदणी नाही, ऑनलाइन सूचना द्यावी लागते"
+title_hi: "दुकान क़ानून: छोटे काम के लिए रजिस्ट्रेशन नहीं, ऑनलाइन सूचना"
+summary_en: "In Maharashtra, a shop, parlour or other business with fewer than 10 workers does not need Shop Act registration. It must send an online notice (intimation) to the labour department within 60 days of starting. We found no exemption in the Act for a business run from home."
+summary_mr: "महाराष्ट्रात 10 पेक्षा कमी कामगार असलेल्या दुकान, पार्लर किंवा इतर व्यवसायाला दुकान कायद्याची नोंदणी लागत नाही. मात्र सुरू केल्यापासून 60 दिवसांत कामगार विभागाला ऑनलाइन सूचना (इंटिमेशन) द्यावी लागते. घरून चालणाऱ्या व्यवसायासाठी कायद्यात सूट आम्हाला आढळली नाही."
+summary_hi: "महाराष्ट्र में 10 से कम कामगार वाली दुकान, पार्लर या दूसरे काम को दुकान क़ानून का रजिस्ट्रेशन नहीं चाहिए. लेकिन शुरू करने के 60 दिन के भीतर श्रम विभाग को ऑनलाइन सूचना (इंटिमेशन) देनी होती है. घर से चलने वाले काम के लिए क़ानून में छूट हमें नहीं मिली."
+facts:
+  registration_from_workers: 10
+  notice_days: 60
+applicability: {checklist: false}
+source_url: "https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2026/02/20260227837526443.pdf"
+source_title: "Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017"
+source_issuer: "Government of Maharashtra"
+source_doc_ref: "Sections 1(3), 2(4), 6 and 7; text as on 31 December 2025"
+source_published_on: null
+source_excerpt: "shall give an intimation of having commenced the business to the Facilitator"
+effective_from: 2025-12-31
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: Sections 1(3), 2(4), 6 and 7"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  effective_date_basis: text_as_on
+  notes: "A 2025 ordinance and bill raise the limit from ten to twenty workers. We could not confirm the final Act, so the lower figure is used: it is right for a home business either way. Ask the labour office whether a woman working alone, with no workers, must also send the notice."

@@ -1,0 +1,48 @@
+record_key: gst.registration.services_threshold
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "GST registration limit if you sell services"
+title_mr: "सेवा देणाऱ्यांसाठी GST नोंदणी मर्यादा"
+title_hi: "सेवा देने वालों के लिए GST रजिस्ट्रेशन सीमा"
+summary_en: "If you sell services, such as beauty work or stitching for customers, or services along with goods, GST registration is needed once your total yearly turnover crosses ₹20 lakh in Maharashtra. The higher limit is only for people who sell goods alone. Some cases need registration earlier."
+summary_mr: "तुम्ही सेवा देत असाल, उदा. ब्युटी पार्लरचे काम किंवा ग्राहकांचे कपडे शिवणे, किंवा सेवा आणि वस्तू दोन्ही विकत असाल, तर महाराष्ट्रात एकूण वार्षिक उलाढाल ₹20 लाख ओलांडल्यावर GST नोंदणी लागते. जास्तीची मर्यादा फक्त वस्तू विकणाऱ्यांसाठी आहे. काही प्रकरणांत नोंदणी त्याआधीही लागते."
+summary_hi: "अगर आप सेवा देती हैं, जैसे ब्यूटी पार्लर का काम या ग्राहकों के कपड़े सिलना, या सेवा और सामान दोनों बेचती हैं, तो महाराष्ट्र में कुल सालाना टर्नओवर ₹20 लाख पार होने पर GST रजिस्ट्रेशन चाहिए. ज़्यादा वाली सीमा सिर्फ़ सामान बेचने वालों के लिए है. कुछ मामलों में रजिस्ट्रेशन पहले भी चाहिए."
+facts:
+  services_threshold_inr: 2000000
+applicability:
+  checklist: true
+  when: {field: sector, op: in, value: [clothing, beauty, other]}
+  outcomes:
+    - when: {field: channels, op: contains, value: ecommerce}
+      status: unknown
+      reason_en: "If you sell services, the GST limit is {{fact:services_threshold_inr}} a year. Selling through online platforms can change this. Please check with a CA."
+      reason_mr: "तुम्ही सेवा देत असाल, तर GST ची मर्यादा वर्षाला {{fact:services_threshold_inr}} आहे. ऑनलाइन प्लॅटफॉर्मवरून विक्री केल्यास यात बदल होऊ शकतो. कृपया CA ला विचारा."
+      reason_hi: "अगर आप सेवा देती हैं, तो GST की सीमा साल में {{fact:services_threshold_inr}} है. ऑनलाइन प्लेटफ़ॉर्म से बेचने पर यह बदल सकता है. कृपया CA से पूछें."
+    - when: {field: expected_annual_turnover_inr, op: lte, fact: services_threshold_inr}
+      status: not_needed
+      reason_en: "Your expected yearly sales are within {{fact:services_threshold_inr}}, so GST registration is not needed yet, even if you sell services."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:services_threshold_inr}} च्या आत आहे, म्हणून सेवा देत असाल तरी अजून GST नोंदणी लागत नाही."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:services_threshold_inr}} के अंदर है, इसलिए सेवा देती हों तब भी अभी GST रजिस्ट्रेशन ज़रूरी नहीं."
+    - when: {field: expected_annual_turnover_inr, op: gt, fact: services_threshold_inr}
+      status: required
+      reason_en: "Your expected yearly sales are above {{fact:services_threshold_inr}}. If you sell any services, you need GST registration. A CA can help you file."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:services_threshold_inr}} पेक्षा जास्त आहे. तुम्ही कोणतीही सेवा देत असाल, तर GST नोंदणी लागेल. CA मदत करू शकतात."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:services_threshold_inr}} से ज़्यादा है. अगर आप कोई भी सेवा देती हैं, तो GST रजिस्ट्रेशन चाहिए. CA मदद कर सकते हैं."
+source_url: "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html"
+source_title: "CGST Act, 2017: section 22, persons liable for registration"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "CGST Act 2017, section 22(1) and its third proviso"
+source_published_on: null
+source_excerpt: "exceeds twenty lakh rupees"
+effective_from: 2017-06-22
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "Open section 22(1) and copy the full sentence. Compulsory registration under section 24 still applies; services sold to another state are exempt up to the same limit (Notification 10/2017-Integrated Tax)."

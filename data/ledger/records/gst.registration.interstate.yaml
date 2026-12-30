@@ -1,0 +1,30 @@
+record_key: gst.registration.interstate
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Selling to another state and GST registration"
+title_mr: "दुसऱ्या राज्यात विक्री आणि GST नोंदणी"
+title_hi: "दूसरे राज्य में बिक्री और GST रजिस्ट्रेशन"
+summary_en: "If you sell taxable goods to a buyer in another state, GST registration is compulsory whatever your turnover. The ₹40 lakh limit for goods does not protect you in that case. Some handmade goods are an exception."
+summary_mr: "दुसऱ्या राज्यातील ग्राहकाला करपात्र वस्तू विकल्यास, उलाढाल कितीही असली तरी GST नोंदणी सक्तीची आहे. अशा वेळी वस्तूंसाठीची ₹40 लाखांची मर्यादा लागू होत नाही. काही हस्तकला वस्तूंना सूट आहे."
+summary_hi: "अगर आप दूसरे राज्य के ग्राहक को कर योग्य सामान बेचती हैं, तो टर्नओवर कितना भी हो, GST रजिस्ट्रेशन ज़रूरी है. ऐसे में सामान के लिए ₹40 लाख की सीमा लागू नहीं होती. हाथ से बनी कुछ चीज़ों को छूट है."
+facts:
+  goods_only_threshold_inr: 4000000
+applicability: {checklist: false}
+source_url: "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html"
+source_title: "CGST Act, 2017: section 24, compulsory registration"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "CGST Act 2017, section 24(i); exception (a) in Notification 10/2019-Central Tax"
+source_published_on: null
+source_excerpt: "persons making any inter-State taxable supply;"
+effective_from: 2017-06-22
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Best checked by a CA: there are exceptions, for some handicraft goods (see gst.handicraft.interstate) and for services within the limit; none that we found for food."

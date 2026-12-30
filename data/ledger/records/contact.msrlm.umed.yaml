@@ -1,0 +1,31 @@
+record_key: contact.msrlm.umed
+version: 1
+kind: contact
+topic: pmfme
+jurisdiction: IN-MH
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "UMED (MSRLM): support for rural women's self-help groups"
+title_mr: "उमेद (MSRLM): ग्रामीण महिला बचत गटांसाठी मदत"
+title_hi: "उमेद (MSRLM): ग्रामीण महिला स्वयं सहायता समूहों के लिए मदद"
+summary_en: "UMED supports rural women's self-help groups in Maharashtra, including selling through UMED Mart. Start with your block or district mission office. Head office: 022-27562552, CIDCO Bhavan, CBD Belapur, Navi Mumbai."
+summary_mr: "उमेद महाराष्ट्रातील ग्रामीण महिला बचत गटांना मदत करते, उमेद मार्टवर विक्रीसाठीही. आधी तालुका किंवा जिल्हा अभियान कार्यालयाशी संपर्क करा. मुख्य कार्यालय: 022-27562552, सिडको भवन, सीबीडी बेलापूर, नवी मुंबई."
+summary_hi: "उमेद महाराष्ट्र के ग्रामीण महिला स्वयं सहायता समूहों की मदद करता है, उमेद मार्ट पर बिक्री में भी. पहले अपने तालुका या ज़िला मिशन दफ़्तर से संपर्क करें. मुख्य दफ़्तर: 022-27562552, सिडको भवन, सीबीडी बेलापुर, नवी मुंबई."
+facts:
+  phone: "022-27562552"
+applicability: {checklist: false, handoff_topics: [pmfme]}
+source_url: "https://msme.maharashtra.gov.in/scheme/umed-mart-maharashtra/"
+source_title: "UMED Mart, Maharashtra"
+source_issuer: "Government of Maharashtra, MSME portal"
+source_doc_ref: null
+source_published_on: null
+source_excerpt: "an e-commerce and market-linkage platform for products made by rural women's Self-Help Groups"
+effective_from: 2026-12-21
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: date_read
+  notes: "Call the number to confirm. Add the UMED Kolhapur district office phone if you can find it on an official page. The date shown is the day we read the page."

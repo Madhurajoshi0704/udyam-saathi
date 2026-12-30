@@ -1,0 +1,36 @@
+record_key: vishwakarma.overview
+version: 1
+kind: scheme
+topic: vishwakarma
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "PM Vishwakarma: help for tailors and traditional crafts"
+title_mr: "पीएम विश्वकर्मा: शिंपी आणि पारंपरिक कारागिरांसाठी मदत"
+title_hi: "पीएम विश्वकर्मा: दर्ज़ी और पारंपरिक कारीगरों के लिए मदद"
+summary_en: "PM Vishwakarma is for 18 traditional trades, including tailors, potters, garland makers, basket makers and doll and toy makers. It offers training, up to ₹15,000 for tools, and loans up to ₹3 lakh at 5% interest. Only one person per family can join. In September 2026 the government said its target of 30 lakh registrations was already met, so first ask a Common Service Centre (CSC) whether new names are being taken."
+summary_mr: "पीएम विश्वकर्मा योजना 18 पारंपरिक व्यवसायांसाठी आहे. त्यात शिंपी, कुंभार, हार बनवणारे, टोपल्या विणणारे आणि बाहुल्या व खेळणी बनवणारे येतात. यात प्रशिक्षण, अवजारांसाठी ₹15,000 पर्यंत मदत आणि 5% व्याजाने ₹3 लाखांपर्यंत कर्ज मिळते. एका कुटुंबातून एकाच व्यक्तीला लाभ मिळतो. सप्टेंबर 2026 मध्ये सरकारने सांगितले की 30 लाख नोंदणीचे लक्ष्य पूर्ण झाले आहे, म्हणून नवीन नावे घेतात का हे आधी कॉमन सर्व्हिस सेंटरमध्ये (CSC) विचारा."
+summary_hi: "पीएम विश्वकर्मा योजना 18 पारंपरिक कामों के लिए है. इनमें दर्ज़ी, कुम्हार, माला बनाने वाले, टोकरी बनाने वाले और गुड़िया व खिलौने बनाने वाले शामिल हैं. इसमें ट्रेनिंग, औज़ारों के लिए ₹15,000 तक की मदद और 5% ब्याज पर ₹3 लाख तक का लोन मिलता है. एक परिवार से एक ही व्यक्ति जुड़ सकता है. सितंबर 2026 में सरकार ने बताया कि 30 लाख रजिस्ट्रेशन का लक्ष्य पूरा हो चुका है, इसलिए पहले कॉमन सर्विस सेंटर (CSC) में पूछें कि नए नाम लिए जा रहे हैं या नहीं."
+facts:
+  trades: 18
+  toolkit_max_inr: 15000
+  loan_max_inr: 300000
+  interest_percent: 5
+  registration_target: 3000000
+applicability: {checklist: false}
+source_url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9881_20260916_11135601.pdf"
+source_title: "PM Vishwakarma: Strengthening Traditional Artisans and Craftspeople"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "Released 16 September 2026"
+source_published_on: 2026-09-16
+source_excerpt: "its registration target of 30 lakh beneficiaries has already been achieved"
+effective_from: 2023-09-17
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: Trades, toolkit, loan, one member per family, target met"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "The release does not say whether new registrations are still accepted. Do not present the scheme as open."

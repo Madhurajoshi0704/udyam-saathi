@@ -1,0 +1,32 @@
+record_key: gst.rates.beauty_services
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "GST rate on salon and beauty services"
+title_mr: "सलून आणि ब्युटी सेवांवरील GST दर"
+title_hi: "सैलून और ब्यूटी सेवाओं पर GST दर"
+summary_en: "The GST rate on salon and beauty services is 5%. At this rate you cannot claim back the GST you paid on your purchases. You charge GST only if you are registered for it."
+summary_mr: "सलून आणि ब्युटी सेवांवर GST दर 5% आहे. या दरात तुम्ही खरेदीवर भरलेला GST परत मिळवू शकत नाही. तुमची GST नोंदणी असेल तरच तुम्ही GST आकारता."
+summary_hi: "सैलून और ब्यूटी सेवाओं पर GST दर 5% है. इस दर में आप अपनी ख़रीद पर दिया GST वापस नहीं ले सकतीं. GST आप तभी लेती हैं जब आपका GST रजिस्ट्रेशन हो."
+facts:
+  gst_rate_percent: 5
+applicability: {checklist: false}
+source_url: "https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf"
+source_title: "FAQs on the GST rate changes"
+source_issuer: "GST Council"
+source_doc_ref: "Question 72"
+source_published_on: null
+source_excerpt: "Beauty and physical well-being services including services of health clubs, salons, barbers, fitness centers, yoga, etc."
+effective_from: 2025-09-22
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: Question 72: 5% without input tax credit"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "The answer names salons and barbers and ends with etc.; it does not say beauty parlour. It was 18% before 22 September 2025."

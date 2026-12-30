@@ -1,0 +1,37 @@
+record_key: cosmetics.manufacturing_licence
+version: 1
+kind: rule
+topic: cosmetics
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Making creams, soaps or other cosmetics to sell needs a licence"
+title_mr: "विक्रीसाठी क्रीम, साबण किंवा इतर सौंदर्यप्रसाधने बनवायला परवाना लागतो"
+title_hi: "बेचने के लिए क्रीम, साबुन या दूसरे कॉस्मेटिक बनाने पर लाइसेंस चाहिए"
+summary_en: "If you make cosmetics to sell, such as creams, soaps or face packs, you need a manufacturing licence from the state licensing authority first. We found no exemption for home makers. The work must be supervised by qualified technical staff. Ask the state Food and Drug Administration (FDA) before you start."
+summary_mr: "तुम्ही विक्रीसाठी क्रीम, साबण किंवा फेस पॅक यांसारखी सौंदर्यप्रसाधने बनवत असाल, तर आधी राज्याच्या परवाना अधिकाऱ्यांकडून उत्पादन परवाना घ्यावा लागतो. घरून बनवणाऱ्यांसाठी सूट आम्हाला आढळली नाही. काम पात्र तांत्रिक व्यक्तीच्या देखरेखीखाली व्हावे लागते. सुरू करण्याआधी राज्याच्या अन्न व औषध प्रशासनाला (FDA) विचारा."
+summary_hi: "अगर आप बेचने के लिए क्रीम, साबुन या फेस पैक जैसे कॉस्मेटिक बनाती हैं, तो पहले राज्य के लाइसेंस अधिकारी से मैन्युफैक्चरिंग लाइसेंस लेना होगा. घर से बनाने वालों के लिए छूट हमें नहीं मिली. काम योग्य तकनीकी व्यक्ति की देखरेख में होना चाहिए. शुरू करने से पहले राज्य के खाद्य एवं औषधि प्रशासन (FDA) से पूछें."
+facts: {}
+applicability:
+  checklist: true
+  when: {field: sector, op: eq, value: beauty}
+  outcomes:
+    - when: {field: sector, op: eq, value: beauty}
+      status: unknown
+      reason_en: "If you make creams, soaps or other cosmetics to sell, you need a state manufacturing licence first. This rule is about making products, not parlour work. Ask the state FDA before you start."
+      reason_mr: "तुम्ही विक्रीसाठी क्रीम, साबण किंवा इतर सौंदर्यप्रसाधने बनवत असाल, तर आधी राज्याचा उत्पादन परवाना लागतो. हा नियम वस्तू बनवण्यासाठी आहे, पार्लरच्या कामासाठी नाही. सुरू करण्याआधी राज्याच्या FDA ला विचारा."
+      reason_hi: "अगर आप बेचने के लिए क्रीम, साबुन या दूसरे कॉस्मेटिक बनाती हैं, तो पहले राज्य का मैन्युफैक्चरिंग लाइसेंस चाहिए. यह नियम चीज़ें बनाने के लिए है, पार्लर के काम के लिए नहीं. शुरू करने से पहले राज्य के FDA से पूछें."
+source_url: "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf"
+source_title: "Cosmetics Rules, 2020"
+source_issuer: "Central Drugs Standard Control Organization, Ministry of Health and Family Welfare"
+source_doc_ref: "G.S.R. 763(E), 15 December 2020: rules 23(1), 25 and 26(a)"
+source_published_on: 2020-12-15
+source_excerpt: "Any person who intends to manufacture cosmetics shall make an application for grant of a licence or loan licence"
+effective_from: 2020-12-15
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "Read the Twelfth Schedule (exemptions): our reader could not open that part of the PDF, and only a private site's summary was read. Fee left out: the Third Schedule shows Rs. 10000 for up to ten items a category. Confirm that Maharashtra FDA is the licensing authority."

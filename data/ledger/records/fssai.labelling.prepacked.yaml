@@ -1,0 +1,30 @@
+record_key: fssai.labelling.prepacked
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "What the label on packed food must show"
+title_mr: "पॅक केलेल्या पदार्थाच्या लेबलवर काय असावे"
+title_hi: "पैक किए खाने के लेबल पर क्या होना चाहिए"
+summary_en: "Food you pack before sale needs a label with: name of the food, ingredients, nutrition information, veg or non-veg mark, additives, your name and address, FSSAI logo and number, net quantity, retail price, customer care contact, batch number, packing date and use-by date. Name allergens such as milk, nuts, soy or wheat after the word Contains. Very small packs have some exemptions."
+summary_mr: "विक्रीपूर्वी पॅक केलेल्या पदार्थाच्या लेबलवर हे असावे: पदार्थाचे नाव, घटक, पोषण माहिती, शाकाहारी किंवा मांसाहारी चिन्ह, ॲडिटिव्ह, तुमचे नाव व पत्ता, FSSAI लोगो व क्रमांक, निव्वळ वजन, विक्री किंमत, ग्राहक संपर्क, बॅच क्रमांक, पॅकिंगची तारीख आणि वापरण्याची अंतिम तारीख. दूध, सुकामेवा, सोया किंवा गहू यांसारखे ॲलर्जी घटक Contains या शब्दानंतर लिहा. अगदी लहान पॅकना काही सूट आहे."
+summary_hi: "बेचने से पहले पैक किए खाने के लेबल पर यह हो: खाने का नाम, सामग्री, पोषण जानकारी, शाकाहारी या मांसाहारी निशान, एडिटिव, आपका नाम और पता, FSSAI लोगो और नंबर, शुद्ध मात्रा, बिक्री मूल्य, ग्राहक सेवा संपर्क, बैच नंबर, पैकिंग की तारीख और इस्तेमाल की आख़िरी तारीख. दूध, मेवे, सोया या गेहूँ जैसे एलर्जी वाले घटक Contains शब्द के बाद लिखें. बहुत छोटे पैक को कुछ छूट है."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf"
+source_title: "FSS (Labelling and Display) Regulations, 2020: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulations 4(1), 5(1) to 5(10), 5(14) and 8"
+source_published_on: null
+source_excerpt: "Every pre-packaged food shall be labeled with information as required under these regulations unless otherwise provided"
+effective_from: 2021-11-17
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: gazette_plus_one_year_to_confirm
+  notes: "Check three things. (1) The compendium says some changes start on 1 July 2027 or 1 July 2028: make sure this list is what applies today. (2) effective_from assumes one year after the 17 Nov 2020 gazette. (3) Whether freshly made food handed over the same day counts as pre-packaged is not covered here; the app should not answer that."

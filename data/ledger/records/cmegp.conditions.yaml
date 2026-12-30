@@ -1,0 +1,34 @@
+record_key: cmegp.conditions
+version: 1
+kind: scheme
+topic: cmegp
+jurisdiction: IN-MH
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "CMEGP: conditions, training, and whether it is open"
+title_mr: "CMEGP: अटी, प्रशिक्षण, आणि योजना सुरू आहे का"
+title_hi: "CMEGP: शर्तें, ट्रेनिंग, और योजना खुली है या नहीं"
+summary_en: "CMEGP is for new units in Maharashtra only; existing units cannot apply. One person per family (you and your spouse) is eligible. Entrepreneurship training is compulsory before the loan is released. You apply online at maha-cmegp.gov.in. The state page lists the scheme period only up to 31 March 2024, and we found no official page that says new applications are open, so ask DIC first."
+summary_mr: "CMEGP फक्त महाराष्ट्रातील नवीन उद्योगांसाठी आहे; सुरू असलेले उद्योग अर्ज करू शकत नाहीत. कुटुंबातील (तुम्ही आणि जोडीदार) एकच व्यक्ती पात्र आहे. कर्ज मिळण्यापूर्वी उद्योजकता प्रशिक्षण सक्तीचे आहे. अर्ज maha-cmegp.gov.in वर ऑनलाइन करायचा असतो. राज्याच्या पानावर योजनेचा कालावधी फक्त 31 मार्च 2024 पर्यंत दिला आहे आणि नवीन अर्ज सुरू आहेत असे सांगणारे अधिकृत पान आम्हाला मिळाले नाही, म्हणून आधी DIC ला विचारा."
+summary_hi: "CMEGP सिर्फ़ महाराष्ट्र की नई इकाइयों के लिए है; चालू इकाइयाँ आवेदन नहीं कर सकतीं. परिवार (आप और जीवनसाथी) से एक ही व्यक्ति पात्र है. लोन मिलने से पहले उद्यमिता ट्रेनिंग ज़रूरी है. आवेदन maha-cmegp.gov.in पर ऑनलाइन होता है. राज्य के पेज पर योजना की अवधि सिर्फ़ 31 मार्च 2024 तक दी है और नए आवेदन खुले हैं ऐसा बताने वाला आधिकारिक पेज हमें नहीं मिला, इसलिए पहले DIC से पूछें."
+facts:
+  listed_period_end_day: 31
+  listed_period_end_month: 3
+  listed_period_end_year: 2024
+applicability: {checklist: false}
+source_url: "https://msme.maharashtra.gov.in/scheme/chief-minister-employment-generation-programme-cmegp/"
+source_title: "Chief Minister Employment Generation Programme (CMEGP)"
+source_issuer: "Government of Maharashtra, MSME portal"
+source_doc_ref: "Page last updated 30.09.2026"
+source_published_on: null
+source_excerpt: "The project must be a new manufacturing or service unit located in Maharashtra. ... Existing units are not eligible for assistance under CMEGP. ... Only one person from a family is eligible; family means the applicant and spouse. ... Entrepreneurship Development Programme training is compulsory before release of the loan amount."
+effective_from: 2019-08-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "page reader: state MSME portal; portal address also in the DIC Kolhapur manual"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-24"
+  notes: "Not confirmed: open or not. The page was updated on 30.09.2026 but still lists 01/08/2019 to 31/03/2024. The DIC Kolhapur manual of November 2026 says to apply online but gives no dates. A Pudhari report of 21 December 2026 quotes DIC Jalna on a 2026-27 target; that is press, not an official page. maha-cmegp.gov.in could not be opened."

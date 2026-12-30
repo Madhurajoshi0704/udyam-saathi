@@ -1,0 +1,59 @@
+record_key: scheme.cmegp
+version: 1
+kind: scheme
+topic: cmegp
+jurisdiction: IN-MH
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "CMEGP (Maharashtra): Chief Minister Employment Generation Programme"
+title_mr: "CMEGP (महाराष्ट्र): मुख्यमंत्री रोजगार निर्मिती कार्यक्रम"
+title_hi: "CMEGP (महाराष्ट्र): मुख्यमंत्री रोज़गार सृजन कार्यक्रम"
+summary_en: "Maharashtra's CMEGP supports new units with project cost up to ₹1 crore for manufacturing and ₹50 lakh for service. The subsidy is worked out on at most ₹50 lakh (manufacturing) or ₹20 lakh (service). Women can get 25% in urban and 35% in rural areas. Applicants pay 5% to 10% themselves. The minimum age is 18, and no upper age limit is given. Ask DIC whether new applications are open."
+summary_mr: "महाराष्ट्राची CMEGP योजना उत्पादनासाठी ₹1 कोटी आणि सेवेसाठी ₹50 लाखांपर्यंतच्या नवीन उद्योगांना मदत करते. अनुदान जास्तीत जास्त ₹50 लाख (उत्पादन) किंवा ₹20 लाख (सेवा) प्रकल्प खर्चावर मोजले जाते. महिलांना शहरी भागात 25% आणि ग्रामीण भागात 35% अनुदान मिळू शकते. अर्जदाराला स्वतः 5% ते 10% भरावे लागतात. किमान वय 18 आहे, कमाल वयाची मर्यादा दिलेली नाही. नवीन अर्ज सुरू आहेत का ते DIC ला विचारा."
+summary_hi: "महाराष्ट्र की CMEGP योजना मैन्युफैक्चरिंग के लिए ₹1 करोड़ और सेवा के लिए ₹50 लाख तक की नई इकाइयों की मदद करती है. सब्सिडी ज़्यादा से ज़्यादा ₹50 लाख (मैन्युफैक्चरिंग) या ₹20 लाख (सेवा) की परियोजना लागत पर गिनी जाती है. महिलाओं को शहरी में 25% और ग्रामीण में 35% सब्सिडी मिल सकती है. आवेदक ख़ुद 5% से 10% देते हैं. न्यूनतम उम्र 18 है, अधिकतम उम्र की सीमा नहीं दी गई है. नए आवेदन खुले हैं या नहीं, DIC से पूछें."
+facts:
+  max_project_cost_manufacturing_inr: 10000000
+  max_project_cost_service_inr: 5000000
+  subsidy_base_manufacturing_inr: 5000000
+  subsidy_base_service_inr: 2000000
+  own_contribution_min_pct: 5
+  own_contribution_max_pct: 10
+  subsidy_special_category_urban_pct: 25
+  subsidy_special_category_rural_pct: 35
+  min_age_years: 18
+applicability:
+  checklist: false
+  scheme: true
+  outcomes:
+    - when: {field: age_years, op: lt, fact: min_age_years}
+      status: not_suitable
+      reason_en: "CMEGP is for applicants aged {{fact:min_age_years}} or more."
+      reason_mr: "CMEGP {{fact:min_age_years}} किंवा अधिक वयाच्या अर्जदारांसाठी आहे."
+      reason_hi: "CMEGP {{fact:min_age_years}} या अधिक उम्र के आवेदकों के लिए है."
+    - when: {field: cash_needed_inr, op: lte, ctx: self_fund_inr}
+      status: not_needed_yet
+      reason_en: "You can start with your own money, so you do not need CMEGP yet. Keep it in mind if you grow into a bigger unit."
+      reason_mr: "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता CMEGP ची गरज नाही. मोठा उद्योग उभारताना लक्षात ठेवा."
+      reason_hi: "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी CMEGP की ज़रूरत नहीं. बड़ी इकाई लगाते समय ध्यान रखें."
+    - when: {field: cash_needed_inr, op: lte, fact: max_project_cost_manufacturing_inr}
+      status: not_yet
+      reason_en: "Possible later: you would pay {{fact:own_contribution_min_pct}}% to {{fact:own_contribution_max_pct}}% and could get {{fact:subsidy_special_category_urban_pct}}% (urban) or {{fact:subsidy_special_category_rural_pct}}% (rural) subsidy. We could not confirm that new applications are open, so ask DIC first."
+      reason_mr: "पुढे शक्य: तुम्हाला {{fact:own_contribution_min_pct}}% ते {{fact:own_contribution_max_pct}}% भरावे लागतील आणि {{fact:subsidy_special_category_urban_pct}}% (शहरी) किंवा {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) अनुदान मिळू शकते. नवीन अर्ज सुरू आहेत याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा."
+      reason_hi: "बाद में संभव: आप {{fact:own_contribution_min_pct}}% से {{fact:own_contribution_max_pct}}% देंगी और {{fact:subsidy_special_category_urban_pct}}% (शहरी) या {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) सब्सिडी पा सकती हैं. नए आवेदन खुले हैं इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+source_url: "https://cdn.s3waas.gov.in/s33d2d8ccb37df977cb6d9da15b76c3f3a/uploads/2026/11/17935975559003.pdf"
+source_title: "DIC Kolhapur: Right to Information manual"
+source_issuer: "District Industries Centre, Kolhapur"
+source_doc_ref: "Annexure 3, item 2; subsidy rates for women from the state MSME portal"
+source_published_on: 2026-11-02
+source_excerpt: "वयोमर्यादा किमान १८ वर्ष ... सेवा उद्योग रु. ५०.०० लाखापर्यंत ... उद्योग क्षेत्राकरीता रु. १००.०० लाखापर्यंत ... १५ ते ३५ टक्के पर्यंत अनुदान (सेवा उद्योगासाठी प्रकल्प किंमत 20.00 लक्ष व उत्पादन उद्योगासाठी 50.00 लक्ष प्रकल्प किंमत मर्यादा) ... किमान ५ टक्के ते १० टक्के स्वतःची गुंतवणूक"
+effective_from: 2026-11-02
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "direct file read: Annexure 3 item 2; rates for women on the state MSME portal"
+  translation_status: needs_native_review
+  source_read: "PDF downloaded and read as an image, 2026-12-24"
+  effective_date_basis: publication
+  notes: "Replaces the myScheme listing (Rs 50 and 20 lakh, age 45 plus 5). The state MSME portal, updated 30.09.2026, still shows Rs 50 and 20 lakh and gives no age limit. Press reports of 30 June 2025 describe the same increase and no upper age. The GR itself was not found, so effective_from is the file date, not the day the change began. Whether the scheme is open: see cmegp.conditions."

@@ -1,0 +1,25 @@
+# Twenty questions outside the golden set, in the words of a first-time home seller.
+# Written by AI on 24 Dec 2026, with the expected result fixed before the first run.
+# The team has not reviewed them. Never score them together with golden_set.yaml.
+# accept: any one of these records in the answer is enough. expected: rule, advice or off_topic.
+questions:
+  - {id: x01, lang: mr, topic: rules, expected: rule, accept: [fssai.registration.how_to_apply], question: "अन्न परवान्यासाठी कोणकोणती कागदपत्रं लागतात?"}
+  - {id: x02, lang: mr, topic: rules, expected: rule, accept: [fssai.registration.turnover_threshold, fssai.category.caterer], question: "मी घरून डबे देते, रोज दहा-बारा. मला काही नोंदणी करावी लागते का?"}
+  - {id: x03, lang: mr, topic: rules, expected: rule, accept: [fssai.hygiene.home_kitchen], question: "घरच्या स्वयंपाकघरात विकायचे पदार्थ बनवताना स्वच्छतेचे काय नियम पाळायचे?"}
+  - {id: x04, lang: mr, topic: rules, expected: rule, accept: [cosmetics.manufacturing_licence], question: "मी घरी उटणं आणि फेसपॅक बनवून विकले तर चालेल का?"}
+  - {id: x05, lang: mr, topic: rules, expected: rule, accept: [fssai.labelling.prepacked], question: "लोणच्याच्या बरणीवर शेवटची तारीख लिहावी लागते का?"}
+  - {id: x06, lang: mr, topic: fees, expected: rule, accept: [fssai.registration.how_to_apply], question: "फूड लायसन्स मिळायला किती दिवस लागतात?"}
+  - {id: x07, lang: mr, topic: fees, expected: rule, accept: [gst.rates.common_goods], question: "साडी आणि ड्रेस विकताना गिऱ्हाईकाकडून GST किती घ्यायचा?"}
+  - {id: x08, lang: mr, topic: loans, expected: rule, accept: [scheme.pmmy, mudra.how_to_apply], question: "शिलाई मशीन घ्यायला पन्नास हजार हवेत. कर्ज कुठून मिळेल?"}
+  - {id: x09, lang: mr, topic: loans, expected: rule, accept: [mudra.how_to_apply], question: "मुद्रा लोनसाठी बँकेत जाताना काय काय घेऊन जाऊ?"}
+  - {id: x10, lang: mr, topic: loans, expected: rule, accept: [pmfme.shg_seed_capital], question: "आमचा बचत गट पापड बनवतो. आम्हाला सरकारकडून काही पैसे मिळतील का?"}
+  - {id: x11, lang: mr, topic: customers, expected: advice, question: "माझ्या चकल्या कोणी विकत घेत नाही. गिऱ्हाईक कसं वाढवू?"}
+  - {id: x12, lang: mr, topic: customers, expected: advice, question: "ओळखीचे लोक उधार मागतात. नाही कसं म्हणू?"}
+  - {id: x13, lang: mr, topic: off_topic, expected: off_topic, question: "माझ्या मुलीच्या दहावीचा निकाल कधी लागेल?"}
+  - {id: x14, lang: hi, topic: rules, expected: rule, accept: [shops.small_establishment.intimation], question: "घर में सिलाई की छोटी दुकान खोलूँ तो क्या कहीं बताना पड़ता है?"}
+  - {id: x15, lang: hi, topic: loans, expected: rule, accept: [udyam.assist_platform], question: "मेरे पास पैन कार्ड नहीं है, उद्यम रजिस्ट्रेशन कैसे होगा?"}
+  - {id: x16, lang: hi, topic: customers, expected: advice, question: "व्हाट्सऐप पर अपने अचार की फोटो कैसे डालूँ कि लोग ऑर्डर करें?"}
+  - {id: x17, lang: en, topic: rules, expected: rule, accept: [gst.registration.interstate], question: "My brother in Bangalore wants to sell my chutney powder there. Do I need GST for that?"}
+  - {id: x18, lang: en, topic: customers, expected: advice, question: "The shop near me sells ladoos cheaper than mine. Should I drop my price?"}
+  - {id: x19, lang: mr, topic: fees, expected: rule, accept: [fssai.registration.validity, fssai.registration.turnover_threshold], question: "fssai che paise darvarshi bharave lagtat ka?"}
+  - {id: x20, lang: mr, topic: rules, expected: rule, accept: [fssai.registration.display_certificate], question: "food license cha certificate gharat lavava lagto ka?"}

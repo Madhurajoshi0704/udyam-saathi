@@ -1,0 +1,59 @@
+record_key: standup_india.overview
+version: 1
+kind: scheme
+topic: standup
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Stand-Up India: larger loans for women's new enterprises"
+title_mr: "स्टँड-अप इंडिया: महिलांच्या नवीन उद्योगांसाठी मोठे कर्ज"
+title_hi: "स्टैंड-अप इंडिया: महिलाओं के नए उद्यमों के लिए बड़ा लोन"
+summary_en: "Stand-Up India gives bank loans above ₹10 lakh and up to ₹1 crore to women starting a new enterprise, covering up to 85% of the project cost. It runs until 31 March 2031. It is too large for a small home start; look at Mudra first."
+summary_mr: "स्टँड-अप इंडिया नवीन उद्योग सुरू करणाऱ्या महिलांना ₹10 लाखांपेक्षा जास्त ते ₹1 कोटीपर्यंत बँक कर्ज देते, प्रकल्प खर्चाच्या 85% पर्यंत. योजना 31 मार्च 2031 पर्यंत आहे. लहान घरगुती सुरुवातीसाठी ही खूप मोठी आहे; आधी मुद्रा पाहा."
+summary_hi: "स्टैंड-अप इंडिया नया उद्यम शुरू करने वाली महिलाओं को ₹10 लाख से ज़्यादा और ₹1 करोड़ तक का बैंक लोन देता है, परियोजना लागत के 85% तक. योजना 31 मार्च 2031 तक है. घर से छोटी शुरुआत के लिए यह बहुत बड़ा है; पहले मुद्रा देखें."
+facts:
+  min_loan_inr: 1000000
+  max_loan_inr: 10000000
+  max_share_of_project_pct: 85
+  scheme_end_day: 31
+  scheme_end_month: 3
+  scheme_end_year: 2031
+applicability:
+  checklist: false
+  scheme: true
+  outcomes:
+    - when: {field: cash_needed_inr, op: lte, ctx: self_fund_inr}
+      status: not_needed_yet
+      reason_en: "You can start with your own money, so you do not need this loan."
+      reason_mr: "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून या कर्जाची गरज नाही."
+      reason_hi: "आप अपने पैसे से शुरू कर सकती हैं, इसलिए इस लोन की ज़रूरत नहीं."
+    - when: {field: loan_gap_inr, op: lte, fact: min_loan_inr}
+      status: not_suitable
+      reason_en: "These loans start above {{fact:min_loan_inr}}, more than you need. Look at Mudra first."
+      reason_mr: "ही कर्जे {{fact:min_loan_inr}} च्या वर सुरू होतात, तुमच्या गरजेपेक्षा जास्त. आधी मुद्रा पाहा."
+      reason_hi: "ये लोन {{fact:min_loan_inr}} से ऊपर शुरू होते हैं, आपकी ज़रूरत से ज़्यादा. पहले मुद्रा देखें."
+    - when: {field: loan_gap_inr, op: lte, fact: max_loan_inr}
+      status: possible
+      reason_en: "Your loan need falls between {{fact:min_loan_inr}} and {{fact:max_loan_inr}}. It is for new enterprises only, and the bank decides."
+      reason_mr: "तुमची कर्जाची गरज {{fact:min_loan_inr}} ते {{fact:max_loan_inr}} मध्ये बसते. ही योजना फक्त नवीन उद्योगांसाठी आहे आणि निर्णय बँक घेते."
+      reason_hi: "आपकी लोन की ज़रूरत {{fact:min_loan_inr}} से {{fact:max_loan_inr}} के बीच है. यह सिर्फ़ नए उद्यमों के लिए है और फ़ैसला बैंक करता है."
+    - when: {field: loan_gap_inr, op: gt, fact: max_loan_inr}
+      status: not_suitable
+      reason_en: "The amount is above the {{fact:max_loan_inr}} limit of this scheme."
+      reason_mr: "रक्कम या योजनेच्या {{fact:max_loan_inr}} मर्यादेपेक्षा जास्त आहे."
+      reason_hi: "रक़म इस योजना की {{fact:max_loan_inr}} सीमा से ज़्यादा है."
+source_url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&reg=48&lang=2"
+source_title: "Cabinet approves Continuation of Stand-Up India Scheme"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "PIB release 2334978, 11 November 2026"
+source_published_on: 2026-11-11
+source_excerpt: "for amounts above Rs.10.00 lakh and upto Rs.1.00 crore (upto 85% of the project cost) ... Eligible borrowers: Women, SC and ST entrepreneurs for setting up new/green field enterprises ... for a period of 5 years upto 31.03.2031"
+effective_from: 2026-11-11
+effective_to: null
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: publication
+  notes: "Confirm the figures in the release. The date shown is the announcement date."

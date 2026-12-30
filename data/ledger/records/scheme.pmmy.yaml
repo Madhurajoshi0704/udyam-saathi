@@ -1,0 +1,59 @@
+record_key: scheme.pmmy
+version: 1
+kind: scheme
+topic: mudra
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Pradhan Mantri MUDRA Yojana (Mudra loan)"
+title_mr: "प्रधानमंत्री मुद्रा योजना (मुद्रा कर्ज)"
+title_hi: "प्रधानमंत्री मुद्रा योजना (मुद्रा लोन)"
+summary_en: "Mudra loans for non-farm small businesses come in four sizes: Shishu up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh, and Tarun Plus up to ₹20 lakh for those who repaid a Tarun loan. No collateral is required."
+summary_mr: "बिगर-शेती लघु व्यवसायांसाठी मुद्रा कर्जाचे चार प्रकार आहेत: शिशु ₹50,000 पर्यंत, किशोर ₹5 लाखांपर्यंत, तरुण ₹10 लाखांपर्यंत, आणि तरुण कर्ज फेडलेल्यांसाठी तरुण प्लस ₹20 लाखांपर्यंत. तारण लागत नाही."
+summary_hi: "गैर-कृषि छोटे व्यवसायों के लिए मुद्रा लोन के चार प्रकार हैं: शिशु ₹50,000 तक, किशोर ₹5 लाख तक, तरुण ₹10 लाख तक, और तरुण लोन चुकाने वालों के लिए तरुण प्लस ₹20 लाख तक. कोई गिरवी नहीं चाहिए."
+facts:
+  shishu_max_inr: 50000
+  kishore_max_inr: 500000
+  tarun_max_inr: 1000000
+  tarun_plus_max_inr: 2000000
+applicability:
+  checklist: false
+  scheme: true
+  outcomes:
+    - when: {field: cash_needed_inr, op: lte, ctx: self_fund_inr}
+      status: not_needed_yet
+      reason_en: "Your start-up cash need is within what you said you can put in yourself. You do not need a loan yet. Start with pre-orders first."
+      reason_mr: "सुरुवातीची रोख गरज तुम्ही स्वतः घालू शकता त्या रकमेत बसते. आत्ता कर्जाची गरज नाही. आधी आगाऊ ऑर्डरने सुरुवात करा."
+      reason_hi: "शुरुआती नकद ज़रूरत उतनी ही है जितना आप ख़ुद लगा सकती हैं. अभी लोन की ज़रूरत नहीं. पहले प्री-ऑर्डर से शुरू करें."
+    - when: {field: loan_gap_inr, op: lte, fact: shishu_max_inr}
+      status: possible
+      reason_en: "The gap you would borrow fits the Shishu category (up to {{fact:shishu_max_inr}}). The bank decides; no collateral is required."
+      reason_mr: "उधार घ्यायची रक्कम शिशु प्रकारात बसते ({{fact:shishu_max_inr}} पर्यंत). निर्णय बँक घेते; तारण लागत नाही."
+      reason_hi: "उधार की रक़म शिशु श्रेणी में आती है ({{fact:shishu_max_inr}} तक). फ़ैसला बैंक करता है; गिरवी नहीं चाहिए."
+    - when: {field: loan_gap_inr, op: lte, fact: kishore_max_inr}
+      status: possible
+      reason_en: "The gap you would borrow fits the Kishore category (up to {{fact:kishore_max_inr}}). The bank decides."
+      reason_mr: "उधार घ्यायची रक्कम किशोर प्रकारात बसते ({{fact:kishore_max_inr}} पर्यंत). निर्णय बँक घेते."
+      reason_hi: "उधार की रक़म किशोर श्रेणी में आती है ({{fact:kishore_max_inr}} तक). फ़ैसला बैंक करता है."
+    - when: {field: loan_gap_inr, op: lte, fact: tarun_max_inr}
+      status: possible
+      reason_en: "The gap you would borrow fits the Tarun category (up to {{fact:tarun_max_inr}}). The bank decides."
+      reason_mr: "उधार घ्यायची रक्कम तरुण प्रकारात बसते ({{fact:tarun_max_inr}} पर्यंत). निर्णय बँक घेते."
+      reason_hi: "उधार की रक़म तरुण श्रेणी में आती है ({{fact:tarun_max_inr}} तक). फ़ैसला बैंक करता है."
+    - when: {field: loan_gap_inr, op: gt, fact: tarun_max_inr}
+      status: not_suitable
+      reason_en: "The amount is above {{fact:tarun_max_inr}}. Tarun Plus is only for people who already repaid a Tarun loan."
+      reason_mr: "रक्कम {{fact:tarun_max_inr}} पेक्षा जास्त आहे. तरुण प्लस फक्त तरुण कर्ज फेडलेल्यांसाठी आहे."
+      reason_hi: "रक़म {{fact:tarun_max_inr}} से ज़्यादा है. तरुण प्लस सिर्फ़ तरुण लोन चुका चुके लोगों के लिए है."
+source_url: "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy"
+source_title: "Pradhan Mantri MUDRA Yojana (PMMY)"
+source_issuer: "Department of Financial Services, Ministry of Finance"
+source_doc_ref: null
+source_published_on: null
+source_excerpt: "Shishu: up to Rs.50,000; Kishore: above Rs.50,000 and up to Rs.5 lakh; Tarun: above Rs.5 lakh and up to Rs.10 lakh; Tarun Plus: above Rs.10 lakh and up to Rs.20 lakh (for entrepreneurs who have availed and successfully repaid previous Tarun loans, effective 24.10.2024). Collateral not required."
+effective_from: 2024-10-24
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review

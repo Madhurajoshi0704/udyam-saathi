@@ -1,0 +1,55 @@
+record_key: scheme.pmegp
+version: 1
+kind: scheme
+topic: pmegp
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "PMEGP: subsidy for setting up a new unit"
+title_mr: "PMEGP: नवीन उद्योग सुरू करण्यासाठी अनुदान"
+title_hi: "PMEGP: नई इकाई शुरू करने के लिए सब्सिडी"
+summary_en: "PMEGP gives a subsidy on a bank loan for new units. Project cost can be up to ₹50 lakh for manufacturing and ₹20 lakh for service. Women get 25% subsidy in urban areas and 35% in rural areas. Women pay 5% themselves. Applicants must be above 18. Ask DIC whether new applications are open."
+summary_mr: "PMEGP नवीन उद्योगांच्या बँक कर्जावर अनुदान देते. उत्पादनासाठी प्रकल्प खर्च ₹50 लाखांपर्यंत आणि सेवेसाठी ₹20 लाखांपर्यंत असू शकतो. महिलांना शहरी भागात 25% आणि ग्रामीण भागात 35% अनुदान मिळते. महिलांना स्वतः 5% भरावे लागतात. अर्जदार 18 वर्षांवरील असावा. नवीन अर्ज सुरू आहेत का ते DIC ला विचारा."
+summary_hi: "PMEGP नई इकाइयों के बैंक लोन पर सब्सिडी देता है. मैन्युफैक्चरिंग के लिए परियोजना लागत ₹50 लाख तक और सेवा के लिए ₹20 लाख तक हो सकती है. महिलाओं को शहरी क्षेत्र में 25% और ग्रामीण में 35% सब्सिडी मिलती है. महिलाएँ ख़ुद 5% लगाती हैं. आवेदक 18 वर्ष से ऊपर हो. नए आवेदन खुले हैं या नहीं, DIC से पूछें."
+facts:
+  max_project_cost_manufacturing_inr: 5000000
+  max_project_cost_service_inr: 2000000
+  subsidy_special_category_urban_pct: 25
+  subsidy_special_category_rural_pct: 35
+  min_age_years: 18
+  own_contribution_special_category_pct: 5
+applicability:
+  checklist: false
+  scheme: true
+  outcomes:
+    - when: {field: age_years, op: lt, fact: min_age_years}
+      status: not_suitable
+      reason_en: "PMEGP is for applicants above {{fact:min_age_years}} years."
+      reason_mr: "PMEGP {{fact:min_age_years}} वर्षांवरील अर्जदारांसाठी आहे."
+      reason_hi: "PMEGP {{fact:min_age_years}} वर्ष से ऊपर के आवेदकों के लिए है."
+    - when: {field: cash_needed_inr, op: lte, ctx: self_fund_inr}
+      status: not_needed_yet
+      reason_en: "You can start with your own money, so you do not need a PMEGP loan yet. It may help later if you set up a bigger unit."
+      reason_mr: "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता PMEGP कर्जाची गरज नाही. पुढे मोठा उद्योग उभारताना उपयोगी पडू शकते."
+      reason_hi: "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी PMEGP लोन की ज़रूरत नहीं. बाद में बड़ी इकाई लगाते समय काम आ सकता है."
+    - when: {field: cash_needed_inr, op: lte, fact: max_project_cost_manufacturing_inr}
+      status: not_yet
+      reason_en: "Possible later for a new food-making unit (project up to {{fact:max_project_cost_manufacturing_inr}}). As a woman you could get {{fact:subsidy_special_category_urban_pct}}% (urban) or {{fact:subsidy_special_category_rural_pct}}% (rural) subsidy. We could not confirm that new applications are open, so ask DIC first."
+      reason_mr: "नवीन अन्न-उत्पादन उद्योगासाठी पुढे शक्य ({{fact:max_project_cost_manufacturing_inr}} पर्यंत प्रकल्प). महिला म्हणून {{fact:subsidy_special_category_urban_pct}}% (शहरी) किंवा {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) अनुदान मिळू शकते. नवीन अर्ज सुरू आहेत याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा."
+      reason_hi: "नई खाद्य-उत्पादन इकाई के लिए बाद में संभव ({{fact:max_project_cost_manufacturing_inr}} तक परियोजना). महिला के रूप में {{fact:subsidy_special_category_urban_pct}}% (शहरी) या {{fact:subsidy_special_category_rural_pct}}% (ग्रामीण) सब्सिडी मिल सकती है. नए आवेदन खुले हैं इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+source_url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354429"
+source_title: "Schemes for entrepreneurship and financial assistance (written reply in the Lok Sabha)"
+source_issuer: "Ministry of Micro, Small and Medium Enterprises (PIB)"
+source_doc_ref: null
+source_published_on: 2026-12-24
+source_excerpt: "Only one person from one family is eligible"
+effective_from: 2022-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "page reader: PIB release PRID 2354429; same figures in the ministry booklet"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-24"
+  notes: "The release repeats the age, project cost, subsidy and own-contribution figures. The excerpt is the part the reader returned word for word. Confirm effective_from. Whether the scheme is open: see pmegp.eligibility."

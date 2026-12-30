@@ -1,0 +1,37 @@
+record_key: fssai.hygiene.home_kitchen
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Basic hygiene rules for a small food maker's kitchen"
+title_mr: "छोट्या अन्न उत्पादकाच्या स्वयंपाकघरासाठी मूलभूत स्वच्छता नियम"
+title_hi: "छोटे खाद्य उत्पादक की रसोई के लिए बुनियादी सफ़ाई नियम"
+summary_en: "Keep the kitchen clean and free of insects, with nets on windows and doors. Use drinking-quality water and keep stored food covered. Wear a clean apron, gloves and head cover, and wash your hands. Anyone with an infection must not handle food."
+summary_mr: "स्वयंपाकघर स्वच्छ आणि कीटकमुक्त ठेवा, खिडक्या व दारांना जाळी लावा. पिण्यायोग्य पाणी वापरा आणि साठवलेले अन्न झाकून ठेवा. स्वच्छ एप्रन, हातमोजे आणि डोके झाकणारी टोपी वापरा, हात धुवा. संसर्ग असलेल्या व्यक्तीने अन्न हाताळू नये."
+summary_hi: "रसोई साफ़ और कीड़ों से मुक्त रखें, खिड़की और दरवाज़ों पर जाली लगाएँ. पीने लायक़ पानी इस्तेमाल करें और रखा हुआ खाना ढककर रखें. साफ़ एप्रन, दस्ताने और सिर ढकने की टोपी पहनें, हाथ धोएँ. संक्रमण वाला व्यक्ति खाना न छुए."
+facts: {}
+applicability:
+  checklist: true
+  outcomes:
+    - when: {field: sector, op: eq, value: home_food}
+      status: required
+      reason_en: "Small food makers must follow basic hygiene rules: clean kitchen, safe water, covered food, clean hands."
+      reason_mr: "छोट्या अन्न उत्पादकांनी मूलभूत स्वच्छता नियम पाळावेत: स्वच्छ स्वयंपाकघर, सुरक्षित पाणी, झाकलेले अन्न, स्वच्छ हात."
+      reason_hi: "छोटे खाद्य उत्पादकों को बुनियादी सफ़ाई नियम मानने होते हैं: साफ़ रसोई, सुरक्षित पानी, ढका खाना, साफ़ हाथ."
+source_url: "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf"
+source_title: "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Schedule 4, Part I"
+source_published_on: null
+source_excerpt: "Equipment and machinery when employed shall be of such design which will permit easy cleaning."
+effective_from: 2011-08-05
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: regulation_commencement_to_confirm
+  notes: "Read Schedule 4 Part I in full. The summary covers only the points that fit a home kitchen. The excerpt is one line of it; add the lines on water, pests and personal hygiene."

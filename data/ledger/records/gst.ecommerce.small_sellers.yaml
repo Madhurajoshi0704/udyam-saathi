@@ -1,0 +1,29 @@
+record_key: gst.ecommerce.small_sellers
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Selling goods on online marketplaces without GST registration"
+title_mr: "GST नोंदणीशिवाय ऑनलाइन मार्केटप्लेसवर वस्तू विकणे"
+title_hi: "बिना GST रजिस्ट्रेशन ऑनलाइन मार्केटप्लेस पर सामान बेचना"
+summary_en: "If your turnover is under the GST limit, you can sell goods through an online marketplace without GST registration, on conditions. You need a PAN, you must first get an enrolment number on the GST portal, and you may sell only within one State. Food-delivery apps may be treated differently, so ask a CA about those."
+summary_mr: "तुमची उलाढाल GST मर्यादेच्या आत असेल, तर काही अटींवर GST नोंदणीशिवाय ऑनलाइन मार्केटप्लेसवर वस्तू विकता येतात. PAN लागतो, आधी GST पोर्टलवर एनरोलमेंट क्रमांक घ्यावा लागतो, आणि फक्त एकाच राज्यात विक्री करता येते. फूड-डिलिव्हरी ॲपसाठी नियम वेगळे असू शकतात, त्याबद्दल CA ला विचारा."
+summary_hi: "अगर आपका टर्नओवर GST सीमा के अंदर है, तो कुछ शर्तों पर बिना GST रजिस्ट्रेशन ऑनलाइन मार्केटप्लेस पर सामान बेच सकती हैं. PAN चाहिए, पहले GST पोर्टल से एनरोलमेंट नंबर लेना होगा, और सिर्फ़ एक ही राज्य में बिक्री कर सकती हैं. फ़ूड-डिलीवरी ऐप के लिए नियम अलग हो सकते हैं, इसके बारे में CA से पूछें."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf"
+source_title: "Notification No. 34/2023-Central Tax"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "34/2023-Central Tax, 31 July 2023"
+source_published_on: 2023-07-31
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER: the exemption and conditions (i) to (vii)."
+effective_from: 2023-10-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Best checked by a CA. The notification covers goods sold through operators that collect tax under section 52. Cooked food through delivery apps may fall under section 9(5) instead; we have not confirmed that, so the record sends her to a CA."

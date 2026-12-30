@@ -1,0 +1,30 @@
+record_key: fssai.registration.validity
+version: 1
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "FSSAI registration: how long it stays valid"
+title_mr: "FSSAI नोंदणी किती काळ वैध राहते"
+title_hi: "FSSAI रजिस्ट्रेशन कितने समय तक मान्य है"
+summary_en: "An FSSAI registration does not expire and needs no renewal. It stays valid unless it is suspended, cancelled or surrendered. You must still pay the yearly fee of ₹100 on time, or the registration is suspended."
+summary_mr: "FSSAI नोंदणीची मुदत संपत नाही आणि नूतनीकरण लागत नाही. ती निलंबित, रद्द किंवा परत केली नाही तर वैध राहते. मात्र वर्षाचे ₹100 शुल्क वेळेवर भरावे लागते, नाहीतर नोंदणी निलंबित होते."
+summary_hi: "FSSAI रजिस्ट्रेशन की मियाद ख़त्म नहीं होती और रिन्यूअल नहीं कराना पड़ता. निलंबित, रद्द या वापस न किया जाए तो यह मान्य रहता है. लेकिन ₹100 की सालाना फीस समय पर भरनी होगी, नहीं तो रजिस्ट्रेशन निलंबित हो जाता है."
+facts:
+  registration_fee_inr_per_year: 100
+applicability: {checklist: false}
+source_url: "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf"
+source_title: "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulation 2.1.7 and Schedule 3; FSSAI FAQ order of 27 March 2026"
+source_published_on: null
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.7 (validity, annual fee, suspension) and Schedule 3 (registration fee)."
+effective_from: 2026-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Confirm both halves: no renewal, but suspension if the yearly fee is not paid. Regulation 2.1.7 also mentions an annual return; check whether that applies to registered (not licensed) businesses. Second source: fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"

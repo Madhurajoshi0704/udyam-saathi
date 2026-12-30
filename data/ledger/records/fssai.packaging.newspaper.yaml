@@ -1,0 +1,30 @@
+record_key: fssai.packaging.newspaper
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Do not wrap food in newspaper"
+title_mr: "पदार्थ वर्तमानपत्रात गुंडाळू नका"
+title_hi: "खाना अख़बार में न लपेटें"
+summary_en: "Do not use newspaper to wrap, cover or store food, or to soak up oil. Use food-grade packaging."
+summary_mr: "पदार्थ गुंडाळण्यासाठी, झाकण्यासाठी, साठवण्यासाठी किंवा तेल टिपण्यासाठी वर्तमानपत्र वापरू नका. फूड-ग्रेड पॅकिंग वापरा."
+summary_hi: "खाना लपेटने, ढकने, रखने या तेल सोखने के लिए अख़बार का इस्तेमाल न करें. फ़ूड-ग्रेड पैकिंग इस्तेमाल करें."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269364&reg=48&lang=2"
+source_title: "FSSAI directs stakeholders to discontinue the use of newspaper for packaging or serving food products"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "PIB release 2269364, on the FSS (Packaging) Regulations, 2018"
+source_published_on: 2026-06-05
+source_excerpt: "strictly prohibits the use of newspaper or any such material for food storing and wrapping of food"
+effective_from: 2026-06-05
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: publication
+  notes: "The ban itself comes from the 2018 regulations; the date shown is the press release. Replace it with the date from the regulations if you find it."

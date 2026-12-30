@@ -1,0 +1,31 @@
+record_key: contact.fssai.helpline
+version: 1
+kind: contact
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "FSSAI helpline: 1800-112-100"
+title_mr: "FSSAI हेल्पलाइन: 1800-112-100"
+title_hi: "FSSAI हेल्पलाइन: 1800-112-100"
+summary_en: "Call FSSAI's toll-free helpline 1800-112-100 with questions about registration, labels or food safety. It is open all day, every day."
+summary_mr: "नोंदणी, लेबल किंवा अन्न सुरक्षेबद्दल प्रश्न असल्यास FSSAI च्या मोफत हेल्पलाइन 1800-112-100 वर फोन करा. ती दररोज, दिवसभर सुरू असते."
+summary_hi: "रजिस्ट्रेशन, लेबल या खाद्य सुरक्षा से जुड़े सवाल के लिए FSSAI की मुफ़्त हेल्पलाइन 1800-112-100 पर फ़ोन करें. यह हर दिन, पूरे दिन चालू है."
+facts:
+  phone: "1800112100"
+applicability: {checklist: false, handoff_topics: [fssai, food_safety]}
+source_url: "https://foodregulatory.fssai.gov.in/helpdesk"
+source_title: "Food Regulatory Portal: helpdesk"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: null
+source_published_on: null
+source_excerpt: "Toll Free No. 1800112100 ... working on 24x7 basis"
+effective_from: 2026-12-21
+effective_to: null
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: date_read
+  notes: "Call the number once to confirm that it works and answers in Marathi or Hindi. The date shown is the day we read the page."

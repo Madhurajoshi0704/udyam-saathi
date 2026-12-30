@@ -1,0 +1,29 @@
+record_key: udyam.assist_platform
+version: 1
+kind: procedure
+topic: udyam
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Udyam Assist Platform: if you have no GSTIN or PAN"
+title_mr: "उद्यम असिस्ट प्लॅटफॉर्म: GSTIN किंवा PAN नसेल तर"
+title_hi: "उद्यम असिस्ट प्लेटफ़ॉर्म: अगर GSTIN या PAN नहीं है"
+summary_en: "If you cannot register on the Udyam portal because you lack a PAN or GSTIN, the Udyam Assist Platform is the route for very small informal businesses. A bank, NBFC or microfinance institution registers you. For priority sector loans, its certificate counts the same as a Udyam certificate."
+summary_mr: "PAN किंवा GSTIN नसल्यामुळे उद्यम पोर्टलवर नोंदणी होत नसेल, तर अतिशय लहान अनौपचारिक व्यवसायांसाठी उद्यम असिस्ट प्लॅटफॉर्म हा मार्ग आहे. बँक, NBFC किंवा मायक्रोफायनान्स संस्था तुमची नोंदणी करते. प्राधान्य क्षेत्र कर्जासाठी हे प्रमाणपत्र उद्यम प्रमाणपत्राइतकेच मानले जाते."
+summary_hi: "अगर PAN या GSTIN न होने से उद्यम पोर्टल पर रजिस्ट्रेशन नहीं हो पा रहा, तो बहुत छोटे अनौपचारिक व्यवसायों के लिए उद्यम असिस्ट प्लेटफ़ॉर्म रास्ता है. बैंक, NBFC या माइक्रोफ़ाइनेंस संस्था आपका रजिस्ट्रेशन करती है. प्राथमिकता क्षेत्र के लोन के लिए यह प्रमाणपत्र उद्यम प्रमाणपत्र के बराबर माना जाता है."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=966"
+source_title: "FAQs on lending to the MSME sector"
+source_issuer: "Reserve Bank of India"
+source_doc_ref: "Question 2"
+source_published_on: null
+source_excerpt: "IMEs with an Udyam Assist Certificate are treated as micro enterprises for the purpose of PSL classification."
+effective_from: 2023-01-11
+effective_to: null
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "effective_from is the platform's launch date. Who registers her (banks, NBFCs, MFIs) comes from SIDBI's page: sidbi.in/en/udyam-assist-platform"

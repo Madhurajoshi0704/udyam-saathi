@@ -1,0 +1,39 @@
+record_key: pmegp.eligibility
+version: 1
+kind: scheme
+topic: pmegp
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "PMEGP: who can apply, training, and whether it is open"
+title_mr: "PMEGP: कोण अर्ज करू शकते, प्रशिक्षण, आणि योजना सुरू आहे का"
+title_hi: "PMEGP: कौन आवेदन कर सकता है, ट्रेनिंग, और योजना खुली है या नहीं"
+summary_en: "PMEGP is only for new units, and only one person per family can get it. Projects above ₹10 lakh in manufacturing or ₹5 lakh in service need at least a Class 8 pass. Training is compulsory, except for projects up to ₹2 lakh. The scheme period we could confirm ended on 31 March 2026. We found no official page that says new applications are open, so check the PMEGP portal or ask DIC first."
+summary_mr: "PMEGP फक्त नवीन उद्योगांसाठी आहे आणि एका कुटुंबातील एकाच व्यक्तीला मिळते. उत्पादनात ₹10 लाखांपेक्षा किंवा सेवेत ₹5 लाखांपेक्षा मोठ्या प्रकल्पासाठी किमान इयत्ता 8 वी उत्तीर्ण असावे. ₹2 लाखांपर्यंतचे प्रकल्प सोडून प्रशिक्षण सक्तीचे आहे. आम्हाला खात्री झालेला योजनेचा कालावधी 31 मार्च 2026 रोजी संपला. नवीन अर्ज सुरू आहेत असे सांगणारे अधिकृत पान आम्हाला मिळाले नाही, म्हणून आधी PMEGP पोर्टल पाहा किंवा DIC ला विचारा."
+summary_hi: "PMEGP सिर्फ़ नई इकाइयों के लिए है और एक परिवार से एक ही व्यक्ति को मिलता है. मैन्युफैक्चरिंग में ₹10 लाख या सेवा में ₹5 लाख से बड़ी परियोजना के लिए कम से कम कक्षा 8 पास होना चाहिए. ₹2 लाख तक की परियोजना छोड़कर ट्रेनिंग ज़रूरी है. योजना की जिस अवधि की हम पुष्टि कर सके वह 31 मार्च 2026 को ख़त्म हुई. नए आवेदन खुले हैं ऐसा बताने वाला आधिकारिक पेज हमें नहीं मिला, इसलिए पहले PMEGP पोर्टल देखें या DIC से पूछें."
+facts:
+  education_required_above_manufacturing_inr: 1000000
+  education_required_above_service_inr: 500000
+  min_education_class: 8
+  training_exempt_up_to_inr: 200000
+  confirmed_period_end_day: 31
+  confirmed_period_end_month: 3
+  confirmed_period_end_year: 2026
+applicability: {checklist: false}
+source_url: "https://pmegp.msme.gov.in/Documents/UserManual/Revisedguidelines07.12.2023.pdf"
+source_title: "Revised PMEGP guidelines"
+source_issuer: "Ministry of Micro, Small and Medium Enterprises"
+source_doc_ref: "Sections 1, 4.1 and 13; dated 7 December 2023"
+source_published_on: 2023-12-07
+source_excerpt: "Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP. ... Only one person from one family is eligible for obtaining financial assistance for setting up of projects under PMEGP."
+effective_from: 2023-12-07
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "page reader: guidelines sections 1, 4.1 and 13 on the KVIC copy; PIB 24 Dec 2026 (PRID 2354429)"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-24"
+  effective_date_basis: publication
+  notes: "Not confirmed: open or not. PIB of 2 Oct 2026 (PRID 2318369) tells people to apply on the PMEGP portal and PIB of 28 Oct 2026 shows subsidy paid in 2026-27, but no approval after 31 March 2026 was found. A private site says the portal showed fresh applications as unavailable on 5 December 2026. The portal itself could not be opened."

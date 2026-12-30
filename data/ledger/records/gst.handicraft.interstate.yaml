@@ -1,0 +1,29 @@
+record_key: gst.handicraft.interstate
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Handmade goods: selling to another state without GST registration"
+title_mr: "हस्तकला वस्तू: GST नोंदणीशिवाय दुसऱ्या राज्यात विक्री"
+title_hi: "हाथ से बनी चीज़ें: बिना GST रजिस्ट्रेशन दूसरे राज्य में बिक्री"
+summary_en: "Some handmade goods, such as hand embroidery, hand-printed cloth, pottery and handmade toys, can be sold to other states without GST registration while your total turnover stays within the GST limit. You need a PAN and must make an e-way bill. Ask a CA whether your product is on the official list."
+summary_mr: "हाताने केलेली भरतकामाची वस्त्रे, हाताने छापलेले कापड, मातीची भांडी आणि हाताने बनवलेली खेळणी अशा काही हस्तकला वस्तू एकूण उलाढाल GST मर्यादेच्या आत असेपर्यंत GST नोंदणीशिवाय दुसऱ्या राज्यात विकता येतात. PAN लागतो आणि ई-वे बिल बनवावे लागते. तुमची वस्तू अधिकृत यादीत आहे का ते CA ला विचारा."
+summary_hi: "हाथ की कढ़ाई, हाथ से छपा कपड़ा, मिट्टी के बर्तन और हाथ से बने खिलौने जैसी कुछ चीज़ें कुल टर्नओवर GST सीमा के अंदर रहने तक बिना GST रजिस्ट्रेशन दूसरे राज्य में बेची जा सकती हैं. PAN चाहिए और ई-वे बिल बनाना होता है. आपकी चीज़ आधिकारिक सूची में है या नहीं, CA से पूछें."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-56-central-tax-english-2018.pdf"
+source_title: "Notification No. 56/2018-Central Tax"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "56/2018-Central Tax, 23 October 2018, paras 1 and 2 and the table"
+source_published_on: 2018-10-23
+source_excerpt: "such persons making inter-State taxable supplies of handicraft goods ... shall obtain a Permanent Account Number and generate an e-way bill"
+effective_from: 2018-10-23
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "Best checked by a CA: whether later notifications changed the list, and which turnover limit applies (the text points to section 22(1)). effective_from is the notification date."

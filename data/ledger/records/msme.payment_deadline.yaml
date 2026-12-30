@@ -1,0 +1,33 @@
+record_key: msme.payment_deadline
+version: 1
+kind: rule
+topic: udyam
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "How soon a buyer must pay a small business"
+title_mr: "ग्राहक-व्यवसायाने छोट्या उद्योगाला किती दिवसांत पैसे द्यायचे"
+title_hi: "ख़रीदार को छोटे उद्यम को कितने दिन में पैसे देने हैं"
+summary_en: "If you make goods or give a service, and have Udyam registration as a micro or small enterprise, a buyer must pay you by the date agreed in writing, and never later than 45 days after accepting your goods or service. With no written date, the buyer must pay within 15 days. A late buyer owes you interest. Keep the bill and proof of delivery."
+summary_mr: "तुम्ही माल बनवत असाल किंवा सेवा देत असाल आणि तुमची सूक्ष्म किंवा लघु उद्योग म्हणून उद्यम नोंदणी असेल, तर ग्राहकाने लेखी ठरलेल्या तारखेपर्यंत पैसे द्यायचे असतात, आणि माल किंवा सेवा स्वीकारल्यापासून 45 दिवसांपेक्षा उशीर चालत नाही. लेखी तारीख ठरलेली नसेल तर 15 दिवसांत पैसे द्यावे लागतात. उशीर झाल्यास व्याज द्यावे लागते. बिल आणि माल पोहोचवल्याचा पुरावा जपून ठेवा."
+summary_hi: "अगर आप सामान बनाती हैं या सेवा देती हैं, और सूक्ष्म या लघु उद्यम के रूप में आपका उद्यम रजिस्ट्रेशन है, तो ख़रीदार को लिखित में तय तारीख़ तक पैसे देने होते हैं, और माल या सेवा स्वीकार करने के 45 दिन से ज़्यादा देर नहीं हो सकती. लिखित तारीख़ न हो तो 15 दिन के भीतर पैसे देने होते हैं. देर होने पर ब्याज देना पड़ता है. बिल और डिलीवरी का सबूत संभालकर रखें."
+facts:
+  max_agreed_days: 45
+  default_days: 15
+applicability: {checklist: false}
+source_url: "https://dcmsme.gov.in/old/MSMED2006.pdf"
+source_title: "Micro, Small and Medium Enterprises Development Act, 2006"
+source_issuer: "Ministry of Micro, Small and Medium Enterprises"
+source_doc_ref: "Sections 2(b), 2(n), 15 and 16"
+source_published_on: null
+source_excerpt: "in no case the period agreed upon between the supplier and the buyer in writing shall exceed forty-five days"
+effective_from: 2006-10-02
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "automated page reader: Sections 2(b), 2(n), 15 and 16; the file could not be downloaded, so only the page reader saw it"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "Applies to a supplier who filed a memorandum, now Udyam registration. The 2026 amendment is reported to add section 15A and leave section 15 as it is; the gazette copy was not read. Whether a trader who only resells goods is covered is not confirmed, so the summary speaks only of makers and service providers. Keeping the bill is our advice."

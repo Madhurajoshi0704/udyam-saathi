@@ -1,0 +1,28 @@
+record_key: fssai.bills.registration_number
+version: 1
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: retired
+title_en: "Write your FSSAI number on bills"
+title_mr: "बिलावर FSSAI क्रमांक लिहा"
+title_hi: "बिल पर FSSAI नंबर लिखें"
+summary_en: "Food businesses must print or write their 14-digit FSSAI registration or licence number on cash receipts, bills, cash memos and invoices."
+summary_mr: "अन्न व्यवसायांनी पावती, बिल, कॅश मेमो आणि इनव्हॉइसवर 14 अंकी FSSAI नोंदणी किंवा परवाना क्रमांक लिहिणे आवश्यक आहे."
+summary_hi: "खाद्य व्यवसायों को रसीद, बिल, कैश मेमो और इनवॉइस पर अपना 14 अंकों का FSSAI रजिस्ट्रेशन या लाइसेंस नंबर लिखना ज़रूरी है."
+facts:
+  fssai_number_digits: 14
+applicability: {checklist: false}
+source_url: "https://fssai.gov.in/upload/advisories/2021/10/6156936ac80bbOrder_License_Number_Print_01_10_2021.pdf"
+source_title: "Order on printing the FSSAI number on receipts and invoices"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "File No. 15(31)2020/FoSCoS/RCD/FSSAI, 30 September 2021"
+source_published_on: 2021-09-30
+source_excerpt: "will come into effect from 1st January, 2022"
+effective_from: 2022-01-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Taken out of the app on 23 Dec 2026: the team could not open the order in two tries. Bring it back when someone has read it. Confirm the order is still in force. Copy the main sentence of the 8 June 2021 order, which sets the duty."

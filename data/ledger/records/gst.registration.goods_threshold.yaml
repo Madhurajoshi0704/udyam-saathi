@@ -1,0 +1,53 @@
+record_key: gst.registration.goods_threshold
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "GST registration limit for sellers of goods"
+title_mr: "वस्तू विकणाऱ्यांसाठी GST नोंदणी मर्यादा"
+title_hi: "सामान बेचने वालों के लिए GST रजिस्ट्रेशन सीमा"
+summary_en: "If you only sell goods, GST registration is not required until your yearly turnover crosses ₹40 lakh, in states like Maharashtra. Some cases need registration anyway, for example certain e-commerce sales."
+summary_mr: "तुम्ही फक्त वस्तू विकत असाल, तर महाराष्ट्रासारख्या राज्यांत वार्षिक उलाढाल ₹40 लाख ओलांडेपर्यंत GST नोंदणी आवश्यक नाही. काही प्रकरणांत, उदा. काही ई-कॉमर्स विक्रीत, नोंदणी तरीही लागते."
+summary_hi: "अगर आप सिर्फ़ सामान बेचती हैं, तो महाराष्ट्र जैसे राज्यों में सालाना टर्नओवर ₹40 लाख पार होने तक GST रजिस्ट्रेशन ज़रूरी नहीं. कुछ मामलों में, जैसे कुछ ई-कॉमर्स बिक्री, रजिस्ट्रेशन फिर भी चाहिए."
+facts:
+  goods_only_threshold_inr: 4000000
+applicability:
+  checklist: true
+  outcomes:
+    # This record covers goods only. We do not know whether a beauty or other business sells
+    # services too, so we point to gst.registration.services_threshold instead of deciding.
+    - when: {field: sector, op: in, value: [beauty, other]}
+      status: unknown
+      reason_en: "If you sell only goods, the GST limit is {{fact:goods_only_threshold_inr}} a year. If you sell any service, for example beauty work or stitching for customers, the lower limit for services applies."
+      reason_mr: "तुम्ही फक्त वस्तू विकत असाल, तर GST ची मर्यादा वर्षाला {{fact:goods_only_threshold_inr}} आहे. तुम्ही कोणतीही सेवा देत असाल, उदा. ब्युटी पार्लरचे काम किंवा ग्राहकांचे कपडे शिवणे, तर सेवांसाठीची कमी मर्यादा लागू होते."
+      reason_hi: "अगर आप सिर्फ़ सामान बेचती हैं, तो GST की सीमा साल में {{fact:goods_only_threshold_inr}} है. अगर आप कोई भी सेवा देती हैं, जैसे ब्यूटी पार्लर का काम या ग्राहकों के कपड़े सिलना, तो सेवाओं वाली कम सीमा लागू होती है."
+    - when: {field: channels, op: contains, value: ecommerce}
+      status: unknown
+      reason_en: "Selling through e-commerce platforms can make GST registration compulsory even below {{fact:goods_only_threshold_inr}}. Please check with a CA."
+      reason_mr: "ई-कॉमर्स प्लॅटफॉर्मवरून विक्री केल्यास {{fact:goods_only_threshold_inr}} पेक्षा कमी उलाढालीतही GST नोंदणी सक्तीची होऊ शकते. कृपया CA ला विचारा."
+      reason_hi: "ई-कॉमर्स प्लेटफ़ॉर्म से बेचने पर {{fact:goods_only_threshold_inr}} से कम पर भी GST रजिस्ट्रेशन ज़रूरी हो सकता है. कृपया CA से पूछें."
+    - when: {field: expected_annual_turnover_inr, op: lte, fact: goods_only_threshold_inr}
+      status: not_needed
+      reason_en: "Your expected yearly sales are below {{fact:goods_only_threshold_inr}}, so GST registration is not needed yet for selling goods."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:goods_only_threshold_inr}} पेक्षा कमी आहे, म्हणून वस्तू विक्रीसाठी अजून GST नोंदणी लागत नाही."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:goods_only_threshold_inr}} से कम है, इसलिए सामान बेचने के लिए अभी GST रजिस्ट्रेशन ज़रूरी नहीं."
+    - when: {field: expected_annual_turnover_inr, op: gt, fact: goods_only_threshold_inr}
+      status: required
+      reason_en: "Your expected yearly sales are above {{fact:goods_only_threshold_inr}}, so you need GST registration. A CA can help you file."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:goods_only_threshold_inr}} पेक्षा जास्त आहे, म्हणून GST नोंदणी लागेल. CA मदत करू शकतात."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:goods_only_threshold_inr}} से ज़्यादा है, इसलिए GST रजिस्ट्रेशन चाहिए. CA मदद कर सकते हैं."
+source_url: "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"
+source_title: "Notification No. 10/2019-Central Tax"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "10/2019-Central Tax, 7 March 2019"
+source_published_on: 2019-03-07
+source_excerpt: "Any person, who is engaged in exclusive supply of goods and whose aggregate turnover in the financial year does not exceed forty lakh rupees, except, ..."
+effective_from: 2019-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  notes: "Exceptions: section 24 compulsory registration; ice cream, pan masala, tobacco; listed special-category states (Maharashtra is not listed). Also confirm the matching Maharashtra State Tax notification 10/2019 (mahagst.gov.in)."

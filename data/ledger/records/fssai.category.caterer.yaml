@@ -1,0 +1,33 @@
+record_key: fssai.category.caterer
+version: 1
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Caterers need a State Licence; home tiffin makers can register"
+title_mr: "केटररला राज्य परवाना लागतो; घरगुती डबेवाल्यांना नोंदणी चालते"
+title_hi: "कैटरर को राज्य लाइसेंस चाहिए; घर से टिफ़िन देने वाले रजिस्ट्रेशन करा सकते हैं"
+summary_en: "If you work as a caterer, FSSAI asks for a State Licence at ₹5,000, even when your sales are small (up to ₹50 crore). Home-based canteens and dabba suppliers with yearly turnover up to ₹1.5 crore need only Registration, at ₹100."
+summary_mr: "तुम्ही केटरर म्हणून काम करत असाल, तर विक्री कमी असली तरी (₹50 कोटीपर्यंत) FSSAI चा राज्य परवाना लागतो, शुल्क ₹5,000. वर्षाला ₹1.5 कोटीपर्यंत उलाढाल असलेल्या घरगुती खानावळी आणि डबेवाल्यांना फक्त नोंदणी लागते, शुल्क ₹100."
+summary_hi: "अगर आप कैटरर का काम करती हैं, तो बिक्री कम हो तब भी (₹50 करोड़ तक) FSSAI का राज्य लाइसेंस चाहिए, फीस ₹5,000. सालाना ₹1.5 करोड़ तक टर्नओवर वाली घरेलू कैंटीन और डब्बा देने वालों को सिर्फ़ रजिस्ट्रेशन चाहिए, फीस ₹100."
+facts:
+  caterer_state_licence_max_turnover_inr: 500000000
+  state_licence_fee_inr_per_year: 5000
+  home_canteen_registration_max_turnover_inr: 15000000
+  registration_fee_inr_per_year: 100
+applicability: {checklist: false}
+source_url: "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+source_title: "Kind of Business Eligibility (revised)"
+source_issuer: "Food Safety and Standards Authority of India (FoSCoS)"
+source_doc_ref: "Rows 'Caterer' and 'Home Based Canteens/Dabba Wallas'"
+source_published_on: null
+source_excerpt: "Caterer: Annual Turnover up to 50 Cr, State License, Rs. 5000 ... Home Based Canteens/Dabba Wallas: Annual Turnover up to Rs. 1.5Cr, Registration Rs. 100"
+effective_from: 2026-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Important if she cooks for weddings or events. Confirm that the Caterer row has no Registration option."

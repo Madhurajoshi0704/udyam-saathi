@@ -1,0 +1,30 @@
+record_key: msme.micro.definition
+version: 1
+kind: rule
+topic: udyam
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "What counts as a micro enterprise"
+title_mr: "सूक्ष्म उद्योग म्हणजे काय"
+title_hi: "सूक्ष्म उद्यम किसे कहते हैं"
+summary_en: "From 1 April 2025, a micro enterprise has investment up to ₹2.5 crore and turnover up to ₹10 crore."
+summary_mr: "1 एप्रिल 2025 पासून, ₹2.5 कोटीपर्यंत गुंतवणूक आणि ₹10 कोटीपर्यंत उलाढाल असलेला उद्योग सूक्ष्म उद्योग मानला जातो."
+summary_hi: "1 अप्रैल 2025 से, ₹2.5 करोड़ तक निवेश और ₹10 करोड़ तक टर्नओवर वाला उद्यम सूक्ष्म उद्यम है."
+facts:
+  micro_max_investment_inr: 25000000
+  micro_max_turnover_inr: 100000000
+applicability: {checklist: false}
+source_url: "https://www.dcmsme.gov.in/Notification-S.O-no-1364-E-dated-21.03.2025-Revised-Definition.pdf"
+source_title: "Notification S.O. 1364(E): revised MSME definition"
+source_issuer: "Ministry of Micro, Small and Medium Enterprises"
+source_doc_ref: "S.O. 1364(E), 21 March 2025, amending S.O. 2119(E)"
+source_published_on: 2025-03-21
+source_excerpt: "This notification shall come into force with effect from the 1st day of April, 2025."
+effective_from: 2025-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  notes: "Source changed from the portal to the gazette notification. It replaces one crore with two crore and fifty lakh, and five crore with ten crore: copy those lines into the excerpt."

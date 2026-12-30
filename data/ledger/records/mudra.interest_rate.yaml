@@ -1,0 +1,32 @@
+record_key: mudra.interest_rate
+version: 1
+kind: rule
+topic: mudra
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Interest rate on a Mudra loan"
+title_mr: "मुद्रा कर्जावरील व्याजदर"
+title_hi: "मुद्रा लोन पर ब्याज दर"
+summary_en: "There is no single government interest rate for Mudra loans. Each bank sets its own reasonable rate within Reserve Bank of India (RBI) guidelines. Ask two or three banks for their rate in writing and compare before you sign."
+summary_mr: "मुद्रा कर्जासाठी सरकारने ठरवलेला एकच व्याजदर नाही. प्रत्येक बँक रिझर्व्ह बँकेच्या (RBI) मार्गदर्शक सूचनांनुसार आपला वाजवी दर ठरवते. सही करण्याआधी दोन-तीन बँकांकडून दर लेखी घ्या आणि तुलना करा."
+summary_hi: "मुद्रा लोन के लिए सरकार की तय की हुई कोई एक ब्याज दर नहीं है. हर बैंक रिज़र्व बैंक (RBI) के दिशानिर्देशों के भीतर अपनी उचित दर तय करता है. साइन करने से पहले दो-तीन बैंकों से दर लिखित में लें और तुलना करें."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf"
+source_title: "Pradhan Mantri MUDRA Yojana: questions and answers"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "Question 5"
+source_published_on: null
+source_excerpt: "The interest rates are deregulated and the banks have been advised to charge reasonable interest rates"
+effective_from: 2021-12-29
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: Question 5"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  effective_date_basis: publication
+  notes: "The advice to compare banks is ours. The date is taken from the file name."

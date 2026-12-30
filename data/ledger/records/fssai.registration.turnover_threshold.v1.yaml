@@ -1,0 +1,28 @@
+# RETIRED version, kept on purpose: it proves the system knows the old Rs 12 lakh figure is gone.
+record_key: fssai.registration.turnover_threshold
+version: 1
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: retired
+title_en: "FSSAI registration limit (old, up to 31 Mar 2026)"
+title_mr: "FSSAI नोंदणी मर्यादा (जुनी, 31 मार्च 2026 पर्यंत)"
+title_hi: "FSSAI रजिस्ट्रेशन सीमा (पुरानी, 31 मार्च 2026 तक)"
+summary_en: "Until 31 March 2026, FSSAI Registration applied up to ₹12 lakh yearly turnover."
+summary_mr: "31 मार्च 2026 पर्यंत FSSAI नोंदणी ₹12 लाख वार्षिक उलाढालीपर्यंत लागू होती."
+summary_hi: "31 मार्च 2026 तक FSSAI रजिस्ट्रेशन ₹12 लाख सालाना टर्नओवर तक लागू था."
+facts:
+  registration_max_turnover_inr: 1200000
+applicability: {checklist: false}
+source_url: "https://mail.fssai.gov.in/upload/uploadfiles/files/Eligibility_Kind_Business_04_05_2020.pdf"
+source_title: "Eligibility: Kind of Business (2020)"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Eligibility_Kind_Business_04_05_2020.pdf"
+source_published_on: 2020-05-04
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER from the 2020 eligibility document (Registration: turnover up to Rs. 12 lakh)."
+effective_from: 2011-08-05
+effective_to: 2026-03-31
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  notes: "effective_from is the FSS (Licensing & Registration) Regulations 2011 commencement; reviewer must confirm."

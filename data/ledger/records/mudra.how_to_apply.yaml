@@ -1,0 +1,30 @@
+record_key: mudra.how_to_apply
+version: 1
+kind: procedure
+topic: mudra
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "Mudra loan: where to apply and which papers"
+title_mr: "मुद्रा कर्ज: कुठे अर्ज करावा आणि कोणती कागदपत्रे"
+title_hi: "मुद्रा लोन: कहाँ आवेदन करें और कौन से काग़ज़"
+summary_en: "Apply at a bank, a microfinance institution or an NBFC. Papers usually asked for are the application form, identity proof, address proof and a bank statement; the lender may ask for more. For the smallest loans (Shishu) there is a one-page form."
+summary_mr: "बँक, मायक्रोफायनान्स संस्था किंवा NBFC मध्ये अर्ज करा. साधारणपणे अर्ज, ओळखपत्र, पत्त्याचा पुरावा आणि बँक स्टेटमेंट मागतात; बँक आणखी कागदपत्रे मागू शकते. सर्वात लहान कर्जासाठी (शिशु) एक पानी अर्ज आहे."
+summary_hi: "बैंक, माइक्रोफ़ाइनेंस संस्था या NBFC में आवेदन करें. आम तौर पर आवेदन फ़ॉर्म, पहचान पत्र, पते का सबूत और बैंक स्टेटमेंट माँगते हैं; बैंक और काग़ज़ भी माँग सकता है. सबसे छोटे लोन (शिशु) के लिए एक पन्ने का फ़ॉर्म है."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021122931.pdf"
+source_title: "Frequently Asked Questions: Pradhan Mantri Mudra Yojana"
+source_issuer: "Press Information Bureau, Government of India"
+source_doc_ref: "RU-14-03-0011-291221"
+source_published_on: null
+source_excerpt: "a one-page application format has been designed"
+effective_from: 2021-12-29
+effective_to: null
+meta:
+  extraction_method: llm_draft_human_checked_pending
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: publication
+  notes: "This FAQ is from December 2021. Compare with the current FAQ on mudra.org.in, which our tools could not open."

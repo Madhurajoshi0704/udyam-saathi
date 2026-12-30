@@ -1,0 +1,32 @@
+record_key: fssai.registration.how_to_apply
+version: 1
+kind: procedure
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "FSSAI registration: what you need and how long it takes"
+title_mr: "FSSAI नोंदणी: काय लागते आणि किती वेळ लागतो"
+title_hi: "FSSAI रजिस्ट्रेशन: क्या चाहिए और कितना समय लगता है"
+summary_en: "Apply in Form A with your photo, a copy of a photo ID, your address, the food items you make and a signed hygiene declaration. The authority should grant, refuse or order an inspection within 7 days. If it orders an inspection, it should decide within 30 days."
+summary_mr: "Form A मध्ये अर्ज करा. सोबत तुमचा फोटो, फोटो ओळखपत्राची प्रत, पत्ता, तुम्ही बनवता ते पदार्थ आणि स्वच्छतेचे सही केलेले घोषणापत्र द्या. 7 दिवसांत अधिकारी नोंदणी देतात, नाकारतात किंवा तपासणी सांगतात. तपासणी सांगितल्यास 30 दिवसांत निर्णय व्हायला हवा."
+summary_hi: "Form A में आवेदन करें. साथ में अपनी फोटो, फोटो पहचान पत्र की कॉपी, पता, आप जो चीज़ें बनाती हैं उनकी सूची और सफ़ाई का हस्ताक्षर किया हुआ घोषणापत्र दें. 7 दिनों में अधिकारी रजिस्ट्रेशन देते हैं, मना करते हैं या जाँच का आदेश देते हैं. जाँच हो तो 30 दिनों में फ़ैसला होना चाहिए."
+facts:
+  first_response_days: 7
+  decision_after_inspection_days: 30
+applicability: {checklist: false}
+source_url: "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf"
+source_title: "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulation 2.1.1 and Form A"
+source_published_on: null
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.1(1) to 2.1.1(4) and Form A."
+effective_from: 2011-08-05
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: regulation_commencement_to_confirm
+  notes: "Compare the document list with what the FoSCoS website asks for today for home food makers. Confirm the 7 and 30 day limits. effective_from is the start of the 2011 regulations; the 2026 amendment may have changed this clause."

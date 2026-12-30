@@ -1,0 +1,59 @@
+# The headline record. Old limit (Rs 12 lakh) is kept as v1 with status: retired.
+record_key: fssai.registration.turnover_threshold
+version: 2
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "FSSAI: registration or licence by yearly turnover, and the yearly fee"
+title_mr: "FSSAI: वार्षिक उलाढालीनुसार नोंदणी की परवाना, आणि वार्षिक शुल्क"
+title_hi: "FSSAI: सालाना टर्नओवर के हिसाब से रजिस्ट्रेशन या लाइसेंस, और सालाना फीस"
+summary_en: "Food businesses with yearly turnover up to ₹1.5 crore need FSSAI Registration, not a licence. The fee is ₹100 per year. Above ₹1.5 crore up to ₹50 crore needs a State Licence. The old ₹12 lakh limit no longer applies."
+summary_mr: "वर्षाला ₹1.5 कोटीपर्यंत उलाढाल असलेल्या अन्न व्यवसायाला FSSAI नोंदणी लागते, परवाना नाही. शुल्क वर्षाला ₹100 आहे. ₹1.5 कोटीहून जास्त ते ₹50 कोटीपर्यंत राज्य परवाना लागतो. जुनी ₹12 लाखांची मर्यादा आता लागू नाही."
+summary_hi: "सालाना ₹1.5 करोड़ तक टर्नओवर वाले खाद्य व्यवसाय को FSSAI रजिस्ट्रेशन चाहिए, लाइसेंस नहीं. फीस ₹100 प्रति वर्ष है. ₹1.5 करोड़ से ज़्यादा और ₹50 करोड़ तक राज्य लाइसेंस चाहिए. पुरानी ₹12 लाख की सीमा अब लागू नहीं है."
+facts:
+  registration_max_turnover_inr: 15000000
+  state_licence_max_turnover_inr: 500000000
+  registration_fee_inr_per_year: 100
+  state_licence_fee_inr_per_year: 5000
+  previous_registration_max_turnover_inr: 1200000
+applicability:
+  checklist: true
+  when: {field: sector, op: eq, value: home_food}
+  outcomes:
+    # Every food business needs FSSAI; yearly sales only decide registration or licence.
+    # So a missing sales figure must not turn "needed" into "need more info".
+    - when: {field: expected_annual_turnover_inr, op: missing}
+      status: required
+      reason_en: "Every food business needs FSSAI before selling. If your yearly sales stay within {{fact:registration_max_turnover_inr}}, it is Registration (not a licence), fee {{fact:registration_fee_inr_per_year}} per year. Tell us your expected yearly sales to confirm. Apply on FoSCoS."
+      reason_mr: "प्रत्येक खाद्य व्यवसायाला विक्रीपूर्वी FSSAI लागते. वार्षिक विक्री {{fact:registration_max_turnover_inr}} च्या आत राहिल्यास नोंदणी लागते (परवाना नाही), शुल्क वर्षाला {{fact:registration_fee_inr_per_year}}. खात्री करण्यासाठी तुमची अपेक्षित वार्षिक विक्री सांगा. FoSCoS वर अर्ज करा."
+      reason_hi: "हर खाने के व्यवसाय को बेचने से पहले FSSAI चाहिए. सालाना बिक्री {{fact:registration_max_turnover_inr}} के अंदर रहे तो रजिस्ट्रेशन चाहिए (लाइसेंस नहीं), फ़ीस साल की {{fact:registration_fee_inr_per_year}}. पक्का करने के लिए अपनी अनुमानित सालाना बिक्री बताएँ. FoSCoS पर आवेदन करें."
+    - when: {field: expected_annual_turnover_inr, op: lte, fact: registration_max_turnover_inr}
+      status: required
+      reason_en: "Your expected yearly sales are within {{fact:registration_max_turnover_inr}}, so you need FSSAI Registration (not a licence). Fee: {{fact:registration_fee_inr_per_year}} per year. Apply on FoSCoS."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:registration_max_turnover_inr}} च्या आत आहे, म्हणून FSSAI नोंदणी लागेल (परवाना नाही). शुल्क: वर्षाला {{fact:registration_fee_inr_per_year}}. FoSCoS वर अर्ज करा."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:registration_max_turnover_inr}} के अंदर है, इसलिए FSSAI रजिस्ट्रेशन चाहिए (लाइसेंस नहीं). फीस: {{fact:registration_fee_inr_per_year}} प्रति वर्ष. FoSCoS पर आवेदन करें."
+    - when: {field: expected_annual_turnover_inr, op: lte, fact: state_licence_max_turnover_inr}
+      status: required
+      reason_en: "Your expected yearly sales are above {{fact:registration_max_turnover_inr}}, so you need an FSSAI State Licence."
+      reason_mr: "तुमची अपेक्षित वार्षिक विक्री {{fact:registration_max_turnover_inr}} पेक्षा जास्त आहे, म्हणून FSSAI राज्य परवाना लागेल."
+      reason_hi: "आपकी अनुमानित सालाना बिक्री {{fact:registration_max_turnover_inr}} से ज़्यादा है, इसलिए FSSAI राज्य लाइसेंस चाहिए."
+    - when: {field: expected_annual_turnover_inr, op: gt, fact: state_licence_max_turnover_inr}
+      status: required
+      reason_en: "Above {{fact:state_licence_max_turnover_inr}} a Central Licence applies. Please consult a CA."
+      reason_mr: "{{fact:state_licence_max_turnover_inr}} पेक्षा जास्त उलाढालीसाठी केंद्रीय परवाना लागतो. कृपया CA चा सल्ला घ्या."
+      reason_hi: "{{fact:state_licence_max_turnover_inr}} से ज़्यादा पर केंद्रीय लाइसेंस लागू होता है. कृपया CA से सलाह लें."
+source_url: "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+source_title: "Kind of Business Eligibility (revised)"
+source_issuer: "Food Safety and Standards Authority of India (FoSCoS)"
+source_doc_ref: "Revised_2ndApril2026KindofBusinessEligibility.pdf (pages marked 'Updated on 01.04.2026')"
+source_published_on: null
+source_excerpt: "Annual Turnover up to Rs. 1.5Cr ... Registration Rs. 100 ... Annual Turnover more than 1.5 Cr to 50 Cr ... State License Rs. 5000"
+effective_from: 2026-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  notes: "Reviewer: open the PDF, re-copy the excerpt verbatim, record the SHA-256, and confirm the 13 Mar 2026 FSSAI order as the effective-date source."

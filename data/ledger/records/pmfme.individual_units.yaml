@@ -1,0 +1,56 @@
+record_key: pmfme.individual_units
+version: 1
+kind: scheme
+topic: pmfme
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "PMFME: subsidy for small food processing units"
+title_mr: "PMFME: लहान अन्न प्रक्रिया उद्योगांसाठी अनुदान"
+title_hi: "PMFME: छोटी खाद्य प्रसंस्करण इकाइयों के लिए सब्सिडी"
+summary_en: "PMFME gives small food units a subsidy of 35% of the project cost, up to ₹10 lakh, linked to a bank loan. You pay at least 10% yourself. You must be over 18 and at least Class 8 pass, with one person per family. The guidelines support new units only for the district's chosen product. The last extension we could confirm ran to September 2026, so ask DIC about both before you plan on it."
+summary_mr: "PMFME लहान अन्न उद्योगांना बँक कर्जासोबत प्रकल्प खर्चाच्या 35% अनुदान देते, कमाल ₹10 लाख. किमान 10% रक्कम स्वतः भरावी लागते. वय 18 पेक्षा जास्त, किमान इयत्ता 8 वी उत्तीर्ण आणि एका कुटुंबातील एकच व्यक्ती. मार्गदर्शक सूचनांनुसार नवीन उद्योगाला फक्त जिल्ह्यासाठी निवडलेल्या उत्पादनासाठीच मदत मिळते. आम्हाला खात्री झालेली शेवटची मुदतवाढ सप्टेंबर 2026 पर्यंत होती, म्हणून यावर अवलंबून राहण्यापूर्वी या दोन्ही गोष्टी DIC ला विचारा."
+summary_hi: "PMFME छोटी खाद्य इकाइयों को बैंक लोन के साथ परियोजना लागत की 35% सब्सिडी देता है, ज़्यादा से ज़्यादा ₹10 लाख. कम से कम 10% रक़म ख़ुद लगानी होती है. उम्र 18 से ज़्यादा, कम से कम कक्षा 8 पास और एक परिवार से एक ही व्यक्ति. दिशानिर्देशों के अनुसार नई इकाई को सिर्फ़ ज़िले के चुने हुए उत्पाद के लिए मदद मिलती है. जिस आख़िरी विस्तार की हम पुष्टि कर सके वह सितंबर 2026 तक था, इसलिए इस पर भरोसा करने से पहले ये दोनों बातें DIC से पूछें."
+facts:
+  subsidy_pct: 35
+  max_subsidy_inr: 1000000
+  own_contribution_min_pct: 10
+  min_age_years: 18
+  min_education_class: 8
+  confirmed_period_end_month: 9
+  confirmed_period_end_year: 2026
+applicability:
+  checklist: false
+  scheme: true
+  outcomes:
+    - when: {field: age_years, op: lte, fact: min_age_years}
+      status: not_suitable
+      reason_en: "PMFME is for applicants above {{fact:min_age_years}} years."
+      reason_mr: "PMFME {{fact:min_age_years}} वर्षांवरील अर्जदारांसाठी आहे."
+      reason_hi: "PMFME {{fact:min_age_years}} वर्ष से ऊपर के आवेदकों के लिए है."
+    - when: {field: cash_needed_inr, op: lte, ctx: self_fund_inr}
+      status: not_needed_yet
+      reason_en: "You can start with your own money, so you do not need a PMFME loan and subsidy yet."
+      reason_mr: "तुम्ही स्वतःच्या पैशाने सुरुवात करू शकता, म्हणून आत्ता PMFME कर्ज व अनुदानाची गरज नाही."
+      reason_hi: "आप अपने पैसे से शुरू कर सकती हैं, इसलिए अभी PMFME लोन और सब्सिडी की ज़रूरत नहीं."
+    - when: {field: cash_needed_inr, op: gt, ctx: self_fund_inr}
+      status: not_yet
+      reason_en: "It can cover {{fact:subsidy_pct}}% of a food unit's cost, up to {{fact:max_subsidy_inr}}. We could not confirm that it is open now, so ask DIC before you plan on it."
+      reason_mr: "अन्न उद्योगाच्या खर्चाच्या {{fact:subsidy_pct}}% पर्यंत, कमाल {{fact:max_subsidy_inr}} मिळू शकतात. योजना आत्ता सुरू आहे याची खात्री झालेली नाही, म्हणून आधी DIC ला विचारा."
+      reason_hi: "खाद्य इकाई की लागत का {{fact:subsidy_pct}}%, ज़्यादा से ज़्यादा {{fact:max_subsidy_inr}} मिल सकता है. योजना अभी खुली है इसकी पुष्टि नहीं हो सकी, इसलिए पहले DIC से पूछें."
+source_url: "https://pmfme.mofpi.gov.in/pmfme/newsletters/docs/SchemeGuidelines.pdf"
+source_title: "PMFME scheme guidelines"
+source_issuer: "Ministry of Food Processing Industries"
+source_doc_ref: "Paras 2.5, 4.1 and 4.2"
+source_published_on: null
+source_excerpt: "credit-linked capital subsidy @35% of the eligible project cost with a maximum ceiling of Rs.10.0 lakh per unit. ... The applicant should be above 18 years of age and should possess at least VIII standard pass educational qualification;"
+effective_from: 2020-06-29
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "direct file read: the paragraphs named in source_doc_ref"
+  translation_status: needs_native_review
+  source_read: "PDF downloaded, 2026-12-24"
+  notes: "Not confirmed: open or not. PIB of 22 May 2026 (PRID 2264199) says extended till September 2026. No later official notice was found by 24 December 2026; the ministry site shows none we could read. Para 2.5 supports new units only for the district product (ODOP); Kolhapur product not checked."

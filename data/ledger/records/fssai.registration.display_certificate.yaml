@@ -1,0 +1,37 @@
+record_key: fssai.registration.display_certificate
+version: 1
+kind: rule
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Display your FSSAI registration certificate"
+title_mr: "FSSAI नोंदणी प्रमाणपत्र दिसेल असे लावा"
+title_hi: "FSSAI रजिस्ट्रेशन प्रमाणपत्र सामने लगाएँ"
+summary_en: "Once you are registered, display the FSSAI registration certificate and photo ID card where you make or sell the food."
+summary_mr: "नोंदणी झाल्यावर FSSAI नोंदणी प्रमाणपत्र आणि फोटो ओळखपत्र तुम्ही पदार्थ बनवता किंवा विकता त्या जागी दिसेल असे लावा."
+summary_hi: "रजिस्ट्रेशन होने पर FSSAI रजिस्ट्रेशन प्रमाणपत्र और फोटो पहचान पत्र उस जगह लगाएँ जहाँ आप खाना बनाती या बेचती हैं."
+facts: {}
+applicability:
+  checklist: true
+  outcomes:
+    - when: {field: sector, op: eq, value: home_food}
+      status: required
+      reason_en: "After you register, display the certificate and photo ID card where you make or sell the food."
+      reason_mr: "नोंदणी झाल्यावर प्रमाणपत्र आणि फोटो ओळखपत्र पदार्थ बनवता किंवा विकता त्या जागी लावा."
+      reason_hi: "रजिस्ट्रेशन के बाद प्रमाणपत्र और फोटो पहचान पत्र वहाँ लगाएँ जहाँ आप खाना बनाती या बेचती हैं."
+source_url: "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf"
+source_title: "FSS (Licensing and Registration of Food Businesses) Regulations, 2011: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulation 2.1.1(5)"
+source_published_on: null
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER from regulation 2.1.1(5) (display of certificate and photo ID card)."
+effective_from: 2011-08-05
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  effective_date_basis: regulation_commencement_to_confirm
+  notes: "Confirm the wording of regulation 2.1.1(5)."

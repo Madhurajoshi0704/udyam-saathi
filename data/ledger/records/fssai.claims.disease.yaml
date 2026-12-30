@@ -1,0 +1,29 @@
+record_key: fssai.claims.disease
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Do not claim that your food treats or prevents a disease"
+title_mr: "पदार्थाने आजार बरा होतो किंवा टळतो असा दावा करू नका"
+title_hi: "खाने से बीमारी ठीक होने या रुकने का दावा न करें"
+summary_en: "You may not say that your food prevents, relieves, treats or cures a disease, unless a food regulation specifically allows that claim. All claims must be truthful and not misleading. This applies to labels and advertisements."
+summary_mr: "अन्न नियमांत खास परवानगी नसेल, तर तुमचा पदार्थ आजार टाळतो, कमी करतो किंवा बरा करतो असे म्हणता येत नाही. सर्व दावे खरे असावेत आणि दिशाभूल करणारे नसावेत. हे लेबल आणि जाहिरात दोन्हींना लागू आहे."
+summary_hi: "खाद्य नियमों में ख़ास इजाज़त न हो, तो आप यह नहीं कह सकतीं कि आपका खाना बीमारी रोकता, कम करता या ठीक करता है. सभी दावे सच्चे हों और गुमराह करने वाले न हों. यह लेबल और विज्ञापन दोनों पर लागू है."
+facts: {}
+applicability: {checklist: false}
+source_url: "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf"
+source_title: "FSS (Advertising and Claims) Regulations, 2018: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulations 4(1) and 10(1)"
+source_published_on: null
+source_excerpt: "Claims must be truthful, unambiguous, meaningful, not misleading and help consumers to comprehend the information provided."
+effective_from: 2019-07-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "The compendium read is dated 14 Dec 2022. Check whether FSSAI has published a newer version. Copy regulation 10(1) as well."

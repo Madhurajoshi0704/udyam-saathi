@@ -1,0 +1,32 @@
+record_key: contact.dic.maharashtra
+version: 1
+kind: contact
+topic: general
+jurisdiction: IN-MH
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "District Industries Centre (DIC), Maharashtra"
+title_mr: "जिल्हा उद्योग केंद्र (DIC), महाराष्ट्र"
+title_hi: "ज़िला उद्योग केंद्र (DIC), महाराष्ट्र"
+summary_en: "The District Industries Centre (DIC) is the district office for industry. Ask there about registration, schemes like CMEGP and PMEGP, and bank applications. In Kolhapur it is at Udyog Bhavan, Assembly Road: phone 0231-2655438, email didic.kolhapur@maharashtra.gov.in."
+summary_mr: "जिल्हा उद्योग केंद्र (DIC) हे जिल्ह्यातील उद्योग विभागाचे कार्यालय आहे. नोंदणी, CMEGP व PMEGP सारख्या योजना आणि बँक अर्जांबद्दल तिथे विचारा. कोल्हापुरात ते असेंब्ली रोडवरील उद्योग भवनात आहे: फोन 0231-2655438, ईमेल didic.kolhapur@maharashtra.gov.in."
+summary_hi: "ज़िला उद्योग केंद्र (DIC) ज़िले में उद्योग विभाग का दफ़्तर है. रजिस्ट्रेशन, CMEGP और PMEGP जैसी योजनाओं और बैंक आवेदनों के बारे में वहाँ पूछें. कोल्हापुर में यह असेंबली रोड के उद्योग भवन में है: फ़ोन 0231-2655438, ईमेल didic.kolhapur@maharashtra.gov.in."
+facts: {phone_kolhapur: "02312655438"}
+applicability: {checklist: false, handoff_topics: [general, gst, udyam, pmegp, cmegp, mudra, pmfme, standup]}
+source_url: "https://cdn.s3waas.gov.in/s33d2d8ccb37df977cb6d9da15b76c3f3a/uploads/2026/11/17935975559003.pdf"
+source_title: "DIC Kolhapur: Right to Information manual"
+source_issuer: "District Industries Centre, Kolhapur"
+source_doc_ref: "Cover page; linked from the Kolhapur district website, Other Government Offices"
+source_published_on: 2026-11-02
+source_excerpt: "जिल्हा उद्योग केंद्र, कोल्हापूर, असेंब्ली रोड, उद्योग भवन, कोल्हापूर, दूरध्वनी क्र. 0231-2655438, Mail: didic.kolhapur@maharashtra.gov.in"
+effective_from: 2026-11-02
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "direct file read: cover page"
+  translation_status: needs_native_review
+  source_read: "PDF downloaded and read as an image, 2026-12-24"
+  effective_date_basis: publication
+  notes: "Nobody has called the number. The publication date is the file date. The state-wide MAITRI list of DICs could not be opened, so only Kolhapur has a phone number."

@@ -1,0 +1,30 @@
+record_key: fssai.claims.home_made
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Take care with the words home-made, natural and traditional"
+title_mr: "होममेड, नॅचरल, पारंपरिक हे शब्द जपून वापरा"
+title_hi: "होममेड, नैचुरल, पारंपरिक शब्द सँभलकर इस्तेमाल करें"
+summary_en: "Do not use words such as home-made or home-cooked if they could give buyers a wrong impression. A food made from several ingredients may not be called natural. Traditional is allowed only if the recipe or process has existed largely unchanged for at least 30 years."
+summary_mr: "होममेड किंवा घरगुती असे शब्द ग्राहकांचा गैरसमज करू शकत असतील तर वापरू नका. अनेक घटकांपासून बनवलेल्या पदार्थाला नॅचरल म्हणता येत नाही. पाककृती किंवा पद्धत किमान 30 वर्षे फारशी न बदलता चालत आली असेल तरच पारंपरिक म्हणता येते."
+summary_hi: "होममेड या घर का बना जैसे शब्द ग्राहकों को ग़लत धारणा दे सकते हों तो इस्तेमाल न करें. कई चीज़ों से बने खाने को नैचुरल नहीं कहा जा सकता. रेसिपी या तरीक़ा कम से कम 30 साल से लगभग बिना बदले चला आ रहा हो तभी पारंपरिक कहा जा सकता है."
+facts:
+  traditional_min_years: 30
+applicability: {checklist: false}
+source_url: "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf"
+source_title: "FSS (Advertising and Claims) Regulations, 2018: compendium"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: "Regulation 9(2) and Schedule V, items 1 and 5"
+source_published_on: null
+source_excerpt: "Composite foods shall not themselves be described directly or by implication as \"natural\""
+effective_from: 2019-07-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Matters for our own catalogue text: the app should not add these words by itself. The compendium read is dated 14 Dec 2022; check for a newer version. Copy regulation 9(2) as well."

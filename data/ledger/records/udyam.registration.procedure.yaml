@@ -1,0 +1,36 @@
+record_key: udyam.registration.procedure
+version: 1
+kind: procedure
+topic: udyam
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Udyam (MSME) registration: free and online"
+title_mr: "उद्यम (MSME) नोंदणी: मोफत आणि ऑनलाइन"
+title_hi: "उद्यम (MSME) रजिस्ट्रेशन: मुफ़्त और ऑनलाइन"
+summary_en: "Udyam registration is completely free and no documents need to be uploaded. You register online with your Aadhaar number on the official Udyam portal. The portal also asks for PAN and GSTIN; if you have no GSTIN, ask its helpline before you start. Never pay an agent for it."
+summary_mr: "उद्यम नोंदणी पूर्णपणे मोफत आहे आणि कागदपत्रे अपलोड करावी लागत नाहीत. अधिकृत उद्यम पोर्टलवर आधार क्रमांकाने ऑनलाइन नोंदणी करा. पोर्टल PAN आणि GSTIN देखील मागते; GSTIN नसेल तर आधी त्यांच्या हेल्पलाइनला विचारा. यासाठी कोणत्याही एजंटला पैसे देऊ नका."
+summary_hi: "उद्यम रजिस्ट्रेशन पूरी तरह मुफ़्त है और दस्तावेज़ अपलोड नहीं करने होते. आधिकारिक उद्यम पोर्टल पर आधार नंबर से ऑनलाइन रजिस्टर करें. पोर्टल PAN और GSTIN भी माँगता है; GSTIN न हो तो पहले उनकी हेल्पलाइन से पूछें. इसके लिए किसी एजेंट को पैसे न दें."
+facts:
+  registration_fee_inr: 0
+applicability:
+  checklist: true
+  outcomes:
+    - when: {}   # every kind of small business, not only food
+      status: optional
+      reason_en: "Free and optional. It gives your business an official MSME identity. Keep your Aadhaar and PAN ready; no documents to upload."
+      reason_mr: "मोफत आणि ऐच्छिक. तुमच्या व्यवसायाला अधिकृत MSME ओळख मिळते. आधार आणि PAN तयार ठेवा; कागदपत्रे अपलोड करावी लागत नाहीत."
+      reason_hi: "मुफ़्त और वैकल्पिक. आपके व्यवसाय को आधिकारिक MSME पहचान मिलती है. आधार और PAN तैयार रखें; दस्तावेज़ अपलोड नहीं करने होते."
+source_url: "https://www.udyamregistration.gov.in/"
+source_title: "Udyam Registration portal (home page)"
+source_issuer: "Ministry of Micro, Small and Medium Enterprises"
+source_doc_ref: null
+source_published_on: null
+source_excerpt: "Registration Process is totally free. No Costs or Fees are to be paid to anyone. ... No documents or proof are required to be uploaded for registering an MSME. ... Only Adhaar Number will be enough for registration."
+effective_from: 2020-07-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  notes: "The portal says both that Aadhaar is enough and that PAN and GSTIN are required from 01.04.2021. Ask the Udyam helpline (+91 8308809334) what a home food maker without GST should enter, then settle the wording."

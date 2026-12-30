@@ -1,0 +1,25 @@
+record_key: contact.fssai.foscos
+version: 1
+kind: contact
+topic: fssai
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "FoSCoS: FSSAI's official online portal"
+title_mr: "FoSCoS: FSSAI चे अधिकृत ऑनलाइन पोर्टल"
+title_hi: "FoSCoS: FSSAI का आधिकारिक ऑनलाइन पोर्टल"
+summary_en: "Apply for FSSAI registration or a licence only on the official FoSCoS portal."
+summary_mr: "FSSAI नोंदणी किंवा परवान्यासाठी फक्त अधिकृत FoSCoS पोर्टलवर अर्ज करा."
+summary_hi: "FSSAI रजिस्ट्रेशन या लाइसेंस के लिए सिर्फ़ आधिकारिक FoSCoS पोर्टल पर आवेदन करें."
+facts: {}
+applicability: {checklist: false, handoff_topics: [fssai]}
+source_url: "https://foscos.fssai.gov.in/"
+source_title: "Food Safety Compliance System (FoSCoS)"
+source_issuer: "Food Safety and Standards Authority of India"
+source_doc_ref: null
+source_published_on: null
+source_excerpt: "Food Safety Compliance System (FoSCoS)"
+effective_from: 2020-06-01
+effective_to: null
+meta: {extraction_method: manual_pending, translation_status: needs_native_review, notes: "Reviewer: add the FSSAI helpline number from the portal."}

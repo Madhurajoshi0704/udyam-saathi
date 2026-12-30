@@ -1,0 +1,34 @@
+record_key: pmfme.shg_seed_capital
+version: 1
+kind: scheme
+topic: pmfme
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "PMFME: seed capital for self-help group members"
+title_mr: "PMFME: बचत गटातील सदस्यांसाठी बीज भांडवल"
+title_hi: "PMFME: स्वयं सहायता समूह की सदस्यों के लिए शुरुआती पूँजी"
+summary_en: "Self-help group members who already do food processing can get seed capital of ₹40,000 each through their group, for working capital and small tools. It reaches you as a loan, which you repay to the group. The last extension we could confirm ran to September 2026, so ask your group or the UMED office whether it is open."
+summary_mr: "आधीपासून अन्न प्रक्रिया करणाऱ्या बचत गटातील सदस्यांना गटामार्फत प्रत्येकी ₹40,000 बीज भांडवल मिळू शकते, खेळते भांडवल आणि लहान साधनांसाठी. ही रक्कम कर्ज म्हणून मिळते आणि ती गटाला परत करावी लागते. आम्हाला खात्री झालेली शेवटची मुदतवाढ सप्टेंबर 2026 पर्यंत होती, म्हणून योजना सुरू आहे का ते गटाला किंवा उमेद कार्यालयाला विचारा."
+summary_hi: "पहले से खाद्य प्रसंस्करण कर रही स्वयं सहायता समूह की सदस्यों को समूह के ज़रिए ₹40,000 प्रति सदस्य शुरुआती पूँजी मिल सकती है, कामकाजी पूँजी और छोटे औज़ारों के लिए. यह रक़म लोन के रूप में मिलती है और समूह को लौटानी होती है. जिस आख़िरी विस्तार की हम पुष्टि कर सके वह सितंबर 2026 तक था, इसलिए अपने समूह या उमेद दफ़्तर से पूछें कि यह खुली है या नहीं."
+facts:
+  seed_capital_per_member_inr: 40000
+  confirmed_period_end_month: 9
+  confirmed_period_end_year: 2026
+applicability: {checklist: false}
+source_url: "https://pmfme.mofpi.gov.in/pmfme/newsletters/docs/SchemeGuidelines.pdf"
+source_title: "PMFME scheme guidelines"
+source_issuer: "Ministry of Food Processing Industries"
+source_doc_ref: "Paras 5.3.2 and 5.3.6"
+source_published_on: null
+source_excerpt: "Seed capital @ Rs40,000/- per member of SHG for working capital and purchase of small tools ... provide this amount as a loan to the members of SHGs to be repaid to the SHG ... Only SHG members that are presently engaged in food processing would be eligible;"
+effective_from: 2020-06-29
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-24"
+  ai_check: "direct file read: the paragraphs named in source_doc_ref"
+  translation_status: needs_native_review
+  source_read: "PDF downloaded, 2026-12-24"
+  notes: "Not confirmed: open or not. PIB of 22 May 2026 (PRID 2264199) says extended till September 2026. No later official notice was found by 24 December 2026; the ministry site shows none we could read. Para 5.3.2 gives the money to the SHG federation as a grant and to members as a loan repaid to the SHG."

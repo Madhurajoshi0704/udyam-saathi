@@ -1,0 +1,30 @@
+record_key: gst.composition.scheme
+version: 1
+kind: scheme
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "GST composition scheme: simpler tax for small registered sellers"
+title_mr: "GST कंपोझिशन योजना: लहान नोंदणीकृत विक्रेत्यांसाठी सोपा कर"
+title_hi: "GST कंपोज़िशन योजना: छोटे रजिस्टर्ड विक्रेताओं के लिए आसान टैक्स"
+summary_en: "A GST-registered business in Maharashtra with turnover up to ₹1.5 crore in the previous financial year can choose the composition scheme. Makers of ice cream, pan masala and tobacco goods cannot. You need this only if you have to register for GST at all."
+summary_mr: "मागील आर्थिक वर्षात ₹1.5 कोटीपर्यंत उलाढाल असलेला महाराष्ट्रातील GST नोंदणीकृत व्यवसाय कंपोझिशन योजना निवडू शकतो. आइस्क्रीम, पान मसाला आणि तंबाखू उत्पादने बनवणाऱ्यांना ती मिळत नाही. GST नोंदणी लागत असेल तरच याची गरज आहे."
+summary_hi: "पिछले वित्त वर्ष में ₹1.5 करोड़ तक टर्नओवर वाला महाराष्ट्र का GST रजिस्टर्ड व्यवसाय कंपोज़िशन योजना चुन सकता है. आइसक्रीम, पान मसाला और तंबाकू उत्पाद बनाने वाले इसे नहीं ले सकते. इसकी ज़रूरत तभी है जब आपको GST रजिस्ट्रेशन कराना पड़े."
+facts:
+  composition_max_turnover_inr: 15000000
+applicability: {checklist: false}
+source_url: "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf"
+source_title: "Notification No. 14/2019-Central Tax"
+source_issuer: "Central Board of Indirect Taxes and Customs, Ministry of Finance"
+source_doc_ref: "14/2019-Central Tax, 7 March 2019"
+source_published_on: 2019-03-07
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER: the one crore and fifty lakh rupees limit and the table of excluded goods."
+effective_from: 2019-04-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "Tax rates are left out on purpose: the official FAQ we found with rates is from 2017 and out of date. Check whether later notifications added more excluded goods."

@@ -1,0 +1,33 @@
+record_key: gst.rates.common_goods
+version: 1
+kind: rule
+topic: gst
+jurisdiction: IN
+status: approved
+reviewer_name: Team
+last_verified_on: 2026-12-28
+title_en: "GST rate on sweets, snacks, cakes and clothes"
+title_mr: "मिठाई, फरसाण, केक आणि कपड्यांवरील GST दर"
+title_hi: "मिठाई, नमकीन, केक और कपड़ों पर GST दर"
+summary_en: "The GST rate is 5% on sweets (mithai such as ladoo, pedha and barfi), namkeen, cakes and biscuits, and on clothes priced up to ₹2,500 a piece. You charge GST only if you are registered for it. Below the registration limit, you do not add GST to your price."
+summary_mr: "मिठाई (लाडू, पेढे, बर्फी अशी), फरसाण, केक आणि बिस्किटांवर, तसेच प्रति नग ₹2,500 पर्यंत किंमतीच्या कपड्यांवर GST दर 5% आहे. तुमची GST नोंदणी असेल तरच तुम्ही GST आकारता. नोंदणीच्या मर्यादेखाली असाल तर किंमतीत GST जोडायचा नाही."
+summary_hi: "मिठाई (लड्डू, पेड़ा, बर्फ़ी जैसी), नमकीन, केक और बिस्कुट पर, और ₹2,500 प्रति पीस तक के कपड़ों पर GST दर 5% है. GST आप तभी लेती हैं जब आपका GST रजिस्ट्रेशन हो. रजिस्ट्रेशन की सीमा से नीचे हैं तो दाम में GST न जोड़ें."
+facts:
+  gst_rate_percent: 5
+  clothes_max_price_inr: 2500
+applicability: {checklist: false}
+source_url: "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20(RATE)%20-1759486719.pdf"
+source_title: "Notification No. 9/2025-Integrated Tax (Rate)"
+source_issuer: "Central Board of Indirect Taxes and Customs"
+source_doc_ref: "Schedule I (5%), entries 123, 142, 143, 388 and 389"
+source_published_on: 2025-09-17
+source_excerpt: "Articles of apparel and clothing accessories, not knitted or crocheted, of sale value not exceeding Rs. 2500 per piece"
+effective_from: 2025-09-22
+effective_to: null
+meta:
+  extraction_method: llm_draft_ai_checked
+  ai_checked_on: "2026-12-23"
+  ai_check: "direct file read: Schedule I, entries 123, 142, 143, 388 and 389"
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-22"
+  notes: "The notification says sweetmeats; it does not name modak. Counting modak as a sweet is our reading, and so are the examples ladoo, pedha and barfi. Food served by a restaurant or caterer is a service with its own rate and is not covered here. A private list of the 1 Nov 2026 changes shows none for these goods; confirm on an official page. The composition scheme works differently."

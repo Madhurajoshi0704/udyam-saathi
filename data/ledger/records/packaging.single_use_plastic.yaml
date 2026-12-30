@@ -1,0 +1,30 @@
+record_key: packaging.single_use_plastic
+version: 1
+kind: rule
+topic: food_safety
+jurisdiction: IN
+status: approved
+reviewer_name: Madhura
+last_verified_on: 2026-12-23
+title_en: "Plastic items you may not use for packing or serving"
+title_mr: "पॅकिंग किंवा वाढण्यासाठी बंदी असलेल्या प्लास्टिक वस्तू"
+title_hi: "पैकिंग या परोसने में प्रतिबंधित प्लास्टिक चीज़ें"
+summary_en: "Do not use plastic plates, cups, glasses, forks, spoons, knives, straws or trays, or plastic film wrapped around sweet boxes. These single-use items are banned across India. Plastic carry bags thinner than 120 microns are banned too."
+summary_mr: "प्लास्टिकच्या प्लेट, कप, ग्लास, काटे, चमचे, सुऱ्या, स्ट्रॉ, ट्रे किंवा मिठाईच्या बॉक्सभोवती प्लास्टिक फिल्म वापरू नका. या एकदाच वापरायच्या वस्तूंवर देशभर बंदी आहे. 120 मायक्रॉनपेक्षा पातळ प्लास्टिक पिशव्यांवरही बंदी आहे."
+summary_hi: "प्लास्टिक की प्लेट, कप, गिलास, काँटे, चम्मच, चाकू, स्ट्रॉ, ट्रे या मिठाई के डिब्बे पर प्लास्टिक फ़िल्म इस्तेमाल न करें. एक बार इस्तेमाल होने वाली इन चीज़ों पर देश भर में रोक है. 120 माइक्रॉन से पतले प्लास्टिक कैरी बैग पर भी रोक है."
+facts:
+  carry_bag_min_microns: 120
+applicability: {checklist: false}
+source_url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837518&reg=48&lang=2"
+source_title: "Ban on identified Single Use Plastic Items from 1st July 2022"
+source_issuer: "Ministry of Environment, Forest and Climate Change (via Press Information Bureau)"
+source_doc_ref: "PIB release 1837518"
+source_published_on: null
+source_excerpt: "TO BE COPIED VERBATIM BY REVIEWER: the list of banned items, including packing films around sweet boxes."
+effective_from: 2022-07-01
+effective_to: null
+meta:
+  extraction_method: llm_draft_main_point_matched
+  translation_status: needs_native_review
+  source_read: "automated page reader, 2026-12-21"
+  notes: "The carry bag limit started later, on 31 December 2022. Maharashtra has its own plastic rules, which we have not checked and do not mention."
